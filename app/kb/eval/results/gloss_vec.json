@@ -1,0 +1,27 @@
+{
+ "mode": "gloss",
+ "at": "2026-12-07T05:29:18.428Z",
+ "tally": {
+  "ko": {
+   "n": 60,
+   "doc": 56,
+   "chunk": 53
+  },
+  "en": {
+   "n": 40,
+   "doc": 38,
+   "chunk": 38
+  }
+ },
+ "fails": [
+  "오브젝트를 앞으로 이동시키는 함수  [정답 UnityEngine.Transform.Translate]  추가어: GameObject Object forward Translate position MovePosition move  -> GameObject, GameObject, GameObject",
+  "두 점 사이 거리 구하기  [정답 UnityEngine.Vector3.Distance]  추가어: Distance magnitude  -> Numerics.Vector3, Numerics.Vector4, Vector2",
+  "두 위치 사이를 부드럽게 보간  [정답 UnityEngine.Vector3.Lerp]  추가어: Lerp SmoothDamp Slerp position  -> Double, Runtime.Intrinsics.Vector128, Vector3",
+  "프리팹 복제해서 생성하기  [정답 UnityEngine.Object.Instantiate]  추가어: Instantiate prefab  -> UnityEditor.PrefabUtility, UnityEditor.PrefabType, UnityEditor.PrefabUtility",
+  "무작위 숫자 범위 안에서 뽑기  [정답 UnityEngine.Random.Range]  추가어: OverlapSphere OverlapCircle Random Range  -> Random, Random, Random",
+  "딕셔너리에서 키로 값을 안전하게 꺼내기  [정답 System.Collections.Generic.Dictionary.TryGetValue]  추가어: Dictionary key TryGetValue ContainsKey value  -> Collections.Frozen.FrozenDictionary.AlternateLookup, UIElements.ICustomStyle, Collections.Generic.IReadOnlyDictionary",
+  "리스트에서 조건에 맞는 것만 고르기 링크  [정답 System.Linq.Enumerable.Where]  추가어: Where FindAll List Select Linq Enumerable  -> Collections.Generic.List, Linq.Enumerable, Linq.Enumerable",
+  "Instantiate prefab  [정답 UnityEngine.Object.Instantiate]  추가어: -  -> UnityEditor.PrefabUtility, InstantiateParameters, UnityEditor.PrefabType",
+  "Random Range integer  [정답 UnityEngine.Random.Range]  추가어: -  -> Unity.Mathematics.Random, Random, Unity.Mathematics.Random"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "normal": {
+    "accepted_correct": 192,
+    "held": 0,
+    "accepted_wrong": 0,
+    "predicted_during_overlap": 0
+  },
+  "cross": {
+    "accepted_correct": 180,
+    "held": 12,
+    "accepted_wrong": 0,
+    "predicted_during_overlap": 12
+  },
+  "stop": {
+    "accepted_correct": 60,
+    "held": 132,
+    "accepted_wrong": 0,
+    "predicted_during_overlap": 0
+  }
+}

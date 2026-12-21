@@ -1,0 +1,20 @@
+{
+  "steady": {
+    "fixed": 0.0825309245335155,
+    "adaptive": 0.0825309245335155,
+    "runs_changed": 0,
+    "updates": 0
+  },
+  "glitch": {
+    "fixed": 0.9172274604849355,
+    "adaptive": 0.9172274604849355,
+    "runs_changed": 0,
+    "updates": 0
+  },
+  "switch": {
+    "fixed": 2.4538952421179334,
+    "adaptive": 0.6650689042865687,
+    "runs_changed": 32,
+    "updates": 57
+  }
+}

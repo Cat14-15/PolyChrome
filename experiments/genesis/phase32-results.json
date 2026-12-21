@@ -1,0 +1,15 @@
+{
+  "tokens": 764,
+  "sum": {
+    "exact": 19,
+    "unsafe": 7
+  },
+  "max": {
+    "exact": 19,
+    "unsafe": 8
+  },
+  "compete": {
+    "exact": 19,
+    "unsafe": 8
+  }
+}

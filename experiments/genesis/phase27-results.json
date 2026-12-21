@@ -1,0 +1,62 @@
+{
+  "development": {
+    "n": 28,
+    "whole": 15,
+    "split": 22,
+    "failures": [
+      [
+        "Just ahead of impact run the footage at half speed",
+        "0110",
+        "0021"
+      ],
+      [
+        "run the footage at half speed Just ahead of impact",
+        "0110",
+        "0021"
+      ],
+      [
+        "As the ball strikes the barrier give the view a jolt",
+        "0000",
+        "1000"
+      ],
+      [
+        "give the view a jolt As the ball strikes the barrier",
+        "0000",
+        "1000"
+      ],
+      [
+        "Immediately after contact do not reduce the playback rate",
+        "0211",
+        "0210"
+      ],
+      [
+        "do not reduce the playback rate Immediately after contact",
+        "0211",
+        "0210"
+      ]
+    ],
+    "same_reversed": 14
+  },
+  "previous": {
+    "n": 16,
+    "whole": 11,
+    "split": 13,
+    "failures": [
+      [
+        "As the ball strikes the barrier give the view a jolt",
+        "0000",
+        "1000"
+      ],
+      [
+        "Run the footage at half speed just ahead of impact",
+        "0110",
+        "0021"
+      ],
+      [
+        "If it makes contact reduce the playback rate",
+        "0010",
+        "1010"
+      ]
+    ]
+  }
+}

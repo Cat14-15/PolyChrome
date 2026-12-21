@@ -1,0 +1,638 @@
+[
+  {
+    "mode": "baseline",
+    "rows": [
+      {
+        "task": 0,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "ms": 822.39
+      },
+      {
+        "task": 1,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "ms": 825.44
+      },
+      {
+        "task": 2,
+        "expected": [
+          [
+            11,
+            23,
+            1
+          ],
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 172.67
+      },
+      {
+        "task": 3,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 151.32
+      },
+      {
+        "task": 4,
+        "expected": [
+          [
+            25,
+            30,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 159.63
+      },
+      {
+        "task": 5,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "forbid",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 163.79
+      },
+      {
+        "task": 6,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 165.02
+      },
+      {
+        "task": 7,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 157.34
+      }
+    ],
+    "total_ms": 2617.6,
+    "counts": {}
+  },
+  {
+    "mode": "shared",
+    "rows": [
+      {
+        "task": 0,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "ms": 760.03
+      },
+      {
+        "task": 1,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "ms": 772.32
+      },
+      {
+        "task": 2,
+        "expected": [
+          [
+            11,
+            23,
+            1
+          ],
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.69
+      },
+      {
+        "task": 3,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.53
+      },
+      {
+        "task": 4,
+        "expected": [
+          [
+            25,
+            30,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.4
+      },
+      {
+        "task": 5,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "forbid",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.36
+      },
+      {
+        "task": 6,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 0.65
+      },
+      {
+        "task": 7,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 1.08
+      }
+    ],
+    "total_ms": 1536.06,
+    "counts": {
+      "language_calls": 12,
+      "visual_calls": 2,
+      "verified_exports": 2
+    }
+  },
+  {
+    "mode": "shared",
+    "rows": [
+      {
+        "task": 0,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "ms": 780.21
+      },
+      {
+        "task": 1,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "ms": 772.8
+      },
+      {
+        "task": 2,
+        "expected": [
+          [
+            11,
+            23,
+            1
+          ],
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.59
+      },
+      {
+        "task": 3,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.39
+      },
+      {
+        "task": 4,
+        "expected": [
+          [
+            25,
+            30,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.36
+      },
+      {
+        "task": 5,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "forbid",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 0.35
+      },
+      {
+        "task": 6,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 0.47
+      },
+      {
+        "task": 7,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 0.52
+      }
+    ],
+    "total_ms": 1555.69,
+    "counts": {
+      "language_calls": 12,
+      "visual_calls": 2,
+      "verified_exports": 2
+    }
+  },
+  {
+    "mode": "baseline",
+    "rows": [
+      {
+        "task": 0,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "ms": 802.62
+      },
+      {
+        "task": 1,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "status": "verified",
+        "written": true,
+        "correct": true,
+        "actual": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "ms": 760.3
+      },
+      {
+        "task": 2,
+        "expected": [
+          [
+            11,
+            23,
+            1
+          ],
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 156.12
+      },
+      {
+        "task": 3,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 158.69
+      },
+      {
+        "task": 4,
+        "expected": [
+          [
+            25,
+            30,
+            0
+          ]
+        ],
+        "status": "unparsed",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 158.79
+      },
+      {
+        "task": 5,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "forbid",
+        "written": false,
+        "correct": false,
+        "actual": [],
+        "ms": 171.27
+      },
+      {
+        "task": 6,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 151.36
+      },
+      {
+        "task": 7,
+        "expected": [],
+        "status": "forbid",
+        "written": false,
+        "correct": true,
+        "actual": [],
+        "ms": 149.54
+      }
+    ],
+    "total_ms": 2508.69,
+    "counts": {}
+  }
+]

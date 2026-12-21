@@ -1,0 +1,22 @@
+{
+  "rules": [
+    76,
+    77
+  ],
+  "bytes": 3728,
+  "recombined": {
+    "n": 1600,
+    "exact": 1488,
+    "wrong": 0
+  },
+  "development": {
+    "n": 28,
+    "exact": 0,
+    "wrong": 0
+  },
+  "previous": {
+    "n": 16,
+    "exact": 2,
+    "wrong": 0
+  }
+}

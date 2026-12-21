@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Polychrome · Chroma &amp; Luma</title>
+  <link rel="stylesheet" href="../vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" data-h="prism" aria-hidden="true"></div>
+  <div class="aurora" data-h="chroma" aria-hidden="true"></div>
+  <div class="aurora" data-h="luma" aria-hidden="true"></div>
+  <div class="aurora" data-h="cyan" aria-hidden="true"></div>
+  <div class="aurora" data-h="crimson" aria-hidden="true"></div>
+  <div class="aurora" data-h="amber" aria-hidden="true"></div>
+  <div class="aurora" data-h="quartz" aria-hidden="true"></div>
+  <div class="aurora" data-h="violet" aria-hidden="true"></div>
+  <div class="aurora" data-h="jade" aria-hidden="true"></div>
+  <div class="aurora" data-h="iris" aria-hidden="true"></div>
+  <canvas id="light-flow" aria-hidden="true"></canvas>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="sb-head">
+        <div class="brand">
+          <span class="logo" aria-hidden="true"></span>
+          <div class="brand-text"><strong>Polychrome</strong><small>CELNUA</small></div>
+        </div>
+        <div class="sb-tools">
+          <button id="search-toggle" class="icon-btn" type="button" title="대화 검색 (Ctrl+K)" aria-label="대화 검색"><i data-i="search"></i></button>
+          <button id="collapse" class="icon-btn" type="button" title="사이드바 접기 (Ctrl+B)" aria-label="사이드바 접기"><i data-i="panel"></i></button>
+        </div>
+      </div>
+
+      <div id="search-wrap" class="search-wrap" hidden>
+        <input id="search" type="search" placeholder="대화 검색" autocomplete="off">
+      </div>
+
+      <button id="new-chat" class="nav-row" type="button" title="새 대화 (Ctrl+N) · 시크릿은 새 대화 화면 오른쪽 위에서"><i data-i="newchat"></i><span>새 대화</span></button>
+      <button id="space-btn" class="nav-row" type="button" title="지금까지 만든 그림을 모아 보고, 편집 기록을 봅니다"><i data-i="space"></i><span>스페이스</span></button>
+
+      <nav id="chat-list" class="chat-list" aria-label="대화 목록"></nav>
+      <button id="trash-row" class="nav-row trash-row" type="button" hidden title="지운 대화는 30일 동안 여기 있다가 자동으로 지워집니다"><i data-i="trash"></i><span>최근 삭제</span><small id="trash-n"></small></button>
+
+      <div class="profile-wrap">
+        <div class="profile">
+          <button id="profile-btn" class="profile-btn" type="button" aria-label="프로필 설정">
+            <span id="avatar" class="avatar" aria-hidden="true">U</span>
+            <span class="pinfo"><strong id="pname">사용자</strong><small>이 PC에서 실행 중</small></span>
+          </button>
+        </div>
+      </div>
+
+      <div id="resizer" class="resizer" role="separator" aria-orientation="vertical" aria-label="사이드바 크기 조절 (더블클릭: 기본 크기)" tabindex="0"></div>
+    </aside>
+
+    <!-- slim rail shown instead of the sidebar when it is closed -->
+    <nav class="rail" id="rail" aria-label="빠른 메뉴">
+      <div class="rail-top">
+        <button id="expand" class="icon-btn" type="button" title="사이드바 열기 (Ctrl+B)" aria-label="사이드바 열기"><i data-i="panel"></i></button>
+        <button id="rail-new" class="icon-btn" type="button" title="새 대화" aria-label="새 대화"><i data-i="newchat"></i></button>
+        <button id="rail-search" class="icon-btn" type="button" title="대화 검색 (Ctrl+K)" aria-label="대화 검색"><i data-i="search"></i></button>
+      </div>
+      <div class="rail-bottom">
+        <button id="rail-profile" class="rail-avatar" type="button" aria-label="프로필 설정"><span class="avatar" aria-hidden="true">U</span></button>
+      </div>
+    </nav>
+
+    <div id="pop" class="pop" role="menu" aria-label="프로필 메뉴" hidden>
+      <div class="pop-who"><span class="avatar" aria-hidden="true">U</span><span class="pop-who-t"><b id="pop-who-name">사용자</b><small>이 컴퓨터에서 실행 중</small></span></div>
+      <div class="pop-sep"></div>
+      <button type="button" class="pop-item" role="menuitem" data-act="profile"><i data-i="user"></i><span>프로필</span></button>
+      <button type="button" class="pop-item" role="menuitem" data-act="settings"><i data-i="gear"></i><span>설정</span><kbd>Ctrl+,</kbd></button>
+      <div class="pop-sep"></div>
+      <div class="pop-help">
+        <button type="button" class="pop-item" id="pop-help-btn" role="menuitem" aria-haspopup="menu" aria-expanded="false"><i data-i="help"></i><span>도움말</span><i class="pop-arrow" data-i="fwd"></i></button>
+        <div class="pop-sub" id="pop-sub" role="menu" hidden>
+          <button type="button" class="pop-item" role="menuitem" data-act="guide"><i data-i="book"></i><span>사용법과 새 기능</span></button>
+          <div class="pop-sep"></div>
+          <button type="button" class="pop-item" role="menuitem" data-act="phone"><i data-i="phone"></i><span>휴대폰 연결</span></button>
+          <button type="button" class="pop-item" role="menuitem" data-act="keys"><i data-i="kbd"></i><span>키보드 단축키</span><kbd>Ctrl+/</kbd></button>
+        </div>
+      </div>
+    </div>
+
+      <header class="topbar">
+        <div class="top-left"><button id="m-nav" class="icon-btn m-nav" type="button" aria-label="대화 목록" title="대화 목록"><i data-i="menu"></i></button><span id="incog-badge" class="incog-badge" hidden><i data-i="incog"></i>시크릿 대화</span><span id="top-title" class="top-title"></span></div>
+        <div class="top-actions">
+          <span id="status" class="status"><i class="dot"></i><span>대기 중</span></span>
+          <button id="incog-btn" class="incog-btn" type="button" title="시크릿 대화 — 대화 목록과 파일에 남지 않습니다 (Ctrl+Shift+N)" aria-pressed="false"><i data-i="incog"></i><span>시크릿</span></button>
+          <button id="panel-btn" class="icon-btn" type="button" title="변경 사항 · 파일 · 자료 (Ctrl+.)" aria-label="변경 사항·파일·자료 패널" aria-pressed="false"><i data-i="files"></i></button>
+        </div>
+      </header>
+    <main class="main">
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div id="empty" class="empty">
+          <div class="logo big" aria-hidden="true"></div>
+          <h1>무엇을 도와드릴까요?</h1>
+          <p>질문하거나 작업을 지시하세요</p>
+          <div class="chips" id="suggestions"></div>
+        </div>
+      </section>
+
+      <footer class="composer-wrap">
+        <button id="to-bottom" class="to-bottom" type="button" hidden aria-label="맨 아래로" title="맨 아래로"></button>
+        <form id="composer" class="composer">
+          <div id="queue-list" class="queue-list" hidden></div>
+          <div id="swap-note" class="swap-note" role="status" hidden></div>
+          <div id="attach-chips" class="attach-chips" hidden></div>
+          <div id="suggest-pop" class="suggest-pop" role="listbox" hidden></div>
+          <div class="mention-field"><textarea id="input" rows="1" placeholder="질문하거나 작업을 지시하세요" autofocus></textarea></div>
+          <div id="rec-bar" class="rec-bar" hidden>
+            <span class="rec-dot" aria-hidden="true"></span>
+            <canvas id="rec-wave" class="rec-wave" height="28"></canvas>
+            <span id="rec-time" class="rec-time">0:00</span>
+            <button id="rec-cancel" class="icon-btn rec-x" type="button" aria-label="녹음 취소" title="취소 (Esc)"><i data-i="x"></i></button>
+            <button id="rec-done" class="rec-ok" type="button" aria-label="녹음 끝내고 받아쓰기" title="끝내고 받아쓰기 (Enter)"><i data-i="check"></i></button>
+          </div>
+          <div class="c-row">
+            <div class="menu-wrap">
+              <button id="plus" class="plus-btn" type="button" aria-label="추가" title="파일·사진 추가 (Ctrl+U)"><i data-i="plus"></i></button>
+              <div id="plus-menu" class="menu left" hidden>
+                <button id="m-file" class="menu-item" type="button"><span class="ic"><i data-i="clip"></i></span><span class="mi-t"><strong>파일 또는 사진 추가</strong><small>코드·텍스트·사진·영상</small></span><kbd class="mi-k">Ctrl+U</kbd></button>
+                <button id="m-camera" class="menu-item" type="button"><span class="ic"><i data-i="camera"></i></span><span class="mi-t"><strong>사진 찍기</strong></span></button>
+                <button id="m-capture" class="menu-item" type="button" aria-haspopup="dialog"><span class="ic"><i data-i="monitor"></i></span><span class="mi-t"><strong>화면 캡처·녹화</strong><small>전체 화면 또는 이 앱 창</small></span><i data-i="chev"></i></button>
+                <button id="m-folder" class="menu-item" type="button"><span class="ic"><i data-i="folder"></i></span><span class="mi-t"><strong>폴더 연결</strong></span></button>
+                <button id="m-slash" class="menu-item" type="button"><span class="ic"><i data-i="slash"></i></span><span class="mi-t"><strong>슬래시 명령어</strong></span></button>
+                <button id="m-web" class="menu-item" type="button" aria-pressed="false"><span class="ic"><i data-i="globe"></i></span><span class="mi-t"><strong>웹 검색 (Amber)</strong><small id="m-web-s">꺼짐</small></span></button>
+              </div>
+            </div>
+            <div class="menu-wrap">
+              <button id="access-btn" class="chip-btn" type="button" title="모델이 할 수 있는 작업 범위"><i data-i="gear"></i><span id="access-label">읽기 전용</span></button>
+              <div id="access-menu" class="menu left" aria-label="작업 승인 및 인터넷" hidden>
+                <div class="scope-tabs" role="group" aria-label="설정 선택">
+                  <button type="button" aria-controls="access-options" aria-pressed="true"><i data-i="shield"></i>작업 승인</button>
+                  <button type="button" aria-controls="net-menu" aria-pressed="false"><i data-i="globe"></i>인터넷 연결</button>
+                </div>
+                <div id="access-options" role="listbox" aria-label="작업 승인"></div>
+                <div id="net-menu" hidden class="net-menu" role="group" aria-label="인터넷 연결"></div>
+              </div>
+            </div>
+            <button id="web-chip" class="chip-btn" type="button" title="웹 검색 켜짐 — 클릭하면 끕니다" hidden><i data-i="globe"></i><span>웹</span></button>
+            <button id="folder" class="chip-btn" type="button" title="클릭: 폴더 변경 / 우클릭: 연결 해제" hidden><i data-i="folder"></i><span></span></button>
+            <span class="grow"></span>
+            <div class="ctx" data-ctx></div>
+            <div class="model-sel">
+              <button id="model-btn" class="model-btn" type="button" aria-haspopup="dialog" aria-controls="model-panel" aria-expanded="false"></button>
+              <div id="model-panel" class="menu" role="dialog" aria-label="모델과 생각 정도" hidden>
+                <div id="effort-view">
+                  <button type="button" id="choose-model" aria-controls="head-picker"></button>
+                  <div class="effort-track">
+                    <input id="effort-range" type="range" min="0" max="2" step="1" aria-label="생각 정도">
+                    <div id="effort-steps" aria-hidden="true"></div>
+                  </div>
+                </div>
+                <div id="model-view" hidden>
+                  <button id="model-back" type="button"><i data-i="chev"></i>모델 선택</button>
+                  <div id="head-picker" role="listbox" aria-label="모델 선택"></div>
+                </div>
+              </div>
+            </div>
+            <button id="pet-btn" class="mic-btn" type="button" aria-label="Jade Orb 모드" title="Orb 모드: 화면 위에 Jade 를 띄웁니다 (Alt+J 부르기·대화창 열고 닫기 / Alt+M 말하기)"><i data-i="pet"></i></button>
+            <button id="voice-btn" class="mic-btn" type="button" aria-label="음성 대화" title="음성 대화 (Ctrl+Shift+Space)"><i data-i="wave"></i></button>
+            <button id="mic" class="mic-btn" type="button" aria-label="음성으로 입력" title="길게 눌러 녹음 · 한 번 누르면 시작, 다시 누르면 받아쓰기"><i data-i="mic"></i></button>
+            <button id="send" class="send-fab" type="submit" aria-label="전송" title="전송 (Enter)"><i data-i="up"></i></button>
+          </div>
+        </form>
+
+      </footer>
+    </main>
+    <aside id="side" class="side" hidden aria-label="변경 사항과 파일">
+      <div id="side-resizer" class="side-resizer" role="separator" aria-orientation="vertical" aria-label="패널 너비 조절" tabindex="0" title="끌어서 너비 조절 · 두 번 클릭하면 기본 너비"></div>
+      <div class="side-tabs" role="tablist">
+        <button type="button" class="side-tab" data-tab="changes" role="tab">변경 사항</button>
+        <button type="button" class="side-tab" data-tab="files" role="tab">파일</button>
+        <button type="button" class="side-tab" data-tab="kb" role="tab">자료</button>
+        <button type="button" class="side-tab" data-tab="preview" role="tab">미리 보기</button>
+        <button type="button" id="side-close" class="icon-btn" aria-label="패널 닫기" title="닫기"><i data-i="x"></i></button>
+      </div>
+      <input id="side-filter" class="side-filter" type="search" placeholder="파일 이름으로 찾기" autocomplete="off" hidden>
+      <div id="side-body" class="side-body"></div>
+      <div id="side-preview" class="side-preview" hidden></div>
+    </aside>
+  </div>
+  <div id="voice" class="voice" hidden data-phase="idle">
+    <canvas id="vz-canvas" class="vz-canvas"></canvas>
+    <header class="vz-top">
+      <button id="vz-close" class="vz-icon" type="button" aria-label="음성 대화 닫기" title="닫기 (Esc)"><i data-i="x"></i></button>
+      <div class="vz-brand">POLYCHROME</div>
+      <span class="vz-grow"></span>
+      <button id="vz-panel-btn" class="vz-icon" type="button" aria-label="진행·답변 패널 보이기/숨기기" title="패널 보이기/숨기기"><i data-i="panel"></i></button>
+    </header>
+    <div class="vz-center">
+      <div class="vz-headwrap"><button id="vz-head" class="vz-head" type="button" title="모델 바꾸기"><i></i><b>Luma</b><span hidden></span><em></em></button><div id="vz-heads" class="vz-heads" hidden></div></div>
+      <div class="vz-statewrap"><span id="vz-state" class="vz-state">대기</span><span id="vz-dots" class="vz-dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+      <div id="vz-me" class="vz-me"></div>
+      <div id="vz-me-att" class="vz-me-att"></div>
+      <div id="vz-hint" class="vz-hint"></div>
+    </div>
+    <aside id="vz-panel" class="vz-panel">
+      <div id="vz-grip" class="vz-grip" title="끌어서 크기 조절"></div>
+      <div id="vz-att" class="vz-att" hidden><div id="vz-att-h" class="vz-ph">첨부</div><div id="vz-att-list" class="vz-att-list"></div><div class="vz-rule"></div></div>
+      <div class="vz-ph" id="vz-log-h">진행</div>
+      <ol id="vz-log" class="vz-log"></ol>
+      <div class="vz-rule"></div>
+      <div class="vz-ph">답변</div>
+      <div id="vz-answer" class="vz-answer"></div>
+    </aside>
+    <form id="vz-form" class="vz-input" autocomplete="off">
+      <button id="vz-mic" class="vz-mic" type="button" aria-label="말하기" title="말하기 (Space)"><i data-i="mic"></i></button>
+      <div id="vz-sg" class="vz-sg" role="listbox" hidden></div>
+      <input id="vz-text" type="text" placeholder="말하거나 입력하세요" />
+      <button id="vz-send" class="vz-send" type="submit" aria-label="보내기" title="보내기 (Enter)"><i class="ic-up" data-i="up"></i><i class="ic-stop" data-i="stop"></i></button>
+    </form>
+  </div>
+  <div id="cam" class="cam" hidden role="dialog" aria-label="사진 찍기">
+    <div class="cam-box">
+      <div class="cam-top"><span class="cam-title">사진 찍기</span><span id="cam-msg" class="cam-msg"></span><button id="cam-close" class="cam-x" type="button" aria-label="닫기" title="닫기 (Esc)"><i data-i="x"></i></button></div>
+      <div class="cam-view"><video id="cam-video" autoplay playsinline muted></video><canvas id="cam-shot" hidden></canvas></div>
+      <div class="cam-bar">
+        <button id="cam-switch" class="cam-btn" type="button" hidden>카메라 바꾸기</button>
+        <button id="cam-take" class="cam-shutter" type="button" aria-label="찍기" title="찍기 (Space)"></button>
+        <button id="cam-retake" class="cam-btn" type="button" hidden>다시 찍기</button>
+        <button id="cam-use" class="cam-btn primary" type="button" hidden>첨부하기</button>
+      </div>
+    </div>
+  </div>
+  <script src="voice.js"></script>
+  <script src="sfx.js"></script>
+  <script src="intervention.js"></script>
+  <script src="voicemode.js"></script>
+  <script src="qr.js"></script>
+  <script src="suggest.js"></script>
+  <script src="glbview.js"></script>
+  <script src="../vendor/katex/katex.min.js"></script>
+  <script src="recall.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

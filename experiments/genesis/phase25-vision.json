@@ -1,0 +1,50 @@
+[
+  {
+    "task": 0,
+    "expected_anchor": 29,
+    "observed_anchor": 29,
+    "expected_event": 29,
+    "predicted_event": 29,
+    "geometric_event": 29
+  },
+  {
+    "task": 1,
+    "expected_anchor": 27,
+    "observed_anchor": 27,
+    "expected_event": 27,
+    "predicted_event": 27,
+    "geometric_event": 27
+  },
+  {
+    "task": 2,
+    "expected_anchor": 23,
+    "observed_anchor": 23,
+    "expected_event": 23,
+    "predicted_event": 23,
+    "geometric_event": 23
+  },
+  {
+    "task": 3,
+    "expected_anchor": 35,
+    "observed_anchor": 35,
+    "expected_event": 35,
+    "predicted_event": 35,
+    "geometric_event": 35
+  },
+  {
+    "task": 4,
+    "expected_anchor": 25,
+    "observed_anchor": 25,
+    "expected_event": null,
+    "predicted_event": null,
+    "geometric_event": null
+  },
+  {
+    "task": 5,
+    "expected_anchor": 28,
+    "observed_anchor": 28,
+    "expected_event": null,
+    "predicted_event": null,
+    "geometric_event": null
+  }
+]

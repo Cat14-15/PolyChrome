@@ -1,0 +1,28 @@
+{
+ "mode": "gloss",
+ "at": "2026-12-07T15:31:31.833Z",
+ "tally": {
+  "ko": {
+   "n": 60,
+   "doc": 56,
+   "chunk": 53
+  },
+  "en": {
+   "n": 40,
+   "doc": 37,
+   "chunk": 37
+  }
+ },
+ "fails": [
+  "오브젝트를 앞으로 이동시키는 함수  [정답 UnityEngine.Transform.Translate]  추가어: GameObject Object forward Translate position MovePosition move  -> GridBrushBase, GameObject, Rigidbody2D",
+  "두 점 사이 거리 구하기  [정답 UnityEngine.Vector3.Distance]  추가어: Distance magnitude  -> Vector2, Vector2Int, PointEffector2D",
+  "두 위치 사이를 부드럽게 보간  [정답 UnityEngine.Vector3.Lerp]  추가어: Lerp SmoothDamp Slerp position  -> Vector3, Vector3, Vector3",
+  "프리팹 복제해서 생성하기  [정답 UnityEngine.Object.Instantiate]  추가어: Instantiate prefab  -> UnityEditor.PrefabUtility, UnityEditor.PrefabType, Kotlin/idioms.md#Instantiate an abstract class",
+  "값을 최소 최대 사이로 제한하기  [정답 UnityEngine.Mathf.Clamp]  추가어: Clamp Min min Max max value  -> Math, Runtime.InteropServices.NFloat, Math",
+  "무작위 숫자 범위 안에서 뽑기  [정답 UnityEngine.Random.Range]  추가어: OverlapSphere OverlapCircle Random Range  -> Random, Physics2D, PhysicsScene2D",
+  "리스트에서 조건에 맞는 것만 고르기 링크  [정답 System.Linq.Enumerable.Where]  추가어: Where FindAll List Select Linq Enumerable  -> Collections.Generic.List, Linq.Enumerable, Collections.Immutable.ImmutableList",
+  "Instantiate prefab  [정답 UnityEngine.Object.Instantiate]  추가어: -  -> UnityEditor.PrefabUtility, UnityEditor.PrefabType, Kotlin/idioms.md#Instantiate an abstract class",
+  "Random Range integer  [정답 UnityEngine.Random.Range]  추가어: -  -> Random, Random, Unity.Mathematics.Random",
+  "int Parse string  [정답 System.Int32.Parse]  추가어: String Int32  -> IntPtr, UGameplayStatics, MDN css/guides/colors/color_mixer/index.md"
+ ]
+}

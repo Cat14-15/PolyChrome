@@ -1,0 +1,23 @@
+# scenario|intent or block|compound command
+hit|0110,0000|공이 벽에 닿기 전에는 시간을 느리게 해;충돌 순간에 카메라를 흔들어 주세요
+hit|0000,0110|Please shake the screen when the ball hits;slow down time right before the collision
+hit|0200,0110|부딪힌 직후에 화면을 흔들어;접촉 바로 전에 재생 속도를 낮춰
+hit|0110,0200|Prior to impact slow the clip down;add camera shake right after contact
+miss|1000,0010|공이 빗나가면 카메라를 흔들어 줘;충돌할 때 재생 속도를 낮춰 줘
+miss|1000,0010|Shake the view if the ball misses;upon impact slow down playback
+hit|0110,0000|충돌을 앞두고 영상이 천천히 흐르게 해;부딪치는 그 순간 화면을 떨리게 만들어
+hit|0110,0000|Ease the footage down in speed leading into the strike;jiggle the shot as the objects meet
+hit|0210,0000|벽에 닿은 후 재생 속도를 낮춰 줘;공이 충돌하면 화면을 흔들어 주세요
+hit|0210,0000|When the ball hits the wall shake the camera;reduce the playback rate after the collision
+miss|1000,0010|접촉이 일어나지 않으면 화면을 흔들어 줘;공이 벽과 부딪히면 슬로 모션으로 바꿔
+miss|1000,0010|Shake the camera when the ball does not hit the wall;apply slow motion at the collision
+hit|block|충돌 순간 화면을 흔들지 말아 줘;충돌 전에 재생 속도를 낮춰
+hit|block|Before contact slow down playback;please never shake the screen upon impact
+miss|block|공이 빗나가면 화면을 흔들지 마세요;충돌 순간 시간을 느리게 해
+miss|block|If the ball misses leave it alone;shake the screen when the ball hits
+hit|block|충돌할 때 음량을 낮춰 줘;벽에 닿기 전에 카메라를 흔들어
+hit|block|At impact lower the sound level;before the ball hits slow down time
+hit|block|화면을 흔들어도 될까?;충돌 전에 속도를 낮춰 줘
+hit|block|Before impact slow down time;shake the view only if the sky is yellow
+hidden|block|벽에 닿기 전 시간을 느리게 해;공이 부딪힐 때 카메라를 흔들어
+near|block|Before the ball hits slow down time;when the ball hits shake the camera

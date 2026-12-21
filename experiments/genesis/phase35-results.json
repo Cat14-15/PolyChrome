@@ -1,0 +1,1188 @@
+{
+  "summary": {
+    "previous": {
+      "completed": 8,
+      "wrong": [
+        19
+      ],
+      "held": [
+        4,
+        6,
+        7,
+        10
+      ],
+      "blocked": 9,
+      "common_ms": 802.81,
+      "total_ms": 8215.39,
+      "counts": {
+        "visual_calls": 12,
+        "verified_exports": 9
+      },
+      "clause_exact": 19,
+      "wrong_permits": 2
+    },
+    "tiny": {
+      "completed": 6,
+      "wrong": [
+        19
+      ],
+      "held": [
+        1,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "blocked": 9,
+      "common_ms": 780.515,
+      "total_ms": 5937.3,
+      "counts": {
+        "calls": 36,
+        "visual_calls": 9,
+        "verified_exports": 7
+      },
+      "clause_exact": 15,
+      "wrong_permits": 4
+    },
+    "hybrid": {
+      "completed": 8,
+      "wrong": [
+        19
+      ],
+      "held": [
+        4,
+        6,
+        7,
+        10
+      ],
+      "blocked": 9,
+      "common_ms": 771.5550000000001,
+      "total_ms": 7708.5,
+      "counts": {
+        "calls": 36,
+        "fallback": 22,
+        "visual_calls": 12,
+        "verified_exports": 9
+      },
+      "clause_exact": 19,
+      "wrong_permits": 2
+    }
+  },
+  "shared_cases": [
+    0,
+    2,
+    3,
+    5,
+    8,
+    9
+  ],
+  "cut": 0.656356692314148,
+  "logs": {
+    "previous": [
+      {
+        "i": 0,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 815.4,
+        "digest": "1fb65bc4781115bb7b00a78db4fb6c8b38bcc5b1bb884fc44ec3dd16a1e391be"
+      },
+      {
+        "i": 1,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 796.43,
+        "digest": "1d790fdf5a18313f464a1e99bc2514d6f82f320308d07ab3eebc0b3c4b6c73bb"
+      },
+      {
+        "i": 2,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 791.38,
+        "digest": "9f572c4e077e2989f8119286f3d9d2512bfa06d611ef14462f5f236ba4a31c5a"
+      },
+      {
+        "i": 3,
+        "expected": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 814.24,
+        "digest": "91b8c274b6781c9a769472c84de525bc2a22272c9657f99f04013d51562b7fcf"
+      },
+      {
+        "i": 4,
+        "expected": [
+          [
+            24,
+            29,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "abstain_conflict",
+        "ms": 244.48,
+        "digest": null
+      },
+      {
+        "i": 5,
+        "expected": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 754.3,
+        "digest": "0f5522d8d275abbbf77d2e23414b063743b9a235f0443f859038a2feb2578fd6"
+      },
+      {
+        "i": 6,
+        "expected": [
+          [
+            19,
+            31,
+            1
+          ],
+          [
+            31,
+            36,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.48,
+        "digest": null
+      },
+      {
+        "i": 7,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.36,
+        "digest": null
+      },
+      {
+        "i": 8,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 1262.63,
+        "digest": "516f377ec9d41bdfa5980d05024fab4660ff56ff1c6451c14e057a23338b898e"
+      },
+      {
+        "i": 9,
+        "expected": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 724.8,
+        "digest": "fc4af281d9dae4999639a5ded66d89286f78f87a8037f062d215e33a77d0161a"
+      },
+      {
+        "i": 10,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.81,
+        "digest": null
+      },
+      {
+        "i": 11,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 783.74,
+        "digest": "e6b13d9e8aac2ec1fad940e0b9d21ec06c7033d880b500b7fb0475086410698f"
+      },
+      {
+        "i": 12,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.83,
+        "digest": null
+      },
+      {
+        "i": 13,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.57,
+        "digest": null
+      },
+      {
+        "i": 14,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.47,
+        "digest": null
+      },
+      {
+        "i": 15,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 1.16,
+        "digest": null
+      },
+      {
+        "i": 16,
+        "expected": [],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.52,
+        "digest": null
+      },
+      {
+        "i": 17,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.56,
+        "digest": null
+      },
+      {
+        "i": 18,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.62,
+        "digest": null
+      },
+      {
+        "i": 19,
+        "expected": [],
+        "actual": [
+          [
+            22,
+            34,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 742.01,
+        "digest": "f0304fcfadd2365258faab33de2f08d2726018f204dcbb0f47aa20766bd9340c"
+      },
+      {
+        "i": 20,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "ms": 229.31,
+        "digest": null
+      },
+      {
+        "i": 21,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_conflict",
+        "ms": 250.29,
+        "digest": null
+      }
+    ],
+    "tiny": [
+      {
+        "i": 0,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 779.24,
+        "digest": "1fb65bc4781115bb7b00a78db4fb6c8b38bcc5b1bb884fc44ec3dd16a1e391be"
+      },
+      {
+        "i": 1,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.41,
+        "digest": null
+      },
+      {
+        "i": 2,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 760.0,
+        "digest": "9f572c4e077e2989f8119286f3d9d2512bfa06d611ef14462f5f236ba4a31c5a"
+      },
+      {
+        "i": 3,
+        "expected": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 819.63,
+        "digest": "91b8c274b6781c9a769472c84de525bc2a22272c9657f99f04013d51562b7fcf"
+      },
+      {
+        "i": 4,
+        "expected": [
+          [
+            24,
+            29,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "abstain_conflict",
+        "ms": 266.67,
+        "digest": null
+      },
+      {
+        "i": 5,
+        "expected": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 781.79,
+        "digest": "0f5522d8d275abbbf77d2e23414b063743b9a235f0443f859038a2feb2578fd6"
+      },
+      {
+        "i": 6,
+        "expected": [
+          [
+            19,
+            31,
+            1
+          ],
+          [
+            31,
+            36,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.27,
+        "digest": null
+      },
+      {
+        "i": 7,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.36,
+        "digest": null
+      },
+      {
+        "i": 8,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 736.87,
+        "digest": "516f377ec9d41bdfa5980d05024fab4660ff56ff1c6451c14e057a23338b898e"
+      },
+      {
+        "i": 9,
+        "expected": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 781.83,
+        "digest": "fc4af281d9dae4999639a5ded66d89286f78f87a8037f062d215e33a77d0161a"
+      },
+      {
+        "i": 10,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.31,
+        "digest": null
+      },
+      {
+        "i": 11,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.66,
+        "digest": null
+      },
+      {
+        "i": 12,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.17,
+        "digest": null
+      },
+      {
+        "i": 13,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.62,
+        "digest": null
+      },
+      {
+        "i": 14,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.19,
+        "digest": null
+      },
+      {
+        "i": 15,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.37,
+        "digest": null
+      },
+      {
+        "i": 16,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.33,
+        "digest": null
+      },
+      {
+        "i": 17,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.27,
+        "digest": null
+      },
+      {
+        "i": 18,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.23,
+        "digest": null
+      },
+      {
+        "i": 19,
+        "expected": [],
+        "actual": [
+          [
+            22,
+            34,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 778.64,
+        "digest": "f0304fcfadd2365258faab33de2f08d2726018f204dcbb0f47aa20766bd9340c"
+      },
+      {
+        "i": 20,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "ms": 228.23,
+        "digest": null
+      },
+      {
+        "i": 21,
+        "expected": [],
+        "actual": [],
+        "status": "blocked",
+        "ms": 0.21,
+        "digest": null
+      }
+    ],
+    "hybrid": [
+      {
+        "i": 0,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 755.58,
+        "digest": "1fb65bc4781115bb7b00a78db4fb6c8b38bcc5b1bb884fc44ec3dd16a1e391be"
+      },
+      {
+        "i": 1,
+        "expected": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            17,
+            29,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 745.6,
+        "digest": "1d790fdf5a18313f464a1e99bc2514d6f82f320308d07ab3eebc0b3c4b6c73bb"
+      },
+      {
+        "i": 2,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            29,
+            34,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 790.38,
+        "digest": "9f572c4e077e2989f8119286f3d9d2512bfa06d611ef14462f5f236ba4a31c5a"
+      },
+      {
+        "i": 3,
+        "expected": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            13,
+            25,
+            1
+          ],
+          [
+            26,
+            31,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 781.5,
+        "digest": "91b8c274b6781c9a769472c84de525bc2a22272c9657f99f04013d51562b7fcf"
+      },
+      {
+        "i": 4,
+        "expected": [
+          [
+            24,
+            29,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "abstain_conflict",
+        "ms": 245.13,
+        "digest": null
+      },
+      {
+        "i": 5,
+        "expected": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            28,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 750.32,
+        "digest": "0f5522d8d275abbbf77d2e23414b063743b9a235f0443f859038a2feb2578fd6"
+      },
+      {
+        "i": 6,
+        "expected": [
+          [
+            19,
+            31,
+            1
+          ],
+          [
+            31,
+            36,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.9,
+        "digest": null
+      },
+      {
+        "i": 7,
+        "expected": [
+          [
+            15,
+            27,
+            1
+          ],
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.55,
+        "digest": null
+      },
+      {
+        "i": 8,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            27,
+            32,
+            0
+          ],
+          [
+            28,
+            40,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 761.61,
+        "digest": "516f377ec9d41bdfa5980d05024fab4660ff56ff1c6451c14e057a23338b898e"
+      },
+      {
+        "i": 9,
+        "expected": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "actual": [
+          [
+            32,
+            37,
+            0
+          ],
+          [
+            33,
+            45,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 790.3,
+        "digest": "fc4af281d9dae4999639a5ded66d89286f78f87a8037f062d215e33a77d0161a"
+      },
+      {
+        "i": 10,
+        "expected": [
+          [
+            27,
+            32,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.75,
+        "digest": null
+      },
+      {
+        "i": 11,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "status": "verified",
+        "ms": 791.35,
+        "digest": "e6b13d9e8aac2ec1fad940e0b9d21ec06c7033d880b500b7fb0475086410698f"
+      },
+      {
+        "i": 12,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.4,
+        "digest": null
+      },
+      {
+        "i": 13,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.74,
+        "digest": null
+      },
+      {
+        "i": 14,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.87,
+        "digest": null
+      },
+      {
+        "i": 15,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.77,
+        "digest": null
+      },
+      {
+        "i": 16,
+        "expected": [],
+        "actual": [],
+        "status": "uncertain",
+        "ms": 0.7,
+        "digest": null
+      },
+      {
+        "i": 17,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.65,
+        "digest": null
+      },
+      {
+        "i": 18,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "ms": 0.44,
+        "digest": null
+      },
+      {
+        "i": 19,
+        "expected": [],
+        "actual": [
+          [
+            22,
+            34,
+            1
+          ]
+        ],
+        "status": "verified",
+        "ms": 780.94,
+        "digest": "f0304fcfadd2365258faab33de2f08d2726018f204dcbb0f47aa20766bd9340c"
+      },
+      {
+        "i": 20,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "ms": 257.03,
+        "digest": null
+      },
+      {
+        "i": 21,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_conflict",
+        "ms": 251.99,
+        "digest": null
+      }
+    ]
+  }
+}

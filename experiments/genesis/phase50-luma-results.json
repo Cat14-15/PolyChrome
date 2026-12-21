@@ -1,0 +1,390 @@
+{
+  "summary": {
+    "paired": {
+      "n": 8,
+      "linear": {
+        "within": 2,
+        "held": 0
+      },
+      "old": {
+        "within": 8,
+        "held": 0
+      },
+      "new": {
+        "within": 8,
+        "held": 0
+      }
+    },
+    "swapped": {
+      "n": 8,
+      "linear": {
+        "within": 2,
+        "held": 0
+      },
+      "old": {
+        "within": 8,
+        "held": 0
+      },
+      "new": {
+        "within": 8,
+        "held": 0
+      }
+    },
+    "vertical": {
+      "n": 8,
+      "linear": {
+        "within": 2,
+        "held": 0
+      },
+      "old": {
+        "within": 8,
+        "held": 0
+      },
+      "new": {
+        "within": 8,
+        "held": 0
+      }
+    },
+    "reverse": {
+      "n": 8,
+      "linear": {
+        "within": 2,
+        "held": 0
+      },
+      "old": {
+        "within": 8,
+        "held": 0
+      },
+      "new": {
+        "within": 8,
+        "held": 0
+      }
+    },
+    "new_motion": {
+      "n": 4,
+      "linear": {
+        "within": 0,
+        "held": 0
+      },
+      "old": {
+        "within": 0,
+        "held": 4
+      },
+      "new": {
+        "within": 4,
+        "held": 0
+      }
+    },
+    "unknown": {
+      "n": 4,
+      "linear": {
+        "within": 0,
+        "held": 0
+      },
+      "old": {
+        "within": 0,
+        "held": 4
+      },
+      "new": {
+        "within": 0,
+        "held": 4
+      }
+    },
+    "occluded": {
+      "n": 4,
+      "linear": {
+        "within": 0,
+        "held": 4
+      },
+      "old": {
+        "within": 0,
+        "held": 4
+      },
+      "new": {
+        "within": 0,
+        "held": 4
+      }
+    }
+  },
+  "rows": {
+    "paired": [
+      {
+        "status": "predicted",
+        "linear": 138.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 76.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 30.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 116.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 64.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 34.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      }
+    ],
+    "swapped": [
+      {
+        "status": "predicted",
+        "linear": 82.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 69.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 19.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 74.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 57.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 37.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      }
+    ],
+    "vertical": [
+      {
+        "status": "predicted",
+        "linear": 76.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 57.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 35.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 136.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 37.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 19.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      }
+    ],
+    "reverse": [
+      {
+        "status": "predicted",
+        "linear": 80.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 41.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 35.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 148.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 37.0,
+        "old": 0.0,
+        "new": 0.0
+      },
+      {
+        "status": "predicted",
+        "linear": 33.0,
+        "old": 0.5,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 0.0,
+        "old": 0.0,
+        "new": 0.0
+      }
+    ],
+    "new_motion": [
+      {
+        "status": "predicted",
+        "linear": 57.0,
+        "old": null,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 54.0,
+        "old": null,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 62.0,
+        "old": null,
+        "new": 0.5
+      },
+      {
+        "status": "predicted",
+        "linear": 115.0,
+        "old": null,
+        "new": 0.5
+      }
+    ],
+    "unknown": [
+      {
+        "status": "unknown",
+        "linear": 20.0,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "unknown",
+        "linear": 16.0,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "unknown",
+        "linear": 9.0,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "unknown",
+        "linear": 9.0,
+        "old": null,
+        "new": null
+      }
+    ],
+    "occluded": [
+      {
+        "status": "not_visible",
+        "linear": null,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "not_visible",
+        "linear": null,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "not_visible",
+        "linear": null,
+        "old": null,
+        "new": null
+      },
+      {
+        "status": "not_visible",
+        "linear": null,
+        "old": null,
+        "new": null
+      }
+    ]
+  },
+  "median_ms": 3.2856000179890543
+}

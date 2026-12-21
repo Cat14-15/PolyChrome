@@ -1,0 +1,17 @@
+﻿text,label,class,meaning
+인트로 앞부분 자르기,0,A,컷
+자막 위치를 아래로 내려,1,B,자막
+배경음 볼륨 낮춰줘,2,C,오디오
+mp4로 저장해 줘,3,D,내보내기
+Trim the last second,0,A,컷
+Replace the subtitle font,1,B,자막
+Mute audio in the intro,2,C,오디오
+Save as MOV,3,D,내보내기
+자막은 건들지 말고 앞의 5초만 삭제,0,A,컷
+볼륨 그대로 두고 화면 속 글씨를 키워,1,B,자막
+내보내지 말고 음악부터 바꿔,2,C,오디오
+자르지 말고 파일을 출력해,3,D,내보내기
+Keep audio but cut the last frame,0,A,컷
+Keep the music and remove captions,1,B,자막
+Do not export. Turn down the voice.,2,C,오디오
+Leave subtitles alone and export the movie,3,D,내보내기

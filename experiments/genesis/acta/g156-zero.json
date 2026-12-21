@@ -1,0 +1,18 @@
+{
+  "browser": {
+    "actions": [],
+    "inferenceMs": 3.119800000000396,
+    "question": "enter \"Cobalt\" into \"Label\", enable \"Preview\", click \"Render\"",
+    "loadMs": 11.948500000000422,
+    "stage": "창 내용 확인",
+    "error": "브라우저에서 접근 가능한 웹 문서가 없습니다.",
+    "control": {
+      "line": 29,
+      "kind": "RuntimeException",
+      "documents": 0
+    },
+    "exitCode": null,
+    "diagnostic": "",
+    "ms": 1737.7156000000004
+  }
+}

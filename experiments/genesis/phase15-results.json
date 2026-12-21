@@ -1,0 +1,46 @@
+{
+  "lookup": {
+    "rows": 320001536,
+    "train": 4096,
+    "test": 1024,
+    "seed": 15001,
+    "original_bytes": 92160,
+    "original_ms": 5.4278,
+    "stage1": {
+      "bytes_per_row": 42,
+      "shared_bytes": 2048,
+      "projected_bytes": 13440066560,
+      "decode_ms": 2.4386,
+      "mean_cosine": 0.9490848183631897,
+      "p05_cosine": 0.9409136772155762,
+      "mean_relative_error": 0.3156299591064453,
+      "within_10pct": 0
+    },
+    "stage2": {
+      "bytes_per_row": 82,
+      "shared_bytes": 4096,
+      "projected_bytes": 26240130048,
+      "decode_ms": 3.2164,
+      "mean_cosine": 0.994438886642456,
+      "p05_cosine": 0.9923598766326904,
+      "mean_relative_error": 0.10549869388341904,
+      "within_10pct": 344
+    },
+    "hybrid": {
+      "fallback_rows": 680,
+      "payload_bytes": 89536,
+      "shared_bytes": 4096,
+      "mean_relative_error": 0.03199288994073868,
+      "max_error": 0.09999546408653259,
+      "decode_ms": 5.2753,
+      "projected_bytes": 27980138400.0
+    }
+  },
+  "bilingual": {
+    "training_strings": 240,
+    "pairs": 30,
+    "same": 30,
+    "both_correct": 30,
+    "abstained_pairs": 0
+  }
+}

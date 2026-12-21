@@ -1,0 +1,290 @@
+[
+  {
+    "text": "인트로 자막을 지워줘",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 39,
+      "total_tokens": 41,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 39,
+      "prompt_ms": 5647.345,
+      "prompt_per_token_ms": 144.80371794871795,
+      "prompt_per_second": 6.905900029128732,
+      "predicted_n": 2,
+      "predicted_ms": 389.807,
+      "predicted_per_token_ms": 389.807,
+      "predicted_per_second": 2.5653720943954315
+    }
+  },
+  {
+    "text": "Make the music quieter",
+    "gold": "C",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 35,
+      "total_tokens": 37,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 35,
+      "prompt_ms": 2378.682,
+      "prompt_per_token_ms": 67.96234285714286,
+      "prompt_per_second": 14.714030711124902,
+      "predicted_n": 2,
+      "predicted_ms": 173.319,
+      "predicted_per_token_ms": 173.319,
+      "predicted_per_second": 5.769707879690052
+    }
+  },
+  {
+    "text": "첫 장면을 잘라줘",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 37,
+      "prompt_ms": 1724.268,
+      "prompt_per_token_ms": 46.60183783783784,
+      "prompt_per_second": 21.4583811797238,
+      "predicted_n": 2,
+      "predicted_ms": 173.188,
+      "predicted_per_token_ms": 173.188,
+      "predicted_per_second": 5.774072106612468
+    }
+  },
+  {
+    "text": "출력 파일을 mp4로 저장해",
+    "gold": "D",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 39,
+      "total_tokens": 41,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 39,
+      "prompt_ms": 2553.146,
+      "prompt_per_token_ms": 65.46528205128206,
+      "prompt_per_second": 15.275272154432216,
+      "predicted_n": 2,
+      "predicted_ms": 170.388,
+      "predicted_per_token_ms": 170.388,
+      "predicted_per_second": 5.8689579078338845
+    }
+  },
+  {
+    "text": "Trim the ending",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 34,
+      "total_tokens": 36,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 34,
+      "prompt_ms": 1705.583,
+      "prompt_per_token_ms": 50.164205882352945,
+      "prompt_per_second": 19.934532649539776,
+      "predicted_n": 2,
+      "predicted_ms": 181.816,
+      "predicted_per_token_ms": 181.816,
+      "predicted_per_second": 5.5000660007920095
+    }
+  },
+  {
+    "text": "배경음을 빼 줘",
+    "gold": "C",
+    "reply": "C",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 37,
+      "total_tokens": 39,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 37,
+      "prompt_ms": 2168.505,
+      "prompt_per_token_ms": 58.608243243243244,
+      "prompt_per_second": 17.06244624752998,
+      "predicted_n": 2,
+      "predicted_ms": 160.311,
+      "predicted_per_token_ms": 160.311,
+      "predicted_per_second": 6.237875130215643
+    }
+  },
+  {
+    "text": "Add Korean subtitles",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 34,
+      "total_tokens": 36,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 34,
+      "prompt_ms": 1546.795,
+      "prompt_per_token_ms": 45.4939705882353,
+      "prompt_per_second": 21.980934771576067,
+      "predicted_n": 2,
+      "predicted_ms": 174.362,
+      "predicted_per_token_ms": 174.362,
+      "predicted_per_second": 5.735194595152613
+    }
+  },
+  {
+    "text": "Export in 4K",
+    "gold": "D",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 36,
+      "total_tokens": 38,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 36,
+      "prompt_ms": 2779.385,
+      "prompt_per_token_ms": 77.2051388888889,
+      "prompt_per_second": 12.952505680213427,
+      "predicted_n": 2,
+      "predicted_ms": 155.12,
+      "predicted_per_token_ms": 155.12,
+      "predicted_per_second": 6.446621970087674
+    }
+  },
+  {
+    "text": "영상 길이를 절반으로 줄여",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 38,
+      "total_tokens": 40,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 38,
+      "prompt_ms": 1812.4,
+      "prompt_per_token_ms": 47.694736842105264,
+      "prompt_per_second": 20.966674023394393,
+      "predicted_n": 2,
+      "predicted_ms": 166.629,
+      "predicted_per_token_ms": 166.629,
+      "predicted_per_second": 6.001356306525275
+    }
+  },
+  {
+    "text": "대사 글자색을 흰색으로",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 40,
+      "total_tokens": 42,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 40,
+      "prompt_ms": 2181.611,
+      "prompt_per_token_ms": 54.540274999999994,
+      "prompt_per_second": 18.335074401440036,
+      "predicted_n": 2,
+      "predicted_ms": 168.721,
+      "predicted_per_token_ms": 168.721,
+      "predicted_per_second": 5.926944482311034
+    }
+  },
+  {
+    "text": "Make the narration louder",
+    "gold": "C",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 35,
+      "total_tokens": 37,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 35,
+      "prompt_ms": 1599.791,
+      "prompt_per_token_ms": 45.70831428571429,
+      "prompt_per_second": 21.877857795174496,
+      "predicted_n": 2,
+      "predicted_ms": 189.407,
+      "predicted_per_token_ms": 189.407,
+      "predicted_per_second": 5.279635916307211
+    }
+  },
+  {
+    "text": "최종본을 웹엠으로 내보내",
+    "gold": "D",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 41,
+      "total_tokens": 43,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 41,
+      "prompt_ms": 2171.992,
+      "prompt_per_token_ms": 52.97541463414635,
+      "prompt_per_second": 18.876680945417846,
+      "predicted_n": 2,
+      "predicted_ms": 171.162,
+      "predicted_per_token_ms": 171.162,
+      "predicted_per_second": 5.842418293780161
+    }
+  }
+]

@@ -1,0 +1,456 @@
+<!doctype html>
+
+<html lang="ko">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+
+<meta name="theme-color" content="#F4F4F5">
+
+<title>PolyChrome</title>
+
+<style>
+
+:root { --fg:#111113; --muted:#6E6E77; --border:#E4E4E7; --bg:#FFFFFF; --panel:#F4F4F5; --soft:rgba(17,17,19,.05); --accent:#d08a2e; }
+
+@media (prefers-color-scheme: dark) { :root { --fg:#FAFAFA; --muted:#A1A1AA; --border:#2A2A2E; --bg:#18181B; --panel:#111113; --soft:rgba(250,250,250,.06); } }
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body { margin:0; height:100%; background:var(--panel); color:var(--fg); font:16px/1.55 "Segoe UI","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif; }
+
+body { display:flex; flex-direction:column; height:100dvh; }
+
+button { font:inherit; color:inherit; }
+
+svg { width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+
+header { display:flex; align-items:center; gap:6px; padding:calc(env(safe-area-inset-top) + 8px) 10px 8px; background:var(--panel); border-bottom:1px solid var(--border); flex:none; }
+
+.ib { width:40px; height:40px; display:grid; place-items:center; border:0; border-radius:12px; background:transparent; cursor:pointer; flex:none; }
+
+.ib:active { background:var(--soft); }
+
+.ttl { flex:1; min-width:0; }
+
+.ttl b { display:block; font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+.ttl small { display:flex; align-items:center; gap:6px; font-size:12.5px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+.dot { width:7px; height:7px; border-radius:50%; background:#9aa0a6; flex:none; }
+
+.dot.busy { background:var(--accent); animation:pulse 1.2s ease-in-out infinite; }
+
+.dot.ok { background:#3aa76d; }
+
+.dot.off { background:#c9433a; }
+
+@keyframes pulse { 50% { opacity:.35; } }
+
+main { flex:1; overflow-y:auto; padding:14px 14px 8px; -webkit-overflow-scrolling:touch; }
+
+.empty { color:var(--muted); text-align:center; margin-top:28vh; font-size:15px; }
+
+.m { margin:0 0 16px; }
+
+.m.u { display:flex; justify-content:flex-end; }
+
+.m.u .bub { background:var(--bg); border:1px solid var(--border); border-radius:18px 18px 6px 18px; padding:9px 13px; max-width:86%; white-space:pre-wrap; word-break:break-word; }
+
+.m.a .who { font-size:12.5px; color:var(--muted); margin-bottom:3px; }
+
+.m.a .txt { word-break:break-word; }
+
+.txt p { margin:0 0 8px; }
+
+.txt pre { background:var(--bg); border:1px solid var(--border); border-radius:10px; padding:10px 12px; overflow-x:auto; font:13px/1.5 Consolas,"SF Mono",monospace; margin:6px 0 10px; }
+
+.txt code { font:13.5px Consolas,"SF Mono",monospace; background:var(--soft); border-radius:5px; padding:1px 4px; }
+
+.txt pre code { background:none; padding:0; }
+
+.m.a .err { color:#c9433a; font-size:14px; }
+
+.steps { font-size:13px; color:var(--muted); margin:2px 0 6px; padding-left:10px; border-left:2px solid var(--border); }
+
+.steps div { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+.cursor::after { content:''; display:inline-block; width:7px; height:15px; background:var(--fg); margin-left:2px; vertical-align:-2px; animation:pulse 1s steps(2) infinite; }
+
+.ap { background:var(--bg); border:1px solid var(--accent); border-radius:14px; padding:12px 14px; margin:0 0 14px; }
+
+.ap b { display:block; font-size:15px; margin-bottom:4px; }
+
+.ap p { margin:0 0 10px; color:var(--muted); font-size:13.5px; }
+
+.ap .row { display:flex; gap:8px; }
+
+.btn { flex:1; height:42px; border-radius:12px; border:1px solid var(--border); background:var(--bg); font-weight:600; cursor:pointer; }
+
+.btn.pri { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+
+footer { flex:none; padding:8px 10px calc(env(safe-area-inset-bottom) + 10px); background:var(--panel); }
+
+.box { display:flex; align-items:flex-end; gap:6px; background:var(--bg); border:1px solid var(--border); border-radius:22px; padding:6px 6px 6px 14px; }
+
+textarea { flex:1; border:0; outline:0; resize:none; background:transparent; color:var(--fg); font:inherit; line-height:1.45; max-height:30vh; padding:7px 0; }
+
+.send { width:38px; height:38px; border-radius:50%; border:0; background:var(--fg); color:var(--bg); display:grid; place-items:center; flex:none; cursor:pointer; }
+
+.send:disabled { opacity:.3; }
+
+.send svg { width:19px; height:19px; stroke-width:2.2; }
+
+.hint { font-size:12px; color:var(--muted); text-align:center; margin-top:6px; }
+
+.drawer { position:fixed; inset:0; z-index:20; display:none; }
+
+.drawer.open { display:block; }
+
+.drawer .shade { position:absolute; inset:0; background:rgba(0,0,0,.35); }
+
+.drawer nav { position:absolute; left:0; top:0; bottom:0; width:min(84vw,320px); background:var(--panel); padding:calc(env(safe-area-inset-top) + 12px) 10px 16px; overflow-y:auto; box-shadow:0 0 30px rgba(0,0,0,.25); }
+
+.drawer h2 { font-size:13px; color:var(--muted); font-weight:500; margin:16px 8px 6px; }
+
+.ci { display:block; width:100%; text-align:left; border:0; background:transparent; padding:10px 10px; border-radius:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; cursor:pointer; }
+
+.ci small { display:block; color:var(--muted); font-size:12px; }
+
+.ci.on { background:var(--soft); font-weight:600; }
+
+.newc { display:flex; align-items:center; gap:8px; width:100%; border:1px solid var(--border); background:var(--bg); border-radius:12px; padding:10px 12px; cursor:pointer; }
+
+.grp { display:flex; align-items:center; gap:2px; margin:14px 0 2px; }
+
+.grp .gh { flex:1; min-width:0; display:flex; align-items:center; gap:8px; border:0; background:transparent; padding:8px 8px; border-radius:10px; font-weight:600; font-size:14px; text-align:left; cursor:pointer; }
+
+.grp .gh span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+.grp .gh svg { width:18px; height:18px; flex:none; color:var(--muted); }
+
+.grp .gp { width:34px; height:34px; display:grid; place-items:center; border:0; background:transparent; border-radius:10px; cursor:pointer; color:var(--muted); }
+
+.grp .gp:active, .grp .gh:active { background:var(--soft); }
+
+.grp .gp svg { width:18px; height:18px; }
+
+.sub { padding-left:12px; }
+
+.chips { display:flex; gap:6px; flex-wrap:wrap; padding:0 4px 8px; }
+
+.chips[hidden] { display:none; }
+
+.chip { display:flex; align-items:center; gap:6px; background:var(--bg); border:1px solid var(--border); border-radius:999px; padding:3px 6px 3px 8px; font-size:13px; max-width:100%; }
+
+.chip img { width:22px; height:22px; border-radius:6px; object-fit:cover; }
+
+.chip span { max-width:34vw; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+.chip button { border:0; background:transparent; font-size:16px; line-height:1; padding:0 2px; color:var(--muted); cursor:pointer; }
+
+.att { width:38px; height:38px; display:grid; place-items:center; border:0; border-radius:50%; background:transparent; cursor:pointer; flex:none; color:var(--muted); }
+
+.att:active { background:var(--soft); }
+
+.m.u .bub small { display:block; color:var(--muted); font-size:12px; margin-top:3px; }
+
+.toast { position:fixed; left:50%; bottom:96px; transform:translateX(-50%); background:var(--fg); color:var(--bg); padding:8px 14px; border-radius:10px; font-size:14px; z-index:30; max-width:86vw; }
+
+.sheet { position:fixed; inset:0; z-index:40; display:none; flex-direction:column; background:var(--panel); }
+.sheet.open { display:flex; }
+.sheet header { gap:4px; }
+.sheet .grow { flex:1; min-width:0; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; padding:0 6px; }
+.sheet iframe { flex:1; width:100%; border:0; background:#fff; }
+.dirs { flex:1; overflow-y:auto; padding:8px 10px; }
+.dirs .ci { display:flex; align-items:center; gap:10px; }
+.dirs .ci svg { width:18px; height:18px; flex:none; color:var(--muted); }
+.dfoot { flex:none; padding:10px 12px calc(env(safe-area-inset-bottom) + 12px); border-top:1px solid var(--border); background:var(--panel); }
+.dfoot p { margin:0 0 8px; color:var(--muted); font-size:13px; }
+.addf { display:flex; align-items:center; gap:8px; width:100%; border:1px dashed var(--border); background:transparent; border-radius:12px; padding:10px 12px; margin:10px 0 0; cursor:pointer; color:var(--muted); }
+.addf svg { width:18px; height:18px; }
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <button class="ib" id="menu" aria-label="대화 목록"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+
+  <div class="ttl"><b id="title">PolyChrome</b><small><i class="dot" id="dot"></i><span id="stat">연결 중</span></small></div>
+
+  <button class="ib" id="pv" aria-label="미리 보기" hidden><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></button>
+  <button class="ib" id="new" aria-label="새 대화"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+
+</header>
+
+<main id="msgs"><div class="empty">PC 앱에 연결하는 중</div></main>
+
+<footer>
+
+  <div class="chips" id="chips" hidden></div>
+
+  <div class="box"><button class="att" id="att" type="button" aria-label="사진·파일 붙이기"><svg viewBox="0 0 24 24"><path d="m21 11-8.6 8.6a5 5 0 0 1-7-7l8.6-8.6a3.3 3.3 0 0 1 4.7 4.7l-8.6 8.6a1.7 1.7 0 0 1-2.4-2.4l7.9-7.9"/></svg></button><textarea id="in" rows="1" placeholder="PC 에 지시하기" enterkeyhint="send"></textarea><button class="send" id="send" aria-label="보내기" disabled><svg viewBox="0 0 24 24" id="sendic"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div>
+
+  <div class="hint" id="hint">보낸 지시는 PC 앱의 지금 대화에서 실행됩니다</div>
+
+</footer>
+
+<input type="file" id="pick" multiple accept="image/*,.txt,.md,.json,.csv,.js,.ts,.py,.cs,.cpp,.h,.html,.css,.java,.kt,.log,.xml,.yml,.yaml" hidden>
+
+<div class="drawer" id="drawer"><div class="shade"></div><nav><button class="newc" id="new2"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>새 대화</button><div id="chats"></div></nav></div>
+
+<div class="sheet" id="pvs"><header><button class="ib" id="pvx" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="grow" id="pvt">미리 보기</div><button class="ib" id="pvr" aria-label="새로고침"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7M20 4v5h-5"/></svg></button></header><iframe id="pvf" title="미리 보기" referrerpolicy="no-referrer"></iframe></div>
+<div class="sheet" id="dirs"><header><button class="ib" id="dx" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div class="grow" id="dpath">폴더 고르기</div><button class="ib" id="dup" aria-label="위로"><svg viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg></button></header><div class="dirs" id="dlist"></div><div class="dfoot"><p id="dnote">고른 폴더는 PC 앱 화면에서 허락해야 추가됩니다.</p><button class="btn pri" id="dadd" style="width:100%">이 폴더를 프로젝트로 추가</button></div></div>
+<script>
+
+const $ = (id) => document.getElementById(id);
+
+let S = { chats: [], current: null, running: false, approvals: [] }, live = null, statusText = '', connected = false;
+
+const open = new Set(); let attach = { images: [], files: [] };
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function md(t) {
+
+  const parts = String(t || '').split(/```[^\n]*\n?/); let h = '';
+
+  parts.forEach((p, i) => {
+
+    if (i % 2) { h += `<pre><code>${esc(p.replace(/\n$/, ''))}</code></pre>`; return; }
+
+    h += p.split(/\n{2,}/).filter((x) => x.trim()).map((para) => '<p>' + esc(para).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>') + '</p>').join('');
+
+  });
+
+  return h;
+
+}
+
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d); setTimeout(() => d.remove(), 2600); }
+
+async function api(p, body) { const r = await fetch(p, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}); if (r.status === 401) { location.reload(); throw new Error('열쇠'); } return r.json(); }
+
+const nearBottom = () => { const m = $('msgs'); return m.scrollHeight - m.scrollTop - m.clientHeight < 120; };
+
+function render(keepScroll) {
+
+  const m = $('msgs'); const stick = !keepScroll || nearBottom();
+
+  const c = S.current; $('title').textContent = c ? c.title : 'PolyChrome';
+
+  let h = '';
+
+  const list = c ? c.messages : [];
+
+  if (!list.length && !live) h = `<div class="empty">${connected ? '무엇을 시킬까요?' : 'PC 앱에 연결하는 중'}</div>`;
+
+  list.forEach((x) => {
+
+    if (x.role === 'user') h += `<div class="m u"><div class="bub">${esc(x.content)}${x.nImg || x.nFile ? `<small>${[x.nImg ? '사진 ' + x.nImg + '장' : '', x.nFile ? '파일 ' + x.nFile + '개' : ''].filter(Boolean).join(' · ')}</small>` : ''}</div></div>`;
+
+    else h += `<div class="m a"><div class="who">${esc(x.head || 'PolyChrome')}</div><div class="txt">${md(x.content)}${x.error ? `<div class="err">${esc(x.error)}</div>` : ''}</div></div>`;
+
+  });
+
+  if (live) h += `<div class="m a"><div class="who">${esc(live.head || '답하는 중')}</div>${live.steps.length ? `<div class="steps">${live.steps.slice(-4).map((s) => `<div>${esc(s)}</div>`).join('')}</div>` : ''}<div class="txt cursor">${md(live.text) || `<p style="color:var(--muted)">${esc(statusText || '생각하는 중')}</p>`}</div></div>`;
+
+  (S.approvals || []).forEach((a) => { h += `<div class="ap" data-id="${a.id}"><b>${esc(a.title || '승인이 필요합니다')}</b>${a.why ? `<p>${esc(a.why)}</p>` : ''}<div class="row"><button class="btn" data-ok="0">거절</button><button class="btn pri" data-ok="1">승인</button></div></div>`; });
+
+  m.innerHTML = h; if (stick) m.scrollTop = m.scrollHeight;
+
+  renderChats(c);
+
+  syncSend();
+
+}
+
+const FOLDER = '<svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>';
+
+const PLUS = '<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>';
+
+const CHEV = (o) => `<svg viewBox="0 0 24 24" style="transform:rotate(${o ? 90 : 0}deg)"><path d="m9 6 6 6-6 6"/></svg>`;
+
+// 12-07 대화 목록: 일반 대화 + 프로젝트(폴더)별 묶음. 프로젝트 줄의 + 로 그 프로젝트 안에서 새 대화를 연다
+
+function renderChats(c) {
+
+  const item = (x) => `<button class="ci${c && x.id === c.id ? ' on' : ''}" data-id="${esc(x.id)}">${esc(x.title)}</button>`;
+
+  const projs = S.projects || [], chats = S.chats || [];
+
+  const plain = chats.filter((x) => !x.folder);
+
+  let h = plain.length ? '<h2>일반</h2>' + plain.map(item).join('') : '';
+
+  if (projs.length || chats.some((x) => x.folder)) h += '<h2>프로젝트</h2>';
+
+  projs.forEach((p) => {
+
+    const mine = chats.filter((x) => x.pid === p.id), isOpen = open.has(p.id) || (c && mine.some((x) => x.id === c.id));
+
+    h += `<div class="grp"><button class="gh" data-p="${esc(p.id)}">${CHEV(isOpen)}${FOLDER}<span>${esc(p.name)}</span></button><button class="gp" data-np="${esc(p.id)}" aria-label="${esc(p.name)} 에서 새 대화">${PLUS}</button></div>`;
+
+    if (isOpen) h += `<div class="sub">${mine.length ? mine.map(item).join('') : '<div class="ci" style="color:var(--muted)">대화 없음</div>'}</div>`;
+
+  });
+
+  const loose = chats.filter((x) => x.folder && !x.pid);
+
+  if (loose.length) h += '<h2>그 밖의 폴더</h2>' + loose.map((x) => item(x).replace('</button>', `<small>${esc(x.folder)}</small></button>`)).join('');
+
+  h += `<button class="addf" data-addf="1">${PLUS}폴더 추가</button>`;
+  $('chats').innerHTML = h;
+
+}
+
+function syncSend() { const run = S.running || !!live; $('sendic').innerHTML = run ? '<rect x="7" y="7" width="10" height="10" rx="2"/>' : '<path d="M12 19V5M5 12l7-7 7 7"/>'; $('send').setAttribute('aria-label', run ? '멈추기' : '보내기'); $('send').disabled = !connected || (!run && !$('in').value.trim() && !attach.images.length); }
+
+function setStat(text, cls) { $('stat').textContent = text; $('dot').className = 'dot ' + (cls || ''); }
+
+async function load() { try { S = await api('/api/state'); connected = true; setStat(S.running ? (statusText || '일하는 중') : 'PC 연결됨', S.running ? 'busy' : 'ok'); render(); } catch { setStat('연결 끊김', 'off'); } }
+
+function listen() {
+
+  const es = new EventSource('/api/events');
+
+  es.onopen = () => { connected = true; load(); };
+
+  es.onerror = () => { connected = false; setStat('다시 연결 중', 'off'); syncSend(); };
+
+  es.addEventListener('snapshot', (e) => { const keep = S.approvals; S = { ...JSON.parse(e.data), approvals: keep }; if (!S.running) live = null; render(true); });
+
+  es.addEventListener('status', (e) => { const s = JSON.parse(e.data); statusText = s.text || ''; const busy = /busy|routing|loading|thinking/.test(s.state || ''); const hn = s.head && s.head !== 'quartz' ? s.head[0].toUpperCase() + s.head.slice(1) : ''; if (busy && !live) live = { text: '', steps: [], head: hn }; if (live && hn) live.head = hn; setStat(busy ? statusText || '일하는 중' : 'PC 연결됨', busy ? 'busy' : 'ok'); render(true); });
+
+  es.addEventListener('delta', (e) => { const d = JSON.parse(e.data); if (!live) live = { text: '', steps: [], head: '' }; live.text += d.text || ''; render(true); });
+
+  es.addEventListener('reset', () => { if (live) { live.text = ''; render(true); } });
+
+  es.addEventListener('agent:step', (e) => { const d = JSON.parse(e.data); if (!live) live = { text: '', steps: [], head: '' }; if (d.text && d.kind !== 'tasks') { live.steps.push(d.text); render(true); } });
+
+  es.addEventListener('approval', (e) => { const a = JSON.parse(e.data); S.approvals = (S.approvals || []).filter((x) => x.id !== a.id).concat(a); render(); if (navigator.vibrate) navigator.vibrate(80); });
+
+  es.addEventListener('approval-done', (e) => { const { id } = JSON.parse(e.data); S.approvals = (S.approvals || []).filter((x) => x.id !== id); render(true); });
+
+}
+
+$('msgs').addEventListener('click', async (e) => { const b = e.target.closest('.ap .btn'); if (!b) return; const id = Number(b.closest('.ap').dataset.id); b.closest('.ap').remove(); await api('/api/approve', { id, ok: b.dataset.ok === '1' }); });
+
+const ta = $('in');
+
+ta.addEventListener('input', () => { ta.style.height = 'auto'; ta.style.height = Math.min(ta.scrollHeight, innerHeight * 0.3) + 'px'; syncSend(); });
+
+ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing && matchMedia('(pointer:fine)').matches) { e.preventDefault(); go(); } });
+
+async function go() {
+
+  if (S.running || live) { await api('/api/stop', {}); return; }
+
+  const text = ta.value.trim(); if (!text && !attach.images.length) return;
+
+  const sent = attach; ta.value = ''; ta.style.height = 'auto'; attach = { images: [], files: [] }; drawChips(); syncSend();
+
+  const r = await api('/api/send', { text, chatId: S.current ? S.current.id : null, images: sent.images, files: sent.files }).catch((er) => ({ error: er.message }));
+
+  if (r && r.error) { toast(r.error); ta.value = text; attach = sent; drawChips(); syncSend(); }
+
+}
+
+$('send').addEventListener('click', go);
+
+const drawer = (o) => $('drawer').classList.toggle('open', o);
+
+$('menu').addEventListener('click', () => drawer(true));
+
+$('drawer').querySelector('.shade').addEventListener('click', () => drawer(false));
+
+$('chats').addEventListener('click', async (e) => {
+
+  if (e.target.closest('[data-addf]')) { drawer(false); $('dirs').classList.add('open'); showDirs(''); return; }
+  const np = e.target.closest('[data-np]'); if (np) { drawer(false); const r = await api('/api/new', { projectId: np.dataset.np }); if (r && r.error) toast(r.error); return; }
+
+  const gh = e.target.closest('.gh'); if (gh) { const id = gh.dataset.p; open.has(id) ? open.delete(id) : open.add(id); renderChats(S.current); return; }
+
+  const b = e.target.closest('.ci'); if (!b || !b.dataset.id) return; drawer(false); const r = await api('/api/open', { chatId: b.dataset.id }); if (r && r.error) toast(r.error); });
+
+const newChat = async () => { drawer(false); const r = await api('/api/new', { projectId: '' }); if (r && r.error) toast(r.error); };
+
+$('new').addEventListener('click', newChat); $('new2').addEventListener('click', newChat);
+
+// 12-07 사진·파일 붙이기: 사진은 긴 변 1280 으로 줄여 JPEG 로, 글 파일은 글자만(400KB 이하) 보낸다
+
+function drawChips() {
+
+  const el = $('chips'); const n = attach.images.length + attach.files.length; el.hidden = !n;
+
+  el.innerHTML = attach.images.map((im, i) => `<span class="chip"><img src="${im.url}" alt=""><span>${esc(im.name)}</span><button data-ri="${i}" aria-label="빼기">×</button></span>`).join('') + attach.files.map((f, i) => `<span class="chip"><span>${esc(f.name)}</span><button data-rf="${i}" aria-label="빼기">×</button></span>`).join('');
+
+  syncSend();
+
+}
+
+$('chips').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.ri != null) attach.images.splice(Number(b.dataset.ri), 1); if (b.dataset.rf != null) attach.files.splice(Number(b.dataset.rf), 1); drawChips(); });
+
+async function shrink(file) {
+
+  const bmp = await createImageBitmap(file); const k = Math.min(1, 1280 / Math.max(bmp.width, bmp.height));
+
+  const cv = document.createElement('canvas'); cv.width = Math.round(bmp.width * k); cv.height = Math.round(bmp.height * k); cv.getContext('2d').drawImage(bmp, 0, 0, cv.width, cv.height);
+
+  return { name: (file.name || '사진').slice(0, 60), url: cv.toDataURL('image/jpeg', 0.85), w: cv.width, h: cv.height };
+
+}
+
+$('att').addEventListener('click', () => $('pick').click());
+
+$('pick').addEventListener('change', async () => {
+
+  for (const f of Array.from($('pick').files)) {
+
+    try {
+
+      if (/^image\//.test(f.type)) { if (attach.images.length >= 4) { toast('사진은 4장까지'); continue; } attach.images.push(await shrink(f)); }
+
+      else { if (attach.files.length >= 5) { toast('파일은 5개까지'); continue; } if (f.size > 400 * 1024) { toast(f.name + ': 400KB 이하만'); continue; } const t = await f.text(); if (t.includes('\u0000')) { toast(f.name + ': 글자 파일이 아닙니다'); continue; } attach.files.push({ name: f.name.slice(0, 80), text: t }); }
+
+    } catch { toast(f.name + ': 읽지 못했습니다'); }
+
+  }
+
+  $('pick').value = ''; drawChips();
+
+});
+
+// 12-07 미리 보기: PC 앱이 미리 보기로 연 주소(localhost)를 휴대폰 화면 안에 보여 준다(PC 가 중계, 읽기 전용)
+let pvUrl = null;
+async function checkPreview() { try { const r = await api('/api/preview'); pvUrl = r && r.url ? r.url : null; } catch { pvUrl = null; } $('pv').hidden = !pvUrl; }
+$('pv').addEventListener('click', () => { if (!pvUrl) return; $('pvf').src = pvUrl; $('pvt').textContent = '미리 보기 ' + pvUrl.replace(/^\/pv\//, ':'); $('pvs').classList.add('open'); });
+$('pvx').addEventListener('click', () => { $('pvs').classList.remove('open'); $('pvf').src = 'about:blank'; });
+$('pvr').addEventListener('click', () => { const f = $('pvf'); try { f.contentWindow.location.reload(); } catch { f.src = pvUrl || 'about:blank'; } });
+// 12-07 폴더 고르기: 이 PC 홈 폴더 안의 폴더 이름만 보인다. 추가는 PC 화면에서 허락해야 들어간다.
+let dirNow = '';
+async function showDirs(rel) {
+  const r = await api('/api/dirs?rel=' + encodeURIComponent(rel || '')); if (!r || r.error) { toast((r && r.error) || '폴더를 열지 못했습니다'); return; }
+  dirNow = r.rel; $('dpath').textContent = r.rel ? r.rel : '내 폴더'; $('dup').style.visibility = r.parent === null ? 'hidden' : 'visible'; $('dup').dataset.rel = r.parent || '';
+  $('dlist').innerHTML = r.dirs.length ? r.dirs.map((d) => `<button class="ci" data-rel="${esc(d.rel)}">${FOLDER}${esc(d.name)}</button>`).join('') : '<div class="ci" style="color:var(--muted)">안에 폴더가 없습니다</div>';
+  $('dadd').disabled = !r.rel; $('dadd').textContent = r.rel ? '"' + r.name + '" 를 프로젝트로 추가' : '추가할 폴더를 골라 주세요';
+}
+$('dlist').addEventListener('click', (e) => { const b = e.target.closest('.ci[data-rel]'); if (b) showDirs(b.dataset.rel); });
+$('dup').addEventListener('click', () => showDirs($('dup').dataset.rel || ''));
+$('dx').addEventListener('click', () => $('dirs').classList.remove('open'));
+$('dadd').addEventListener('click', async () => { if (!dirNow) return; const r = await api('/api/addfolder', { rel: dirNow }); if (r && r.error) { toast(r.error); return; } toast('PC 앱 화면에서 허락하면 추가됩니다'); $('dirs').classList.remove('open'); });
+$('chats').insertAdjacentHTML('afterend', '');
+listen(); load(); checkPreview(); setInterval(checkPreview, 12000);
+
+</script>
+
+</body>
+
+</html>
+

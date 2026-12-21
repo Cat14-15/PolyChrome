@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "app",
+    "start": 30,
+    "ms": 1211.35,
+    "shifts": [
+      8,
+      2,
+      0,
+      2,
+      8
+    ],
+    "crosses_origin": false,
+    "ok": true
+  },
+  {
+    "mode": "genesis",
+    "start": 30,
+    "ms": 144.67,
+    "shifts": [
+      6,
+      -5,
+      4,
+      -3,
+      1
+    ],
+    "crosses_origin": true,
+    "ok": true
+  },
+  {
+    "mode": "genesis",
+    "start": 31,
+    "ms": 144.04,
+    "shifts": [
+      6,
+      -5,
+      4,
+      -3,
+      1
+    ],
+    "crosses_origin": true,
+    "ok": true
+  },
+  {
+    "mode": "app",
+    "start": 31,
+    "ms": 698.32,
+    "shifts": [
+      8,
+      2,
+      0,
+      2,
+      8
+    ],
+    "crosses_origin": false,
+    "ok": true
+  },
+  {
+    "mode": "app",
+    "start": 25,
+    "ms": 730.7,
+    "shifts": [
+      8,
+      2,
+      0,
+      2,
+      8
+    ],
+    "crosses_origin": false,
+    "ok": true
+  },
+  {
+    "mode": "genesis",
+    "start": 25,
+    "ms": 154.43,
+    "shifts": [
+      6,
+      -5,
+      4,
+      -3,
+      1
+    ],
+    "crosses_origin": true,
+    "ok": true
+  }
+]

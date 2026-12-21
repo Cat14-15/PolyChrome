@@ -1,0 +1,236 @@
+{
+  "full": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "reused_old_single": 4,
+          "reused_new_single": 3,
+          "reused_new_pair": 2,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "test_fail",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "compile_fail",
+          "pair_event": "pass",
+          "pair_state": "pass",
+          "pair_scale": "test_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "test_fail",
+          "shipment": "test_fail",
+          "combat": "format_fail",
+          "pricing": "test_fail",
+          "forward": "compile_fail"
+        },
+        "unity_seconds": 8.345
+      },
+      {
+        "attempt": 1,
+        "passed": {
+          "reused_old_single": 5,
+          "reused_new_single": 4,
+          "reused_new_pair": 4,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "pass",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "pass",
+          "pair_state": "pass",
+          "pair_scale": "pass",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "compile_fail",
+          "shipment": "test_fail",
+          "combat": "format_fail",
+          "pricing": "test_fail",
+          "forward": "review_rejected"
+        },
+        "unity_seconds": 7.543
+      }
+    ],
+    "cost": {
+      "calls": 39,
+      "wall_seconds": 321.935,
+      "inference_seconds": 286.073,
+      "translation_seconds": 0,
+      "response_chars": 20793,
+      "rejections": 2,
+      "same_source": 5
+    }
+  },
+  "patch": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "reused_old_single": 1,
+          "reused_new_single": 2,
+          "reused_new_pair": 0,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "format_fail",
+          "cooldown": "test_fail",
+          "vector": "test_fail",
+          "score": "test_fail",
+          "range": "pass",
+          "spend": "format_fail",
+          "wrap": "pass",
+          "progress": "test_fail",
+          "toggle": "format_fail",
+          "approach": "compile_fail",
+          "average": "pass",
+          "pair_call": "review_rejected",
+          "pair_event": "compile_fail",
+          "pair_state": "compile_fail",
+          "pair_scale": "format_fail",
+          "event": "format_fail",
+          "door": "format_fail",
+          "move": "compile_fail",
+          "level": "compile_fail",
+          "shipment": "compile_fail",
+          "combat": "format_fail",
+          "pricing": "test_fail",
+          "forward": "compile_fail"
+        },
+        "unity_seconds": 8.308
+      },
+      {
+        "attempt": 1,
+        "passed": {
+          "reused_old_single": 3,
+          "reused_new_single": 2,
+          "reused_new_pair": 0,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "pass",
+          "inventory": "format_fail",
+          "cooldown": "format_fail",
+          "vector": "pass",
+          "score": "test_fail",
+          "range": "pass",
+          "spend": "compile_fail",
+          "wrap": "pass",
+          "progress": "test_fail",
+          "toggle": "format_fail",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "test_fail",
+          "pair_event": "compile_fail",
+          "pair_state": "test_fail",
+          "pair_scale": "format_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "compile_fail",
+          "level": "compile_fail",
+          "shipment": "format_fail",
+          "combat": "test_fail",
+          "pricing": "compile_fail",
+          "forward": "compile_fail"
+        },
+        "unity_seconds": 8.482
+      }
+    ],
+    "cost": {
+      "calls": 45,
+      "wall_seconds": 282.415,
+      "inference_seconds": 239.624,
+      "translation_seconds": 0,
+      "response_chars": 6407,
+      "rejections": 12,
+      "same_source": 12
+    }
+  },
+  "ko": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "reused_old_single": 0,
+          "reused_new_single": 0,
+          "reused_new_pair": 0,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "approach": "test_fail",
+          "pair_state": "compile_fail",
+          "event": "compile_fail"
+        },
+        "unity_seconds": 7.617
+      }
+    ],
+    "cost": {
+      "calls": 4,
+      "wall_seconds": 25.568,
+      "inference_seconds": 21.151,
+      "translation_seconds": 0,
+      "response_chars": 541,
+      "rejections": 0,
+      "same_source": 0
+    }
+  },
+  "translated": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "reused_old_single": 0,
+          "reused_new_single": 0,
+          "reused_new_pair": 0,
+          "reused_old_multi": 0,
+          "new_three": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "approach": "test_fail",
+          "pair_state": "compile_fail",
+          "event": "compile_fail"
+        },
+        "unity_seconds": 7.978
+      }
+    ],
+    "cost": {
+      "calls": 8,
+      "wall_seconds": 43.596,
+      "inference_seconds": 19.303,
+      "translation_seconds": 19.698,
+      "response_chars": 340,
+      "rejections": 0,
+      "same_source": 0
+    }
+  }
+}

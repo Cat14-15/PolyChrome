@@ -1,0 +1,33 @@
+{
+ "mode": "gloss",
+ "at": "2026-12-07T05:29:22.038Z",
+ "tally": {
+  "ko": {
+   "n": 30,
+   "doc": 21,
+   "chunk": 15
+  },
+  "en": {
+   "n": 0,
+   "doc": 0,
+   "chunk": 0
+  }
+ },
+ "fails": [
+  "충돌 대신 통과하게 만드는 설정  [정답 UnityEngine.Collider.isTrigger]  추가어: collision OnCollisionEnter Collider  -> Threading.Monitor, MonoBehaviour, Threading.Lock",
+  "리지드바디 회전 못하게 고정  [정답 UnityEngine.Rigidbody.freezeRotation]  추가어: Rigidbody Rotate rotation Quaternion  -> Rigidbody, Rigidbody, Numerics.Quaternion",
+  "목표 지점까지 일정 속도로 다가가기  [정답 UnityEngine.Vector3.MoveTowards]  추가어: velocity linearVelocity speed  -> Unity.U2D.Physics.PhysicsBody.BatchVelocity, Net.NetworkInformation.NetworkInterface, Unity.U2D.Physics.PhysicsBody",
+  "벡터 길이를 1로 만들기  [정답 UnityEngine.Vector3.Normalize]  추가어: magnitude length Vector3 Vector2  -> Vector3, Numerics.Vector3, Numerics.Vector3",
+  "두 방향 사이 각도  [정답 UnityEngine.Vector3.Angle]  추가어: direction forward normalized Angle eulerAngles angle  -> Transform, TransformHandle, Xml.Serialization.IXmlTextParser",
+  "반올림해서 정수로 바꾸기  [정답 UnityEngine.Mathf.RoundToInt]  추가어: Round RoundToInt Replace Convert Int32 Parse TryParse  -> Int32, Int32, Int32",
+  "마우스 왼쪽 버튼 클릭 감지  [정답 UnityEngine.Input.GetMouseButtonDown]  추가어: mouse mousePosition GetMouseButton GetMouseButtonDown click Button onClick  -> UIElements.MouseEventBase_1, ComponentModel.Design.SelectionTypes, UIElements.IMouseEvent",
+  "수평 이동 입력값 받기  [정답 UnityEngine.Input.GetAxis]  추가어: Translate position MovePosition move  -> UIElements.Translate, Rigidbody2D, Rigidbody",
+  "애니메이터 불 값 바꾸기  [정답 UnityEngine.Animator.SetBool]  추가어: Animator Replace Convert  -> Animator, Animator, Animator",
+  "현재 씬 이름 알기  [정답 UnityEngine.SceneManagement.SceneManager.GetActiveScene]  추가어: SceneManager LoadScene scene  -> SceneManagement.SceneManager, SceneManagement.SceneManager, Resources.ResourceManager",
+  "목표 프레임 고정  [정답 UnityEngine.Application.targetFrameRate]  추가어: deltaTime frameCount Update  -> Time, Time, Time",
+  "카메라 시야각 바꾸기  [정답 UnityEngine.Camera.fieldOfView]  추가어: Camera main Replace Convert  -> Camera, Numerics.Matrix4x4, Numerics.Matrix4x4",
+  "리스트에 특정 값이 들어있는지  [정답 System.Collections.Generic.List.Contains]  추가어: List  -> UIElements.StyleList, Rendering.RendererList, Collections.Generic.LinkedListNode",
+  "배열 크기 늘리기  [정답 System.Array.Resize]  추가어: localScale scale size Array  -> Data.IDbDataParameter, DrivenTransformProperties, Reflection.Metadata.MethodBodyBlock",
+  "폴더 안 파일 목록 가져오기  [정답 System.IO.Directory.GetFiles]  추가어: Get GetComponent List File Directory  -> IO.Directory, Component, IO.Directory"
+ ]
+}

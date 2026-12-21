@@ -1,0 +1,12 @@
+{
+  "clips": 24,
+  "centers": [
+    -1.0,
+    0.0,
+    0.5,
+    1.0
+  ],
+  "pairs": 276,
+  "correct_pairs": 276,
+  "max_tracking_error": 0.5
+}

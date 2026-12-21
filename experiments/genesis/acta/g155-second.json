@@ -1,0 +1,204 @@
+{
+  "desktop": {
+    "actions": [
+      {
+        "line": "\"Preview\" 체크해 주세요",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "Off"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "toggle",
+        "ms": 0.18629999999984648,
+        "confidence": 0.993799531909929,
+        "confirmed": 0
+      },
+      {
+        "line": " \"Label\"에 \"Cobalt\" 입력해 주세요",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "On"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "type",
+        "ms": 0.03699999999980719,
+        "confidence": 0.9861919645459813,
+        "confirmed": 1
+      },
+      {
+        "line": " \"Render\" 눌러줘",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {
+              "matches": true
+            }
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "On"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "click",
+        "ms": 0.03540000000020882,
+        "confidence": 0.998604651503714,
+        "confirmed": 2
+      }
+    ],
+    "inferenceMs": 3.1381999999998698,
+    "question": "\"Preview\" 체크해 주세요, \"Label\"에 \"Cobalt\" 입력해 주세요, \"Render\" 눌러줘",
+    "loadMs": 11.50870000000009,
+    "pass": true,
+    "ms": 2123.8259000000003
+  },
+  "browser": {
+    "actions": [],
+    "inferenceMs": 1.3598000000001775,
+    "question": "enter \"Cobalt\" into \"Label\", enable \"Preview\", click \"Render\"",
+    "loadMs": 9.47990000000027,
+    "error": "창이 바뀌었거나 Windows에서 조작을 허용하지 않았어요. 현재 상태를 확인해 주세요.",
+    "ms": 963.371000000001
+  }
+}

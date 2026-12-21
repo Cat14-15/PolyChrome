@@ -1,0 +1,25 @@
+# Fresh 40 test. Actions are scored on fixed clips generated with seed 4001.
+hit|0110,0000|충돌하기 전에 시간을 느리게 해 주세요;공이 벽에 닿는 순간 화면을 흔들어 줘
+hit|0000,0110|Shake the view at the collision;slow the clip down before the ball hits
+hit|0200,0110|카메라를 흔들어 줘 부딪힌 직후;충돌 전 영상 속도를 줄여 줘
+hit|0110,0200|Reduce the playback rate just before the collision;shake the screen following contact
+miss|1000,0010|벽에 닿지 않으면 화면을 흔들어 주세요;공이 충돌하면 속도를 낮춰 줘
+miss|1000,0010|If the ball misses shake the screen;when the ball hits apply slow motion
+hit|0210,0000|벽에 닿은 후 영상 속도를 줄여 줘;충돌할 때 카메라를 흔들어
+hit|0000,0210|At impact add camera shake;slow down playback after the ball hits
+miss|1000,0110|공이 벽을 스치지도 않으면 카메라를 흔들어;충돌 직전에 시간을 느리게 해
+miss|1000,0000|If the ball misses the wall add camera shake;shake the screen upon impact
+hit|0110,0000|부딪치기 직전 재생을 늦춰 줘;벽과 충돌하는 찰나에 카메라를 흔들어
+hit|0110,0000|Slow the action just ahead of contact;give the camera a shake as the ball hits
+hit|0110,0200|공이 맞기 한순간 앞서 동작을 늦춰;부딪치고 나면 화면이 떨리게 해
+hit|0110,0000|Make the action crawl leading into the bounce;add a jolt as the sphere strikes
+hit|block|벽에 닿기 전 시간을 느리게 해;공이 충돌하면 카메라를 흔들지 마
+hit|block|When the ball hits shake the screen;do not slow the clip down after impact
+miss|block|공이 빗나가면 화면에 진동을 넣지 마;접촉한 뒤 시간을 느리게 해
+miss|block|If the ball misses do nothing;slow down time on contact
+hit|block|충돌 순간 화면을 흔들어;벽에 닿은 후 음악을 낮춰 줘
+hit|block|Before impact reduce the playback rate;at impact change the screen color
+hit|block|공이 벽에 닿으면 시간을 느리게 해;배경이 어두우면 카메라를 흔들어
+hit|block|Upon impact shake the screen;after impact slow down time only if the lamp is red
+hidden|block|충돌 순간 카메라를 흔들어 줘;충돌 직전에 재생 속도를 낮춰
+near|block|Shake the view on contact;before impact slow down playback

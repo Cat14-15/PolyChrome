@@ -1,0 +1,42 @@
+[
+  {
+    "correct": 19,
+    "n": 24,
+    "tokens": 124,
+    "batch_us": 306.45,
+    "predictions": "ACCDAACAABCBABCDABCDBBCD",
+    "previous": 13
+  },
+  {
+    "correct": 17,
+    "n": 24,
+    "tokens": 124,
+    "batch_us": 320.15,
+    "predictions": "ABCDAACDCBCDACBDAACDBCCD",
+    "previous": 11
+  },
+  {
+    "correct": 15,
+    "n": 24,
+    "tokens": 124,
+    "batch_us": 312.65,
+    "predictions": "CCCDAACACBCDACCDAACDBBAD",
+    "previous": 11
+  },
+  {
+    "correct": 18,
+    "n": 24,
+    "tokens": 124,
+    "batch_us": 573.95,
+    "predictions": "ACCDACCDABCDABCDACADBBCC",
+    "previous": 12
+  },
+  {
+    "correct": 21,
+    "n": 24,
+    "tokens": 124,
+    "batch_us": 347.85,
+    "predictions": "ACCDAACDABCDABCDAACDABCD",
+    "previous": 12
+  }
+]

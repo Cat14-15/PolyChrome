@@ -1,0 +1,14 @@
+{
+  "general.architecture": "qwen4exp",
+  "qwen4exp.block_count": 48,
+  "qwen4exp.embedding_length": 2560,
+  "qwen4exp.expert_count": 272,
+  "qwen4exp.expert_used_count": 10,
+  "bytes": [
+    10946618,
+    21795218848,
+    28800138432
+  ],
+  "experts_bytes": 17742233600,
+  "routers": 48
+}

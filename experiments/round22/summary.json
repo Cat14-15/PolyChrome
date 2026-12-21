@@ -1,0 +1,1253 @@
+{
+  "baseline": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "old_single": 3,
+          "new_single": 3,
+          "new_pair": 2,
+          "old_multi": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "compile_fail",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "compile_fail",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "compile_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "test_fail"
+        }
+      },
+      {
+        "attempt": 1,
+        "passed": {
+          "old_single": 4,
+          "new_single": 3,
+          "new_pair": 2,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "compile_fail",
+          "vector": "pass",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "compile_fail",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "format_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "pass"
+        }
+      },
+      {
+        "attempt": 2,
+        "passed": {
+          "old_single": 5,
+          "new_single": 3,
+          "new_pair": 2,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "pass",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "compile_fail",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "compile_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "pass"
+        }
+      },
+      {
+        "attempt": 3,
+        "passed": {
+          "old_single": 5,
+          "new_single": 3,
+          "new_pair": 2,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "pass",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "compile_fail",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "format_fail",
+          "event": "compile_fail",
+          "door": "compile_fail",
+          "move": "test_fail",
+          "level": "pass"
+        }
+      }
+    ],
+    "calls": 51,
+    "generation_compile_seconds": 388.776,
+    "transitions": [
+      {
+        "case": "health",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "cooldown",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "vector",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "pass",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "spend",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "progress",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "approach",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "format_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "event",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "door",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "move",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "level",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "pass",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "health",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "cooldown",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "pass",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "spend",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "progress",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "approach",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 2,
+        "before": "format_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "event",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "door",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "move",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "health",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "spend",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "progress",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "approach",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "format_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "event",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "door",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "move",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      }
+    ],
+    "rates": [
+      {
+        "case": "health",
+        "attempt": 0,
+        "prompt_tps": 547.4,
+        "generation_tps": 40.4
+      },
+      {
+        "case": "inventory",
+        "attempt": 0,
+        "prompt_tps": 534.7,
+        "generation_tps": 43.6
+      },
+      {
+        "case": "cooldown",
+        "attempt": 0,
+        "prompt_tps": 619.9,
+        "generation_tps": 45.6
+      },
+      {
+        "case": "vector",
+        "attempt": 0,
+        "prompt_tps": 561.0,
+        "generation_tps": 41.0
+      },
+      {
+        "case": "score",
+        "attempt": 0,
+        "prompt_tps": 694.8,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "range",
+        "attempt": 0,
+        "prompt_tps": 564.0,
+        "generation_tps": 42.2
+      },
+      {
+        "case": "spend",
+        "attempt": 0,
+        "prompt_tps": 745.5,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "wrap",
+        "attempt": 0,
+        "prompt_tps": 619.1,
+        "generation_tps": 43.7
+      },
+      {
+        "case": "progress",
+        "attempt": 0,
+        "prompt_tps": 621.3,
+        "generation_tps": 45.4
+      },
+      {
+        "case": "toggle",
+        "attempt": 0,
+        "prompt_tps": 644.6,
+        "generation_tps": 45.4
+      },
+      {
+        "case": "approach",
+        "attempt": 0,
+        "prompt_tps": 630.7,
+        "generation_tps": 42.8
+      },
+      {
+        "case": "average",
+        "attempt": 0,
+        "prompt_tps": 637.1,
+        "generation_tps": 45.7
+      },
+      {
+        "case": "pair_call",
+        "attempt": 0,
+        "prompt_tps": 708.3,
+        "generation_tps": 45.0
+      },
+      {
+        "case": "pair_event",
+        "attempt": 0,
+        "prompt_tps": 673.2,
+        "generation_tps": 39.1
+      },
+      {
+        "case": "pair_state",
+        "attempt": 0,
+        "prompt_tps": 576.8,
+        "generation_tps": 41.2
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 0,
+        "prompt_tps": 614.5,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "event",
+        "attempt": 0,
+        "prompt_tps": 723.3,
+        "generation_tps": 42.8
+      },
+      {
+        "case": "door",
+        "attempt": 0,
+        "prompt_tps": 930.2,
+        "generation_tps": 45.0
+      },
+      {
+        "case": "move",
+        "attempt": 0,
+        "prompt_tps": 853.1,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "level",
+        "attempt": 0,
+        "prompt_tps": 1441.7,
+        "generation_tps": 42.3
+      },
+      {
+        "case": "health",
+        "attempt": 1,
+        "prompt_tps": 904.5,
+        "generation_tps": 42.2
+      },
+      {
+        "case": "cooldown",
+        "attempt": 1,
+        "prompt_tps": 963.4,
+        "generation_tps": 45.3
+      },
+      {
+        "case": "vector",
+        "attempt": 1,
+        "prompt_tps": 826.7,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "spend",
+        "attempt": 1,
+        "prompt_tps": 806.2,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "progress",
+        "attempt": 1,
+        "prompt_tps": 893.6,
+        "generation_tps": 44.5
+      },
+      {
+        "case": "approach",
+        "attempt": 1,
+        "prompt_tps": 836.2,
+        "generation_tps": 41.8
+      },
+      {
+        "case": "pair_event",
+        "attempt": 1,
+        "prompt_tps": 938.9,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 1,
+        "prompt_tps": 983.7,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "event",
+        "attempt": 1,
+        "prompt_tps": 1203.8,
+        "generation_tps": 43.9
+      },
+      {
+        "case": "door",
+        "attempt": 1,
+        "prompt_tps": 1112.6,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "move",
+        "attempt": 1,
+        "prompt_tps": 1018.8,
+        "generation_tps": 43.8
+      },
+      {
+        "case": "level",
+        "attempt": 1,
+        "prompt_tps": 1428.1,
+        "generation_tps": 43.7
+      },
+      {
+        "case": "health",
+        "attempt": 2,
+        "prompt_tps": 887.9,
+        "generation_tps": 42.0
+      },
+      {
+        "case": "cooldown",
+        "attempt": 2,
+        "prompt_tps": 893.5,
+        "generation_tps": 45.2
+      },
+      {
+        "case": "spend",
+        "attempt": 2,
+        "prompt_tps": 789.9,
+        "generation_tps": 43.6
+      },
+      {
+        "case": "progress",
+        "attempt": 2,
+        "prompt_tps": 852.6,
+        "generation_tps": 44.5
+      },
+      {
+        "case": "approach",
+        "attempt": 2,
+        "prompt_tps": 898.8,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "pair_event",
+        "attempt": 2,
+        "prompt_tps": 851.5,
+        "generation_tps": 41.8
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 2,
+        "prompt_tps": 1096.3,
+        "generation_tps": 44.0
+      },
+      {
+        "case": "event",
+        "attempt": 2,
+        "prompt_tps": 1240.3,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "door",
+        "attempt": 2,
+        "prompt_tps": 1078.2,
+        "generation_tps": 44.1
+      },
+      {
+        "case": "move",
+        "attempt": 2,
+        "prompt_tps": 1043.9,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "health",
+        "attempt": 3,
+        "prompt_tps": 868.4,
+        "generation_tps": 39.9
+      },
+      {
+        "case": "spend",
+        "attempt": 3,
+        "prompt_tps": 826.2,
+        "generation_tps": 45.5
+      },
+      {
+        "case": "progress",
+        "attempt": 3,
+        "prompt_tps": 848.4,
+        "generation_tps": 43.0
+      },
+      {
+        "case": "approach",
+        "attempt": 3,
+        "prompt_tps": 922.6,
+        "generation_tps": 44.9
+      },
+      {
+        "case": "pair_event",
+        "attempt": 3,
+        "prompt_tps": 1025.9,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 3,
+        "prompt_tps": 913.6,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "event",
+        "attempt": 3,
+        "prompt_tps": 1206.7,
+        "generation_tps": 44.5
+      },
+      {
+        "case": "door",
+        "attempt": 3,
+        "prompt_tps": 1073.3,
+        "generation_tps": 41.1
+      },
+      {
+        "case": "move",
+        "attempt": 3,
+        "prompt_tps": 1031.0,
+        "generation_tps": 44.7
+      }
+    ],
+    "token_counts": "not exposed by this CLI invocation; throughput only"
+  },
+  "improved": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "passed": {
+          "old_single": 4,
+          "new_single": 4,
+          "new_pair": 2,
+          "old_multi": 0
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "test_fail",
+          "event": "test_fail",
+          "door": "test_fail",
+          "move": "compile_fail",
+          "level": "test_fail"
+        }
+      },
+      {
+        "attempt": 1,
+        "passed": {
+          "old_single": 4,
+          "new_single": 4,
+          "new_pair": 3,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "pass",
+          "event": "test_fail",
+          "door": "test_fail",
+          "move": "compile_fail",
+          "level": "pass"
+        }
+      },
+      {
+        "attempt": 2,
+        "passed": {
+          "old_single": 4,
+          "new_single": 4,
+          "new_pair": 3,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "pass",
+          "event": "test_fail",
+          "door": "test_fail",
+          "move": "compile_fail",
+          "level": "pass"
+        }
+      },
+      {
+        "attempt": 3,
+        "passed": {
+          "old_single": 4,
+          "new_single": 4,
+          "new_pair": 3,
+          "old_multi": 1
+        },
+        "statuses": {
+          "health": "compile_fail",
+          "inventory": "pass",
+          "cooldown": "pass",
+          "vector": "test_fail",
+          "score": "pass",
+          "range": "pass",
+          "spend": "test_fail",
+          "wrap": "pass",
+          "progress": "pass",
+          "toggle": "pass",
+          "approach": "test_fail",
+          "average": "pass",
+          "pair_call": "pass",
+          "pair_event": "test_fail",
+          "pair_state": "pass",
+          "pair_scale": "pass",
+          "event": "test_fail",
+          "door": "test_fail",
+          "move": "compile_fail",
+          "level": "pass"
+        }
+      }
+    ],
+    "calls": 46,
+    "generation_compile_seconds": 347.811,
+    "transitions": [
+      {
+        "case": "health",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "vector",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "spend",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "approach",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "pass",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "event",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "door",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "move",
+        "attempt": 1,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "level",
+        "attempt": 1,
+        "before": "test_fail",
+        "after": "pass",
+        "identical_diagnostic": false
+      },
+      {
+        "case": "health",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "vector",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "spend",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "approach",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "event",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "door",
+        "attempt": 2,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "move",
+        "attempt": 2,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "health",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "vector",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "spend",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "approach",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "pair_event",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "event",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "door",
+        "attempt": 3,
+        "before": "test_fail",
+        "after": "test_fail",
+        "identical_diagnostic": true
+      },
+      {
+        "case": "move",
+        "attempt": 3,
+        "before": "compile_fail",
+        "after": "compile_fail",
+        "identical_diagnostic": true
+      }
+    ],
+    "rates": [
+      {
+        "case": "health",
+        "attempt": 0,
+        "prompt_tps": 916.7,
+        "generation_tps": 39.2
+      },
+      {
+        "case": "inventory",
+        "attempt": 0,
+        "prompt_tps": 981.4,
+        "generation_tps": 45.1
+      },
+      {
+        "case": "cooldown",
+        "attempt": 0,
+        "prompt_tps": 822.7,
+        "generation_tps": 39.0
+      },
+      {
+        "case": "vector",
+        "attempt": 0,
+        "prompt_tps": 933.4,
+        "generation_tps": 44.4
+      },
+      {
+        "case": "score",
+        "attempt": 0,
+        "prompt_tps": 972.8,
+        "generation_tps": 45.0
+      },
+      {
+        "case": "range",
+        "attempt": 0,
+        "prompt_tps": 895.7,
+        "generation_tps": 44.5
+      },
+      {
+        "case": "spend",
+        "attempt": 0,
+        "prompt_tps": 886.6,
+        "generation_tps": 40.8
+      },
+      {
+        "case": "wrap",
+        "attempt": 0,
+        "prompt_tps": 884.2,
+        "generation_tps": 45.5
+      },
+      {
+        "case": "progress",
+        "attempt": 0,
+        "prompt_tps": 879.9,
+        "generation_tps": 44.3
+      },
+      {
+        "case": "toggle",
+        "attempt": 0,
+        "prompt_tps": 909.1,
+        "generation_tps": 44.5
+      },
+      {
+        "case": "approach",
+        "attempt": 0,
+        "prompt_tps": 902.4,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "average",
+        "attempt": 0,
+        "prompt_tps": 902.4,
+        "generation_tps": 45.3
+      },
+      {
+        "case": "pair_call",
+        "attempt": 0,
+        "prompt_tps": 805.1,
+        "generation_tps": 41.3
+      },
+      {
+        "case": "pair_event",
+        "attempt": 0,
+        "prompt_tps": 929.3,
+        "generation_tps": 44.6
+      },
+      {
+        "case": "pair_state",
+        "attempt": 0,
+        "prompt_tps": 972.3,
+        "generation_tps": 45.3
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 0,
+        "prompt_tps": 871.9,
+        "generation_tps": 39.4
+      },
+      {
+        "case": "event",
+        "attempt": 0,
+        "prompt_tps": 1054.9,
+        "generation_tps": 44.6
+      },
+      {
+        "case": "door",
+        "attempt": 0,
+        "prompt_tps": 1122.1,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "move",
+        "attempt": 0,
+        "prompt_tps": 1014.3,
+        "generation_tps": 44.2
+      },
+      {
+        "case": "level",
+        "attempt": 0,
+        "prompt_tps": 1467.6,
+        "generation_tps": 43.8
+      },
+      {
+        "case": "health",
+        "attempt": 1,
+        "prompt_tps": 1007.7,
+        "generation_tps": 39.7
+      },
+      {
+        "case": "vector",
+        "attempt": 1,
+        "prompt_tps": 985.5,
+        "generation_tps": 44.1
+      },
+      {
+        "case": "spend",
+        "attempt": 1,
+        "prompt_tps": 1035.0,
+        "generation_tps": 45.5
+      },
+      {
+        "case": "approach",
+        "attempt": 1,
+        "prompt_tps": 928.3,
+        "generation_tps": 38.0
+      },
+      {
+        "case": "pair_event",
+        "attempt": 1,
+        "prompt_tps": 1232.4,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "pair_scale",
+        "attempt": 1,
+        "prompt_tps": 1057.7,
+        "generation_tps": 45.2
+      },
+      {
+        "case": "event",
+        "attempt": 1,
+        "prompt_tps": 1079.2,
+        "generation_tps": 43.1
+      },
+      {
+        "case": "door",
+        "attempt": 1,
+        "prompt_tps": 1120.8,
+        "generation_tps": 45.0
+      },
+      {
+        "case": "move",
+        "attempt": 1,
+        "prompt_tps": 1191.1,
+        "generation_tps": 40.9
+      },
+      {
+        "case": "level",
+        "attempt": 1,
+        "prompt_tps": 1522.7,
+        "generation_tps": 43.9
+      },
+      {
+        "case": "health",
+        "attempt": 2,
+        "prompt_tps": 1136.5,
+        "generation_tps": 38.3
+      },
+      {
+        "case": "vector",
+        "attempt": 2,
+        "prompt_tps": 1037.0,
+        "generation_tps": 45.0
+      },
+      {
+        "case": "spend",
+        "attempt": 2,
+        "prompt_tps": 1040.2,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "approach",
+        "attempt": 2,
+        "prompt_tps": 981.2,
+        "generation_tps": 45.1
+      },
+      {
+        "case": "pair_event",
+        "attempt": 2,
+        "prompt_tps": 1227.3,
+        "generation_tps": 44.9
+      },
+      {
+        "case": "event",
+        "attempt": 2,
+        "prompt_tps": 1212.9,
+        "generation_tps": 41.9
+      },
+      {
+        "case": "door",
+        "attempt": 2,
+        "prompt_tps": 1131.3,
+        "generation_tps": 44.7
+      },
+      {
+        "case": "move",
+        "attempt": 2,
+        "prompt_tps": 1167.1,
+        "generation_tps": 44.0
+      },
+      {
+        "case": "health",
+        "attempt": 3,
+        "prompt_tps": 1147.9,
+        "generation_tps": 41.9
+      },
+      {
+        "case": "vector",
+        "attempt": 3,
+        "prompt_tps": 971.8,
+        "generation_tps": 44.6
+      },
+      {
+        "case": "spend",
+        "attempt": 3,
+        "prompt_tps": 1011.8,
+        "generation_tps": 44.8
+      },
+      {
+        "case": "approach",
+        "attempt": 3,
+        "prompt_tps": 1031.7,
+        "generation_tps": 44.9
+      },
+      {
+        "case": "pair_event",
+        "attempt": 3,
+        "prompt_tps": 1100.5,
+        "generation_tps": 43.8
+      },
+      {
+        "case": "event",
+        "attempt": 3,
+        "prompt_tps": 1164.7,
+        "generation_tps": 44.2
+      },
+      {
+        "case": "door",
+        "attempt": 3,
+        "prompt_tps": 1150.4,
+        "generation_tps": 41.6
+      },
+      {
+        "case": "move",
+        "attempt": 3,
+        "prompt_tps": 1115.7,
+        "generation_tps": 44.3
+      }
+    ],
+    "token_counts": "not exposed by this CLI invocation; throughput only"
+  }
+}

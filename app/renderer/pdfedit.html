@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; worker-src 'self' blob:; font-src 'self' data:">
+<title>PDF</title>
+<link rel="stylesheet" href="../node_modules/pdfjs-dist/web/pdf_viewer.css">
+<link rel="stylesheet" href="pdfedit.css">
+</head>
+<body>
+  <div class="pe-bar" role="toolbar" aria-label="PDF 도구">
+    <div class="grp" role="radiogroup" aria-label="도구">
+      <button type="button" class="tb on" data-mode="0" title="선택·이동 (V)" aria-label="선택"><svg viewBox="0 0 24 24"><path d="M5 3l14 8-6 2-3 6z"/></svg></button>
+      <button type="button" class="tb" data-mode="15" title="펜으로 그리기 (P)" aria-label="펜"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></button>
+      <button type="button" class="tb" data-mode="9" title="형광펜 (글자를 드래그하거나 자유롭게) (H)" aria-label="형광펜"><svg viewBox="0 0 24 24"><path d="M9 14l-4 4v2h5l3-3"/><path d="M9 14l7-9 4 4-9 7z"/><path d="M3 22h18"/></svg></button>
+      <button type="button" class="tb" data-mode="3" title="글 상자 (T)" aria-label="글 상자"><svg viewBox="0 0 24 24"><path d="M5 6V4h14v2M12 4v16M9 20h6"/></svg></button>
+    </div>
+    <span class="sep"></span>
+    <button type="button" class="tb" data-act="undo" title="실행 취소 (Ctrl+Z)" aria-label="실행 취소"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>
+    <button type="button" class="tb" data-act="redo" title="다시 실행 (Ctrl+Y)" aria-label="다시 실행"><svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button>
+    <button type="button" class="tb" data-act="delete" title="고른 것 지우기 (Delete)" aria-label="지우기"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+    <div class="grp opt"><span class="sep"></span><div class="grp sw" aria-label="색"></div><label class="thick" title="굵기"><input type="range" min="1" max="20" value="3" aria-label="굵기"></label></div>
+    <div class="grp"><span class="sep"></span>
+    <button type="button" class="tb" data-act="out" title="축소" aria-label="축소"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <span class="zoom" aria-live="polite">100%</span>
+    <button type="button" class="tb" data-act="in" title="확대" aria-label="확대"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button></div>
+    <span class="sp"></span>
+    <div class="grp savegrp"><span class="state" aria-live="polite"></span>
+    <button type="button" class="save" title="저장 (Ctrl+S) — 원본 옆에 새 파일로" disabled>저장</button></div>
+  </div>
+  <div id="wrap"><div id="viewer" class="pdfViewer"></div></div>
+  <div class="msg" hidden></div>
+  <script type="module" src="pdfedit.js"></script>
+</body>
+</html>

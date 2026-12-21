@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>글래스 시안</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--chroma:#925BD5;--luma:#F1CC62;--bg:#eef0f6;--fg:#1b1d24;--muted:#6b7080;--glass:rgba(255,255,255,.55);--glass-strong:rgba(255,255,255,.78);--edge:rgba(255,255,255,.7);--shadow:0 8px 32px rgba(30,30,60,.12);--k:46%}
+:root[data-theme=dark]{--bg:#0f1117;--fg:#eceef5;--muted:#9aa0b4;--glass:rgba(30,33,44,.5);--glass-strong:rgba(28,30,40,.78);--edge:rgba(255,255,255,.12);--shadow:0 8px 32px rgba(0,0,0,.45);--k:30%}
+*{box-sizing:border-box}body{margin:0;height:100vh;background:var(--bg);color:var(--fg);font:14px/1.6 "Segoe UI","Malgun Gothic",sans-serif;overflow:hidden}
+.aurora{position:fixed;inset:-12%;transition:background .8s;
+background:radial-gradient(60% 52% at 10% 4%,color-mix(in srgb,var(--a1) var(--k),transparent),transparent 76%),radial-gradient(52% 50% at 94% 10%,color-mix(in srgb,var(--a2) var(--k),transparent),transparent 76%),radial-gradient(62% 54% at 88% 100%,color-mix(in srgb,var(--a3) var(--k),transparent),transparent 76%),radial-gradient(50% 46% at 20% 98%,color-mix(in srgb,var(--a1) calc(var(--k)*.75),transparent),transparent 76%)}
+:root[data-head=chroma]{--a1:var(--chroma);--a2:color-mix(in srgb,var(--chroma) 55%,#3b8fd0);--a3:color-mix(in srgb,var(--chroma) 60%,#d0589a);--tint:var(--chroma)}
+:root[data-head=luma]{--a1:var(--luma);--a2:color-mix(in srgb,var(--luma) 60%,#f0a050);--a3:color-mix(in srgb,var(--luma) 62%,#e8d890);--tint:var(--luma)}
+.glass{background:var(--glass);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.35);border-radius:16px}
+.app{position:relative;display:grid;grid-template-columns:260px 1fr;gap:14px;height:100vh;padding:14px}
+.side{padding:14px;display:flex;flex-direction:column;gap:6px}
+.side h3{margin:4px 8px 8px;font-size:15px}
+.item{padding:8px 10px;border-radius:10px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item.on{background:color-mix(in srgb,var(--tint) 18%,transparent);color:var(--fg);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--tint) 35%,transparent)}
+.main{display:flex;flex-direction:column;gap:14px;min-width:0}
+.top{display:flex;align-items:center;justify-content:space-between;padding:8px 12px}
+.pick{position:relative}
+.pickbtn{display:flex;gap:8px;align-items:center;padding:6px 12px;border-radius:10px;border:1px solid var(--edge);background:var(--glass-strong);color:var(--fg);font:inherit;cursor:pointer}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--tint)}
+.menu{position:absolute;top:44px;left:0;width:200px;padding:6px;display:none;z-index:5}
+.pick.open .menu{display:block}
+.menu .item{display:flex;gap:8px;align-items:center;color:var(--fg);cursor:pointer}
+.menu .item:hover{background:color-mix(in srgb,var(--tint) 14%,transparent)}
+.ctl{display:flex;gap:8px}.ctl button{padding:5px 12px;border-radius:999px;border:1px solid var(--edge);background:var(--glass);color:var(--fg);font:inherit;cursor:pointer}
+.chat{flex:1;min-height:0;padding:22px 26px;overflow:auto;background:var(--glass-strong)}
+.msg{max-width:640px;margin:0 0 16px}.msg.me{margin-left:auto;padding:10px 14px;border-radius:14px;background:color-mix(in srgb,var(--tint) 16%,var(--glass-strong));border:1px solid color-mix(in srgb,var(--tint) 30%,transparent)}
+.who{font-size:12px;color:var(--muted);margin-bottom:2px}
+pre{background:rgba(0,0,0,.08);padding:10px 12px;border-radius:10px;overflow:auto;font:12.5px Consolas,monospace}
+.composer{display:flex;align-items:center;gap:10px;padding:10px 14px;transition:box-shadow .2s}
+.composer:focus-within{box-shadow:var(--shadow),0 0 0 2px color-mix(in srgb,var(--tint) 55%,transparent)}
+.composer input{flex:1;background:none;border:0;outline:0;color:var(--fg);font:inherit}
+.send{padding:7px 16px;border:0;border-radius:10px;background:var(--tint);color:#fff;font:inherit;font-weight:600}
+</style></head>
+<body><div class="aurora"></div>
+<div class="app">
+ <aside class="side glass"><h3>Polychrome</h3>
+  <div class="item on">Chroma 자동 선택 만들기</div><div class="item">Unity 플레이어 이동 스크립트</div><div class="item">영상 편집 분류 테스트</div><div class="item">회의 요약</div><div class="item">로고 시안</div></aside>
+ <section class="main">
+  <div class="top glass"><div class="pick" id="pick"><button class="pickbtn" id="pbtn"><span class="dot"></span><b id="pname">Chroma</b></button>
+   <div class="menu glass"><div class="item" data-h="chroma"><span class="dot" style="background:var(--chroma)"></span>Chroma</div><div class="item" data-h="luma"><span class="dot" style="background:var(--luma)"></span>Luma</div></div></div>
+   <div class="ctl"><button id="th">다크 / 라이트</button></div></div>
+  <div class="chat glass">
+   <div class="msg me">C#에서 인터페이스와 추상 클래스 차이를 알려줘</div>
+   <div class="msg"><div class="who">Chroma · Qwen3.8</div>추상 클래스는 상태(필드)와 구현을 가질 수 있고 단일 상속만 됩니다. 인터페이스는 계약만 정의하고 여러 개를 구현할 수 있습니다.<pre>interface IMove { void Move(); }
+abstract class Unit { public int hp; public abstract void Attack(); }</pre></div>
+   <div class="msg me">17+25</div><div class="msg"><div class="who">Chroma · 즉시 계산</div>42</div>
+  </div>
+  <div class="composer glass"><input placeholder="메시지를 입력하세요" ><button class="send">보내기</button></div>
+ </section></div>
+<script>
+const r=document.documentElement;r.dataset.head='chroma';r.dataset.theme='light';
+pbtn.onclick=e=>{pick.classList.toggle('open');e.stopPropagation()};document.onclick=()=>pick.classList.remove('open');
+document.querySelectorAll('.menu .item').forEach(i=>i.onclick=()=>{r.dataset.head=i.dataset.h;pname.textContent=i.textContent});
+th.onclick=()=>r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';
+</script></body></html>

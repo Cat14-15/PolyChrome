@@ -1,0 +1,19 @@
+{
+  "candidates": 160,
+  "policy": [
+    0.45,
+    0.2,
+    -0.3,
+    true
+  ],
+  "development": {
+    "correct_edits": 8,
+    "wrong_edits": 0,
+    "held_edits": 8
+  },
+  "previous": {
+    "correct_edits": 7,
+    "wrong_edits": 0,
+    "held_edits": 7
+  }
+}

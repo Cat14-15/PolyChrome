@@ -1,0 +1,36 @@
+{
+ "mode": "model",
+ "at": "2026-12-07T01:01:33.000Z",
+ "tally": {
+  "ko": {
+   "n": 30,
+   "doc": 17,
+   "chunk": 12
+  },
+  "en": {
+   "n": 0,
+   "doc": 0,
+   "chunk": 0
+  }
+ },
+ "fails": [
+  "충돌 대신 통과하게 만드는 설정  [정답 UnityEngine.Collider.isTrigger]  추가어: Collision Avoidance Pass Through  -> AI.ObstacleAvoidanceType, Collision, Collision",
+  "리지드바디 회전 못하게 고정  [정답 UnityEngine.Rigidbody.freezeRotation]  추가어: Rigidbody SetRotation Fixed  -> Rigidbody2D, Rigidbody, Rigidbody",
+  "부모 오브젝트 바꾸기  [정답 UnityEngine.Transform.SetParent]  추가어: Object Parent Set  -> Object, Object, Object",
+  "자식 개수 알아내기  [정답 UnityEngine.Transform.childCount]  추가어: int GetChildCount  -> Unity.Hierarchy.HierarchyNodeChildren, Unity.Hierarchy.HierarchyFlattenedNodeChildren, ComponentModel.Design.DesignerOptionService.DesignerOptionCollection",
+  "목표 지점까지 일정 속도로 다가가기  [정답 UnityEngine.Vector3.MoveTowards]  추가어: TargetDistanceTargetVelocity  -> AI.NavMeshAgent, Numerics.Vector3, Numerics.Vector4",
+  "벡터 길이를 1로 만들기  [정답 UnityEngine.Vector3.Normalize]  추가어: Vector Length  -> Numerics.Vector2, Unity.Mathematics.math, Unity.Mathematics.math",
+  "카메라가 부드럽게 따라가게 댐핑  [정답 UnityEngine.Vector3.SmoothDamp]  추가어: Camera Follow Smooth  -> Numerics.Matrix4x4, Numerics.Matrix4x4, Numerics.Matrix4x4",
+  "일정 시간마다 함수 반복 호출  [정답 UnityEngine.MonoBehaviour.InvokeRepeating]  추가어: Function call every time  -> Vector2, Threading.ThreadPool, Unity.Burst.FunctionPointer_1",
+  "마우스 왼쪽 버튼 클릭 감지  [정답 UnityEngine.Input.GetMouseButtonDown]  추가어: MouseLeftButtonClick  -> ComponentModel.Design.SelectionTypes, UIElements.MouseEventBase_1, UIElements.IMouseEvent",
+  "수평 이동 입력값 받기  [정답 UnityEngine.Input.GetAxis]  추가어: int x void OnInput if Input GetKey KeyCode  -> Input, KeyCode, KeyCode",
+  "태그로 오브젝트 하나 찾기  [정답 UnityEngine.GameObject.FindWithTag]  추가어: Object FindTag  -> GameObject, Shader, Object",
+  "애니메이터 불 값 바꾸기  [정답 UnityEngine.Animator.SetBool]  추가어: void SetAnimationValue float value  -> Animations.PropertySceneHandle, Runtime.Intrinsics.X86.Sse, UnityEditor.AnimationUtility",
+  "현재 씬 이름 알기  [정답 UnityEngine.SceneManagement.SceneManager.GetActiveScene]  추가어: Current Screen Name  -> DisplayInfo, GUI, GUI",
+  "저장된 값 지우기  [정답 UnityEngine.PlayerPrefs.DeleteKey]  추가어: string IsNullOrEmpty value  -> String, UIElements.UniqueStyleString, PropertyName",
+  "목표 프레임 고정  [정답 UnityEngine.Application.targetFrameRate]  추가어: FixedTarget  -> Collections.ArrayList, IO.DriveType, Unity.U2D.Physics.PhysicsFixedJoint",
+  "카메라 시야각 바꾸기  [정답 UnityEngine.Camera.fieldOfView]  추가어: Camera Update Viewport Rotation  -> Camera, Camera, Numerics.Matrix4x4",
+  "리스트에 특정 값이 들어있는지  [정답 System.Collections.Generic.List.Contains]  추가어: List Contains object value  -> Collections.Generic.List, Collections.Generic.List, Collections.SortedList",
+  "폴더 안 파일 목록 가져오기  [정답 System.IO.Directory.GetFiles]  추가어: ListFiles Folder  -> WSA.Folder, Environment.SpecialFolder, Security.AccessControl.FileSystemRights"
+ ]
+}

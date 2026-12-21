@@ -1,0 +1,102 @@
+{
+  "original": 455,
+  "expanded": 981,
+  "test": [
+    [
+      "끝부분 4초를 잘라 주세요",
+      0
+    ],
+    [
+      "하단 자막 크기를 키워",
+      1
+    ],
+    [
+      "나레이션 볼륨을 낮춰 줘",
+      2
+    ],
+    [
+      "완성본을 MP4로 저장해줘",
+      3
+    ],
+    [
+      "Shorten the second shot",
+      0
+    ],
+    [
+      "Shift the subtitles upward",
+      1
+    ],
+    [
+      "Reduce the background music",
+      2
+    ],
+    [
+      "Export this in 1080p",
+      3
+    ],
+    [
+      "배경음은 그대로 두고 처음 2초만 잘라",
+      0
+    ],
+    [
+      "음악은 유지하고 자막만 지워",
+      1
+    ],
+    [
+      "영상 길이는 건드리지 말고 음성만 키워",
+      2
+    ],
+    [
+      "자막은 수정하지 말고 파일로 저장해",
+      3
+    ],
+    [
+      "Leave captions alone but trim the ending",
+      0
+    ],
+    [
+      "Keep the soundtrack and change the caption font",
+      1
+    ],
+    [
+      "Keep the text but mute the narration",
+      2
+    ],
+    [
+      "Keep the audio and export a copy",
+      3
+    ],
+    [
+      "Cut the last shot, leave audio untouched",
+      0
+    ],
+    [
+      "Delete the subtitles, keep the music",
+      1
+    ],
+    [
+      "Mute this clip, do not change the text",
+      2
+    ],
+    [
+      "Render this movie, keep the subtitles",
+      3
+    ],
+    [
+      "마지막 구간 삭제해. 자막은 그대로",
+      0
+    ],
+    [
+      "문구 색을 바꿔. 배경음은 유지",
+      1
+    ],
+    [
+      "음악만 빼줘. 영상 길이는 그대로",
+      2
+    ],
+    [
+      "최종 영상 내보내줘. 글씨는 유지",
+      3
+    ]
+  ]
+}

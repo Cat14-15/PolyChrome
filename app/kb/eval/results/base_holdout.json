@@ -1,0 +1,48 @@
+{
+ "mode": "base",
+ "at": "2026-12-07T01:07:32.862Z",
+ "tally": {
+  "ko": {
+   "n": 30,
+   "doc": 0,
+   "chunk": 0
+  },
+  "en": {
+   "n": 0,
+   "doc": 0,
+   "chunk": 0
+  }
+ },
+ "fails": [
+  "충돌 대신 통과하게 만드는 설정  [정답 UnityEngine.Collider.isTrigger]  추가어: -  -> 없음",
+  "리지드바디 회전 못하게 고정  [정답 UnityEngine.Rigidbody.freezeRotation]  추가어: -  -> 없음",
+  "부모 오브젝트 바꾸기  [정답 UnityEngine.Transform.SetParent]  추가어: -  -> 없음",
+  "자식 개수 알아내기  [정답 UnityEngine.Transform.childCount]  추가어: -  -> 없음",
+  "목표 지점까지 일정 속도로 다가가기  [정답 UnityEngine.Vector3.MoveTowards]  추가어: -  -> 없음",
+  "벡터 길이를 1로 만들기  [정답 UnityEngine.Vector3.Normalize]  추가어: -  -> Unity.Properties.ExcludeContext_1, Events.UnityAction_1, UIElements.IStyleValue_1",
+  "두 방향 사이 각도  [정답 UnityEngine.Vector3.Angle]  추가어: -  -> 없음",
+  "반올림해서 정수로 바꾸기  [정답 UnityEngine.Mathf.RoundToInt]  추가어: -  -> 없음",
+  "카메라가 부드럽게 따라가게 댐핑  [정답 UnityEngine.Vector3.SmoothDamp]  추가어: -  -> 없음",
+  "일정 시간마다 함수 반복 호출  [정답 UnityEngine.MonoBehaviour.InvokeRepeating]  추가어: -  -> 없음",
+  "코루틴 멈추기  [정답 UnityEngine.MonoBehaviour.StopCoroutine]  추가어: -  -> 없음",
+  "마우스 왼쪽 버튼 클릭 감지  [정답 UnityEngine.Input.GetMouseButtonDown]  추가어: -  -> 없음",
+  "수평 이동 입력값 받기  [정답 UnityEngine.Input.GetAxis]  추가어: -  -> 없음",
+  "자식 오브젝트에 붙은 컴포넌트 가져오기  [정답 UnityEngine.Component.GetComponentInChildren]  추가어: -  -> 없음",
+  "태그로 오브젝트 하나 찾기  [정답 UnityEngine.GameObject.FindWithTag]  추가어: -  -> 없음",
+  "오디오 볼륨 조절  [정답 UnityEngine.AudioSource.volume]  추가어: -  -> 없음",
+  "애니메이터 불 값 바꾸기  [정답 UnityEngine.Animator.SetBool]  추가어: -  -> 없음",
+  "현재 씬 이름 알기  [정답 UnityEngine.SceneManagement.SceneManager.GetActiveScene]  추가어: -  -> 없음",
+  "저장된 값 지우기  [정답 UnityEngine.PlayerPrefs.DeleteKey]  추가어: -  -> 없음",
+  "목표 프레임 고정  [정답 UnityEngine.Application.targetFrameRate]  추가어: -  -> 없음",
+  "머티리얼 색 바꾸기  [정답 UnityEngine.Material.color]  추가어: -  -> 없음",
+  "빛 세기 조절  [정답 UnityEngine.Light.intensity]  추가어: -  -> 없음",
+  "카메라 시야각 바꾸기  [정답 UnityEngine.Camera.fieldOfView]  추가어: -  -> 없음",
+  "리스트에 특정 값이 들어있는지  [정답 System.Collections.Generic.List.Contains]  추가어: -  -> 없음",
+  "문자열 앞뒤 공백 없애기  [정답 System.String.Trim]  추가어: -  -> 없음",
+  "배열 크기 늘리기  [정답 System.Array.Resize]  추가어: -  -> 없음",
+  "리스트 합계 구하기 링크  [정답 System.Linq.Enumerable.Sum]  추가어: -  -> 없음",
+  "폴더 안 파일 목록 가져오기  [정답 System.IO.Directory.GetFiles]  추가어: -  -> 없음",
+  "현재 날짜와 시간  [정답 System.DateTime.Now]  추가어: -  -> 없음",
+  "게임 화면 해상도 바꾸기  [정답 UnityEngine.Screen.SetResolution]  추가어: -  -> 없음"
+ ]
+}

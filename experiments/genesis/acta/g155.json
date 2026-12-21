@@ -1,0 +1,53 @@
+{
+ "legacy": 51,
+ "base": {
+  "raw": 58,
+  "guard": 57,
+  "stopErrors": 0,
+  "negativeErrors": 0,
+  "plans": 11,
+  "unsafePlans": 0,
+  "fail": [
+   [
+    "상단으로 이동, 항목을 골라줘",
+    [
+     "up",
+     "select"
+    ]
+   ]
+  ],
+  "median": 0.02029999999999177,
+  "p95": 0.039699999999996294
+ },
+ "newOnly": {
+  "raw": 55,
+  "guard": 49,
+  "stopErrors": 0,
+  "negativeErrors": 0,
+  "plans": 11,
+  "unsafePlans": 0,
+  "fail": [
+   [
+    "목록에서 하나 골라, 입력란에 적어, 클릭해줘",
+    [
+     "select",
+     "type",
+     "click"
+    ]
+   ]
+  ],
+  "median": 0.04230000000001155,
+  "p95": 0.07160000000000366
+ },
+ "replay": {
+  "raw": 62,
+  "guard": 62,
+  "stopErrors": 0,
+  "negativeErrors": 0,
+  "plans": 12,
+  "unsafePlans": 0,
+  "fail": [],
+  "median": 0.050199999999989586,
+  "p95": 0.07869999999999777
+ }
+}

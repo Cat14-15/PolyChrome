@@ -1,0 +1,23 @@
+const assert = require('node:assert/strict');
+const {classify,local,luma}=require('../../app/genesis');
+const rows=require('./phase90-results.json').chroma.rows;
+const data=require('./phase99-results.json').test;
+const expected=require('./phase100-results.json').pooled[0].predictions;
+const predictions=data.map(([s])=>luma(s)).join('');
+assert.equal(predictions,expected);
+for(const r of rows) assert.equal(local(r.text),r.path==='local'?r.answer:null);
+(async()=>{
+  let calls=0;
+  const remote=async()=>{calls++;return 'C'};
+  const s='Turn the music down, leave captions alone';
+  assert.equal((await classify('chroma',s,remote,true)).source,'Chroma · keep256');
+  await classify('chroma',s,remote);
+  await classify('chroma',s,remote);
+  assert.equal(calls,2);
+  await classify('chroma',s,remote,true);
+  assert.equal(calls,3);
+  await assert.rejects(classify('luma','...',remote));
+  await assert.rejects(classify('chroma','x'.repeat(513),remote));
+  await assert.rejects(classify('chroma','new query',async()=>'bad'));
+  console.log('Luma 24/24 reference matches, Chroma 16/16 routing matches, memory and validation OK');
+})().catch(e=>{console.error(e);process.exitCode=1});

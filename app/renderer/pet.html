@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; media-src 'self' blob:">
+<title>Jade</title>
+<link rel="stylesheet" href="pet.css">
+</head>
+<body>
+  <canvas id="cv"></canvas>
+
+  <section id="panel" class="panel" hidden aria-label="Jade 대화">
+    <header>
+      <strong>Jade</strong><span id="stat" class="stat">대기 중</span>
+      <button id="p-x" class="ib" title="대화창 닫기" aria-label="대화창 닫기"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    </header>
+    <div id="msgs" class="msgs" role="log" aria-live="polite"></div>
+    <form id="form" class="composer" autocomplete="off">
+      <input id="inp" type="text" placeholder="Jade 에게 말하기" aria-label="메시지">
+      <button id="vm" type="button" class="ib" title="음성 모드(계속 대화)" aria-label="음성 모드"><svg viewBox="0 0 16 16"><path d="M2 8h1.5M5 5v6M8 2.5v11M11 5v6M13.5 8H14.5"/></svg></button>
+      <button id="mic" type="button" class="ib" title="말하기" aria-label="말하기"><svg viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14.5"/></svg></button>
+      <button id="go" type="submit" class="ib go" title="보내기" aria-label="보내기"><svg viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
+    </form>
+  </section>
+
+  <div id="nudge" class="nudge" hidden><p id="nudge-t"></p><div><button id="nudge-ok" type="button">알겠어요</button><button id="nudge-sn" type="button">10분 뒤</button></div></div>
+
+  <div id="cap" class="cap" hidden></div>
+
+  <div id="menu" class="menu" hidden role="menu">
+    <button data-a="panel" role="menuitem">대화창 열기</button>
+    <button data-a="voice" role="menuitem">음성 모드</button>
+    <button data-a="settings" role="menuitem">Orb 설정</button>
+    <button data-a="app" role="menuitem">앱 열기</button>
+    <button data-a="close" role="menuitem">Orb 모드 끄기</button>
+  </div>
+  <section id="os" class="panel os" hidden aria-label="Orb 설정">
+    <header><strong>Orb 설정</strong><span class="stat"></span>
+      <button id="os-x" class="ib" title="닫기" aria-label="닫기"><svg viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+    </header>
+    <div class="os-body"><nav id="os-nav" role="tablist"></nav><div id="os-pg"></div></div>
+  </section>
+
+  <script src="voice.js"></script>
+  <script src="sfx.js"></script>
+  <script src="pet-view.js"></script>
+</body>
+</html>

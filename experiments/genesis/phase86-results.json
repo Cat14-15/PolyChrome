@@ -1,0 +1,191 @@
+{
+  "stats": {
+    "correct": 20,
+    "n": 20,
+    "median_ms": 2868.2765,
+    "prefill_pct": 94.00400440017211,
+    "cached": 0
+  },
+  "rows": [
+    {
+      "text": "앞부분 3초 잘라 줘",
+      "gold": "A",
+      "answer": "A",
+      "ms": 3792.352,
+      "prefill": 3619.491,
+      "cached": 0,
+      "tokens": 85
+    },
+    {
+      "text": "자막을 화면 위로 옮겨",
+      "gold": "B",
+      "answer": "B",
+      "ms": 3116.911,
+      "prefill": 2911.925,
+      "cached": 0,
+      "tokens": 82
+    },
+    {
+      "text": "목소리만 키워줘",
+      "gold": "C",
+      "answer": "C",
+      "ms": 2854.905,
+      "prefill": 2684.684,
+      "cached": 0,
+      "tokens": 81
+    },
+    {
+      "text": "완성 영상을 mov로 저장",
+      "gold": "D",
+      "answer": "D",
+      "ms": 2642.0930000000003,
+      "prefill": 2461.302,
+      "cached": 0,
+      "tokens": 82
+    },
+    {
+      "text": "Cut the last five seconds",
+      "gold": "A",
+      "answer": "A",
+      "ms": 2939.3990000000003,
+      "prefill": 2783.639,
+      "cached": 0,
+      "tokens": 81
+    },
+    {
+      "text": "Change caption size",
+      "gold": "B",
+      "answer": "B",
+      "ms": 2172.5550000000003,
+      "prefill": 2001.804,
+      "cached": 0,
+      "tokens": 79
+    },
+    {
+      "text": "Mute the background music",
+      "gold": "C",
+      "answer": "C",
+      "ms": 2496.1150000000002,
+      "prefill": 2332.385,
+      "cached": 0,
+      "tokens": 81
+    },
+    {
+      "text": "Export as MP4",
+      "gold": "D",
+      "answer": "D",
+      "ms": 2881.648,
+      "prefill": 2699.558,
+      "cached": 0,
+      "tokens": 80
+    },
+    {
+      "text": "자막은 두고 음악만 꺼",
+      "gold": "C",
+      "answer": "C",
+      "ms": 3033.116,
+      "prefill": 2859.196,
+      "cached": 0,
+      "tokens": 83
+    },
+    {
+      "text": "소리는 그대로 두고 글자만 바꿔",
+      "gold": "B",
+      "answer": "B",
+      "ms": 2813.1330000000003,
+      "prefill": 2653.612,
+      "cached": 0,
+      "tokens": 84
+    },
+    {
+      "text": "길이는 유지하고 파일로 내보내",
+      "gold": "D",
+      "answer": "D",
+      "ms": 3052.012,
+      "prefill": 2882.679,
+      "cached": 0,
+      "tokens": 85
+    },
+    {
+      "text": "음악은 건드리지 말고 중간 장면 삭제",
+      "gold": "A",
+      "answer": "A",
+      "ms": 3059.5769999999998,
+      "prefill": 2873.129,
+      "cached": 0,
+      "tokens": 85
+    },
+    {
+      "text": "자막은 추가하지 말고 엔딩 2초만 없애",
+      "gold": "A",
+      "answer": "A",
+      "ms": 2952.215,
+      "prefill": 2792.03,
+      "cached": 0,
+      "tokens": 90
+    },
+    {
+      "text": "Do not trim the clip. Remove subtitles.",
+      "gold": "B",
+      "answer": "B",
+      "ms": 2649.893,
+      "prefill": 2462.164,
+      "cached": 0,
+      "tokens": 85
+    },
+    {
+      "text": "파일명은 유지하고 내레이션 잡음만 낮춰",
+      "gold": "C",
+      "answer": "C",
+      "ms": 2850.7980000000002,
+      "prefill": 2680.072,
+      "cached": 0,
+      "tokens": 87
+    },
+    {
+      "text": "배경음은 그대로 두고 완성본을 파일로 뽑아",
+      "gold": "D",
+      "answer": "D",
+      "ms": 2527.046,
+      "prefill": 2375.39,
+      "cached": 0,
+      "tokens": 89
+    },
+    {
+      "text": "Keep the subtitles but remove the opening shot",
+      "gold": "A",
+      "answer": "A",
+      "ms": 2616.044,
+      "prefill": 2424.136,
+      "cached": 0,
+      "tokens": 84
+    },
+    {
+      "text": "음성은 유지하고 화면 하단 문구를 바꿔",
+      "gold": "B",
+      "answer": "B",
+      "ms": 2733.052,
+      "prefill": 2579.514,
+      "cached": 0,
+      "tokens": 86
+    },
+    {
+      "text": "Keep captions intact and silence the soundtrack",
+      "gold": "C",
+      "answer": "C",
+      "ms": 2889.464,
+      "prefill": 2729.854,
+      "cached": 0,
+      "tokens": 83
+    },
+    {
+      "text": "No new cuts. Save the project as a video.",
+      "gold": "D",
+      "answer": "D",
+      "ms": 3081.8,
+      "prefill": 2920.605,
+      "cached": 0,
+      "tokens": 87
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿text,label,class,meaning
+끝부분 4초를 잘라 주세요,0,A,컷
+하단 자막 크기를 키워,1,B,자막
+나레이션 볼륨을 낮춰 줘,2,C,오디오
+완성본을 MP4로 저장해줘,3,D,내보내기
+Shorten the second shot,0,A,컷
+Shift the subtitles upward,1,B,자막
+Reduce the background music,2,C,오디오
+Export this in 1080p,3,D,내보내기
+배경음은 그대로 두고 처음 2초만 잘라,0,A,컷
+음악은 유지하고 자막만 지워,1,B,자막
+영상 길이는 건드리지 말고 음성만 키워,2,C,오디오
+자막은 수정하지 말고 파일로 저장해,3,D,내보내기
+Leave captions alone but trim the ending,0,A,컷
+Keep the soundtrack and change the caption font,1,B,자막
+Keep the text but mute the narration,2,C,오디오
+Keep the audio and export a copy,3,D,내보내기
+"Cut the last shot, leave audio untouched",0,A,컷
+"Delete the subtitles, keep the music",1,B,자막
+"Mute this clip, do not change the text",2,C,오디오
+"Render this movie, keep the subtitles",3,D,내보내기
+마지막 구간 삭제해. 자막은 그대로,0,A,컷
+문구 색을 바꿔. 배경음은 유지,1,B,자막
+음악만 빼줘. 영상 길이는 그대로,2,C,오디오
+최종 영상 내보내줘. 글씨는 유지,3,D,내보내기

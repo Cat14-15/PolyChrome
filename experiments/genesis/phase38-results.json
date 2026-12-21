@@ -1,0 +1,20 @@
+{
+  "batch": {
+    "fit_ms": 3.473,
+    "max_weight_delta": 0.0,
+    "development": 17,
+    "previous": 12
+  },
+  "sgd": {
+    "fit_ms": 54.318,
+    "max_weight_delta": 0.795613258638985,
+    "development": 16,
+    "previous": 12
+  },
+  "rls": {
+    "fit_ms": 9.151,
+    "max_weight_delta": 9.384160115644136e-14,
+    "development": 17,
+    "previous": 12
+  }
+}

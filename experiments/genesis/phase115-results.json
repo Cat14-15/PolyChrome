@@ -1,0 +1,30 @@
+{
+  "menu": [
+    [
+      "Luma\nChroma 자동 연결 · Qwen3.8",
+      false,
+      286,
+      47
+    ]
+  ],
+  "selection": {
+    "initial": "luma",
+    "ids": [
+      "luma"
+    ],
+    "manual": false
+  },
+  "Luma 100": "편집 분류: Keep the music and remove captions\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "Chroma · keep256": "e captions\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.\n\n편집 분류: mp4로 저장해 줘\n\nPolychrome Luma\n\n저장 · 내보내기\n\nChroma · keep256에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "routing": {
+    "events": [
+      "cyan",
+      "violet"
+    ],
+    "head": "cyan",
+    "engine": "Qwen3.8",
+    "answer": "Update 함수는 매 프레임마다 실행되어 입력 처리, 물리 시뮬레이션 전 상태 갱신, 게임 로직의 반복 실행을 담당하는 MonoBehaviour의 라이프사이클 콜백이다.",
+    "selected": "luma"
+  },
+  "pass": true
+}

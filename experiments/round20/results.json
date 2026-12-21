@@ -1,0 +1,47 @@
+[
+  {
+    "model": "base",
+    "justiceiro_ppl": 3.0136,
+    "rpg_ppl": 2.2569
+  },
+  {
+    "model": "0-3",
+    "justiceiro_ppl": 14668.922,
+    "rpg_ppl": 21383.2798
+  },
+  {
+    "model": "4-7",
+    "justiceiro_ppl": 6.2651,
+    "rpg_ppl": 3.9239
+  },
+  {
+    "model": "8-11",
+    "justiceiro_ppl": 4.0013,
+    "rpg_ppl": 2.7362
+  },
+  {
+    "model": "12-15",
+    "justiceiro_ppl": 3.6175,
+    "rpg_ppl": 2.5999
+  },
+  {
+    "model": "16-19",
+    "justiceiro_ppl": 4.5882,
+    "rpg_ppl": 3.3319
+  },
+  {
+    "model": "20-23",
+    "justiceiro_ppl": 4.8617,
+    "rpg_ppl": 3.2408
+  },
+  {
+    "model": "24-27",
+    "justiceiro_ppl": 5.3749,
+    "rpg_ppl": 2.9897
+  },
+  {
+    "model": "28-31",
+    "justiceiro_ppl": 623.5299,
+    "rpg_ppl": 70.5235
+  }
+]

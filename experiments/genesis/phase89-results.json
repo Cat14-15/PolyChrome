@@ -1,0 +1,186 @@
+{
+  "correct": 15,
+  "n": 16,
+  "wall_ms": 0.017499958630651236,
+  "tokens": 0,
+  "cached": 0,
+  "calls": 0,
+  "rows": [
+    {
+      "text": "인트로 앞부분 자르기",
+      "gold": "A",
+      "wall_ms": 0.004599976819008589,
+      "answer": "A",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "자막 위치를 아래로 내려",
+      "gold": "B",
+      "wall_ms": 0.0015999539755284786,
+      "answer": "B",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "배경음 볼륨 낮춰줘",
+      "gold": "C",
+      "wall_ms": 0.001100008375942707,
+      "answer": "C",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "mp4로 저장해 줘",
+      "gold": "D",
+      "wall_ms": 0.000800006091594696,
+      "answer": "D",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Trim the last second",
+      "gold": "A",
+      "wall_ms": 0.000800006091594696,
+      "answer": "A",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Replace the subtitle font",
+      "gold": "B",
+      "wall_ms": 0.000800006091594696,
+      "answer": "B",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Mute audio in the intro",
+      "gold": "C",
+      "wall_ms": 0.001100008375942707,
+      "answer": "C",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Save as MOV",
+      "gold": "D",
+      "wall_ms": 0.00100000761449337,
+      "answer": "D",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "자막은 건들지 말고 앞의 5초만 삭제",
+      "gold": "A",
+      "wall_ms": 0.0007999478839337826,
+      "answer": "A",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "볼륨 그대로 두고 화면 속 글씨를 키워",
+      "gold": "B",
+      "wall_ms": 0.000700005330145359,
+      "answer": "B",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "내보내지 말고 음악부터 바꿔",
+      "gold": "C",
+      "wall_ms": 0.000800006091594696,
+      "answer": "C",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "자르지 말고 파일을 출력해",
+      "gold": "D",
+      "wall_ms": 0.000800006091594696,
+      "answer": "D",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Keep audio but cut the last frame",
+      "gold": "A",
+      "wall_ms": 0.000700005330145359,
+      "answer": "A",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Keep the music and remove captions",
+      "gold": "B",
+      "wall_ms": 0.000700005330145359,
+      "answer": "C",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Do not export. Turn down the voice.",
+      "gold": "C",
+      "wall_ms": 0.000600004568696022,
+      "answer": "C",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    },
+    {
+      "text": "Leave subtitles alone and export the movie",
+      "gold": "D",
+      "wall_ms": 0.000600004568696022,
+      "answer": "D",
+      "path": "memory",
+      "ms": 0,
+      "tokens": 0,
+      "cached": 0,
+      "prefill": 0
+    }
+  ]
+}

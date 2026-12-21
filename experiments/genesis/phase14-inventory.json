@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "general.architecture": "qwen4exp",
+    "qwen4exp.block_count": 48,
+    "qwen4exp.expert_count": 272,
+    "qwen4exp.expert_used_count": 10,
+    "lookup_shape": [
+      160,
+      320001536
+    ]
+  },
+  "bytes": {
+    "other": 866191360,
+    "other_blocks": 3186716160,
+    "experts": 17742233600,
+    "lookup": 28800138240,
+    "headers_and_padding": 11024538
+  },
+  "total": 50606303898
+}

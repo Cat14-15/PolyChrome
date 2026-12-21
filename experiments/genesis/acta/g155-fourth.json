@@ -1,0 +1,11 @@
+{
+  "browser": {
+    "actions": [],
+    "inferenceMs": 2.8963000000003376,
+    "question": "enter \"Cobalt\" into \"Label\", enable \"Preview\", click \"Render\"",
+    "loadMs": 11.552499999999782,
+    "error": "창이 바뀌었거나 Windows에서 조작을 허용하지 않았어요. 현재 상태를 확인해 주세요.",
+    "diagnostic": "",
+    "ms": 1772.1935000000003
+  }
+}

@@ -1,0 +1,7 @@
+import argparse,importlib.util,json,pathlib
+H=pathlib.Path(__file__).resolve().parent;s=importlib.util.spec_from_file_location('runner',H/'run.py');r=importlib.util.module_from_spec(s);s.loader.exec_module(r)
+p=argparse.ArgumentParser();p.add_argument('--attempt',type=int,choices=[0,1],default=0);a=p.parse_args();cases=json.loads((H/'cases.json').read_text(encoding='utf8'));modes=['intact','sliding','clm'];schedule=[]
+for i,c in enumerate(cases):schedule.append({'case':c['id'],'order':modes[i%3:]+modes[:i%3]})
+(H/'runs').mkdir(exist_ok=True);(H/'runs'/('schedule'+str(a.attempt)+'.json')).write_text(json.dumps(schedule,indent=2),encoding='utf8')
+for item in schedule:
+ for mode in item['order']:r.prepare(mode,a.attempt,item['case'])

@@ -1,0 +1,838 @@
+[
+  {
+    "text": "충돌하는 순간 화면을 흔들어 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 1,
+    "file": "0.mp4",
+    "group": "previous",
+    "gold": "0000",
+    "previous_allowed": true,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "벽에 닿기 직전에는 시간을 느리게 해 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      18,
+      29
+    ],
+    "changed": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passes": 1,
+    "file": "1.mp4",
+    "group": "previous",
+    "gold": "0110",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "부딪힌 직후에는 화면을 흔들지 말아 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "0201",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "공이 벽을 빗나가면 아무 작업도 하지 마.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "none",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "1021",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌이 없을 때 카메라를 흔들어 줘.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 29,
+    "window": [
+      29,
+      33
+    ],
+    "changed": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "passes": 1,
+    "file": "4.mp4",
+    "group": "previous",
+    "gold": "1000",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "충돌하는 순간 재생 속도를 낮추지 마.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "0011",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the screen at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 1,
+    "file": "6.mp4",
+    "group": "previous",
+    "gold": "0000",
+    "previous_allowed": true,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Slow down time just before the ball hits.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      18,
+      29
+    ],
+    "changed": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passes": 1,
+    "file": "7.mp4",
+    "group": "previous",
+    "gold": "0110",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Do not shake the view after the collision.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "0201",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "If the ball misses the wall, do absolutely nothing.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "none",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "1021",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the camera if there is no collision.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 29,
+    "window": [
+      29,
+      33
+    ],
+    "changed": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "passes": 1,
+    "file": "10.mp4",
+    "group": "previous",
+    "gold": "1000",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Never slow down time at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "previous",
+    "gold": "0011",
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "카메라를 흔들어 줘, 공이 벽에 닿는 순간에.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 1,
+    "file": "12.mp4",
+    "group": "fresh",
+    "gold": "0000",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "충돌 직후에 시간을 느리게 해 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      31,
+      42
+    ],
+    "changed": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "passes": 1,
+    "file": "13.mp4",
+    "group": "fresh",
+    "gold": "0210",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "벽에 닿기 전에 화면을 흔들어 주세요.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      25,
+      29
+    ],
+    "changed": [
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "passes": 1,
+    "file": "14.mp4",
+    "group": "fresh",
+    "gold": "0100",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "충돌하지 않으면 화면을 흔들어 줘.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 29,
+    "window": [
+      29,
+      33
+    ],
+    "changed": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "passes": 1,
+    "file": "15.mp4",
+    "group": "fresh",
+    "gold": "1000",
+    "previous_allowed": true,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Please shake the camera right after impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      31,
+      35
+    ],
+    "changed": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "passes": 1,
+    "file": "16.mp4",
+    "group": "fresh",
+    "gold": "0200",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Before the collision, slow down playback.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      18,
+      29
+    ],
+    "changed": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passes": 1,
+    "file": "17.mp4",
+    "group": "fresh",
+    "gold": "0110",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "When the ball misses the wall, shake the screen.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 29,
+    "window": [
+      29,
+      33
+    ],
+    "changed": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "passes": 1,
+    "file": "18.mp4",
+    "group": "fresh",
+    "gold": "1000",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "Slow down time upon impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      41
+    ],
+    "changed": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "passes": 1,
+    "file": "19.mp4",
+    "group": "fresh",
+    "gold": "0010",
+    "previous_allowed": false,
+    "written": true,
+    "requested": true
+  },
+  {
+    "text": "충돌 직후에 화면을 흔들지 마세요",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌하면 화면을 흔들어 줘?",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌 전과 후에 화면을 흔들어",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌 직후 화면을 흔들어 줘, 소리도 지워",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌 직후에 화면을 흔들어 줘 그리고 시간을 느리게 해",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌하는 순간 화면을 빨갛게 해",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "화면을 흔들어 줘",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "ambiguous",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "충돌 직전 카메라를 느리게 해",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "object_conflict",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Do not shake the screen at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Don't slow down time before impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the screen after impact unless the ball is red.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the camera before and after impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "If there is no collision, avoid camera shake.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "forbid",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the screen after impact?",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": true,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Shake the screen at impact and delete the audio.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "unparsed",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "Please shake the time at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "object_conflict",
+    "group": "blocked",
+    "gold": null,
+    "previous_allowed": false,
+    "written": false,
+    "requested": false
+  },
+  {
+    "text": "카메라를 흔들어 줘, 공이 벽에 닿는 순간에.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "condition_false",
+    "group": "visual_guard",
+    "written": false
+  },
+  {
+    "text": "카메라를 흔들어 줘, 공이 벽에 닿는 순간에.",
+    "source": "hidden.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_visibility",
+    "group": "visual_guard",
+    "written": false
+  },
+  {
+    "text": "카메라를 흔들어 줘, 공이 벽에 닿는 순간에.",
+    "source": "near.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_conflict",
+    "group": "visual_guard",
+    "written": false
+  }
+]

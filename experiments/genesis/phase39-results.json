@@ -1,0 +1,26 @@
+{
+  "n": 180,
+  "samples": 60,
+  "baseline": {
+    "program": [
+      0,
+      0,
+      "sum",
+      "score"
+    ],
+    "cut": 0.04121721163392067,
+    "accepted": 15,
+    "exact": 29
+  },
+  "best": {
+    "program": [
+      0.25,
+      0,
+      "product",
+      "score"
+    ],
+    "cut": 0.04695041477680206,
+    "accepted": 18,
+    "exact": 32
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "keep272": {
+    "exact": 1,
+    "both": 0,
+    "slots": [
+      14,
+      10,
+      16,
+      2
+    ],
+    "median_ms": 4379.15
+  },
+  "genesis": {
+    "exact": 11,
+    "both": 4,
+    "slots": [
+      15,
+      15,
+      16,
+      12
+    ],
+    "median_ms": 0.195
+  },
+  "baseline": {
+    "mean_ms": 2563.14,
+    "completed_pair_ms": 1605.38,
+    "edits": 2,
+    "wrong_files": 0,
+    "blocked": 2
+  },
+  "shared": {
+    "mean_ms": 1545.88,
+    "completed_pair_ms": 1542.68,
+    "edits": 2,
+    "wrong_files": 0,
+    "blocked": 2
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "trials": [
+    {
+      "d": 512,
+      "distractors": 0,
+      "bytes": 22528,
+      "policy": [
+        0.15,
+        0.05,
+        1,
+        true
+      ],
+      "dense_us": 597.3,
+      "sparse_us": 206.12,
+      "correct_edits": 11,
+      "wrong_edits": 3,
+      "held_edits": 3
+    },
+    {
+      "d": 512,
+      "distractors": 18,
+      "bytes": 22528,
+      "policy": [
+        0.45,
+        0.2,
+        0,
+        true
+      ],
+      "dense_us": 529.8,
+      "sparse_us": 218.68,
+      "correct_edits": 10,
+      "wrong_edits": 0,
+      "held_edits": 6
+    },
+    {
+      "d": 1024,
+      "distractors": 0,
+      "bytes": 45056,
+      "policy": [
+        0.45,
+        0.2,
+        -0.3,
+        true
+      ],
+      "dense_us": 644.46,
+      "sparse_us": 190.23,
+      "correct_edits": 8,
+      "wrong_edits": 0,
+      "held_edits": 8
+    },
+    {
+      "d": 1024,
+      "distractors": 18,
+      "bytes": 45056,
+      "policy": [
+        0.35,
+        0.2,
+        -0.3,
+        true
+      ],
+      "dense_us": 537.06,
+      "sparse_us": 185.22,
+      "correct_edits": 10,
+      "wrong_edits": 0,
+      "held_edits": 6
+    },
+    {
+      "d": 2048,
+      "distractors": 0,
+      "bytes": 90112,
+      "policy": [
+        0.45,
+        0.2,
+        -0.3,
+        true
+      ],
+      "dense_us": 515.51,
+      "sparse_us": 236.06,
+      "correct_edits": 8,
+      "wrong_edits": 0,
+      "held_edits": 8
+    },
+    {
+      "d": 2048,
+      "distractors": 18,
+      "bytes": 90112,
+      "policy": [
+        0.35,
+        0.2,
+        -0.3,
+        true
+      ],
+      "dense_us": 490.55,
+      "sparse_us": 172.95,
+      "correct_edits": 10,
+      "wrong_edits": 0,
+      "held_edits": 6
+    },
+    {
+      "d": 4096,
+      "distractors": 0,
+      "bytes": 180224,
+      "policy": [
+        0.45,
+        0.2,
+        -0.3,
+        true
+      ],
+      "dense_us": 692.21,
+      "sparse_us": 198.43,
+      "correct_edits": 7,
+      "wrong_edits": 0,
+      "held_edits": 9
+    },
+    {
+      "d": 4096,
+      "distractors": 18,
+      "bytes": 180224,
+      "policy": [
+        0.15,
+        0.01,
+        0.25,
+        true
+      ],
+      "dense_us": 575.59,
+      "sparse_us": 177.23,
+      "correct_edits": 12,
+      "wrong_edits": 0,
+      "held_edits": 4
+    }
+  ],
+  "selected": 4096,
+  "distractors": 18,
+  "file_bytes": 180764
+}

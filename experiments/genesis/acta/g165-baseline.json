@@ -1,0 +1,42 @@
+{
+ "plan": [
+  "type",
+  "toggle",
+  "click"
+ ],
+ "steps": [
+  [
+   "Label",
+   "Preview",
+   "Other",
+   "Render",
+   "Waiting"
+  ],
+  [
+   "Label",
+   "Preview",
+   "Other",
+   "Render",
+   "Waiting"
+  ],
+  [
+   "Label",
+   "Preview",
+   "Other",
+   "Render",
+   "Waiting"
+  ],
+  [
+   "Label",
+   "Preview",
+   "Other",
+   "Render",
+   "Ready"
+  ]
+ ],
+ "pass": true,
+ "result": {
+  "text": "화면 확인 결과 · test"
+ },
+ "ms": 1762.9686000000002
+}

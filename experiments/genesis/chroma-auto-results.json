@@ -1,0 +1,26 @@
+{
+  "menu": [
+    [
+      "Chroma\n작업 난도에 따라 모델 자동 선택",
+      false,
+      286,
+      50
+    ],
+    [
+      "Luma",
+      false,
+      286,
+      50
+    ]
+  ],
+  "selection": {
+    "initial": "luma",
+    "ids": [
+      "chroma",
+      "luma"
+    ],
+    "manual": false
+  },
+  "last": "편집 분류: Keep the music and remove captions\n\nPolychrome Luma\n생각하는 중…",
+  "error": "Error: No response: Luma 100"
+}

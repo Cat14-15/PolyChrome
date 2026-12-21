@@ -1,0 +1,212 @@
+{
+  "mlp": [
+    {
+      "correct": 17,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 307.8,
+      "predictions": "CCCDAACAABBDABCDAACDACCD",
+      "previous": 10
+    },
+    {
+      "correct": 19,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 318.4,
+      "predictions": "ABDDAACDCBCDABCDACBDABCD",
+      "previous": 14
+    },
+    {
+      "correct": 18,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 303.20000000000005,
+      "predictions": "CCCDAACAABCDABCDAABDABCD",
+      "previous": 13
+    },
+    {
+      "correct": 19,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 304.5,
+      "predictions": "ABCDAACAABCDABCDACADBBCD",
+      "previous": 13
+    },
+    {
+      "correct": 19,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 320.25,
+      "predictions": "ACDDAACDABCDABCDAACDBBCD",
+      "previous": 13
+    }
+  ],
+  "sparse": [
+    {
+      "correct": 19,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 491.79999999999995,
+      "predictions": "ACCDABCAABCBABCDAACDBBCD",
+      "previous": 14
+    },
+    {
+      "correct": 17,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 481.75,
+      "predictions": "ABCDAACDCBCBACBDAACDBBCD",
+      "previous": 11
+    },
+    {
+      "correct": 15,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 472.2,
+      "predictions": "CCCDAACADBCDACCDAACDBBAD",
+      "previous": 11
+    },
+    {
+      "correct": 17,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 476.70000000000005,
+      "predictions": "ACCDACCCABCDABCDACADBBCC",
+      "previous": 12
+    },
+    {
+      "correct": 20,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 490.65,
+      "predictions": "ACCDAACDDBCDABCDAACDABCD",
+      "previous": 12
+    }
+  ],
+  "pooled": [
+    {
+      "correct": 19,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 306.45,
+      "predictions": "ACCDAACAABCBABCDABCDBBCD",
+      "previous": 13
+    },
+    {
+      "correct": 17,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 320.15,
+      "predictions": "ABCDAACDCBCDACBDAACDBCCD",
+      "previous": 11
+    },
+    {
+      "correct": 15,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 312.65,
+      "predictions": "CCCDAACACBCDACCDAACDBBAD",
+      "previous": 11
+    },
+    {
+      "correct": 18,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 573.95,
+      "predictions": "ACCDACCDABCDABCDACADBBCC",
+      "previous": 12
+    },
+    {
+      "correct": 21,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 347.85,
+      "predictions": "ACCDAACDABCDABCDAACDABCD",
+      "previous": 12
+    }
+  ],
+  "contrast_small": [
+    {
+      "correct": 15,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 480.6,
+      "predictions": "ACCDABADCACDABADADDDBBDD",
+      "previous": 11
+    },
+    {
+      "correct": 14,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 403.2,
+      "predictions": "AACDABDDCCDDAABDABBBBBCD",
+      "previous": 9
+    },
+    {
+      "correct": 11,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 379.95,
+      "predictions": "BBBDAAABACCDABBDCABDBACC",
+      "previous": 12
+    },
+    {
+      "correct": 14,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 391.70000000000005,
+      "predictions": "ABCCAABBACCDAACCCBCDBBCB",
+      "previous": 10
+    },
+    {
+      "correct": 15,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 360.35,
+      "predictions": "CCCDAACCAACDABCDBACDCBBD",
+      "previous": 10
+    }
+  ],
+  "contrast": [
+    {
+      "correct": 17,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 353.65,
+      "predictions": "CCCDAACDCBCDABCDACCBABCC",
+      "previous": 13
+    },
+    {
+      "correct": 16,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 528.45,
+      "predictions": "ABDDAACDABBBACBDADBDABCD",
+      "previous": 12
+    },
+    {
+      "correct": 14,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 368.5,
+      "predictions": "CBBDAACBABADACBDAAADABCA",
+      "previous": 9
+    },
+    {
+      "correct": 18,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 369.4,
+      "predictions": "ABCDAACBABBDACCDABBDBBCD",
+      "previous": 12
+    },
+    {
+      "correct": 18,
+      "n": 24,
+      "tokens": 124,
+      "batch_us": 384.7,
+      "predictions": "ACCDAACDAACDACCDACADABCD",
+      "previous": 12
+    }
+  ]
+}

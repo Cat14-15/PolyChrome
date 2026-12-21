@@ -1,0 +1,982 @@
+﻿text,label,class,meaning
+trim the clip,0,A,컷
+keep the captions and trim the clip,0,A,컷
+"trim the clip, keep the captions",0,A,컷
+leave the captions alone and trim the clip,0,A,컷
+"trim the clip, leave the captions alone",0,A,컷
+do not change the captions and trim the clip,0,A,컷
+"trim the clip, do not change the captions",0,A,컷
+keep the music and trim the clip,0,A,컷
+"trim the clip, keep the music",0,A,컷
+leave the music alone and trim the clip,0,A,컷
+"trim the clip, leave the music alone",0,A,컷
+do not change the music and trim the clip,0,A,컷
+"trim the clip, do not change the music",0,A,컷
+keep the export settings and trim the clip,0,A,컷
+"trim the clip, keep the export settings",0,A,컷
+leave the export settings alone and trim the clip,0,A,컷
+"trim the clip, leave the export settings alone",0,A,컷
+do not change the export settings and trim the clip,0,A,컷
+"trim the clip, do not change the export settings",0,A,컷
+cut the opening,0,A,컷
+keep the captions and cut the opening,0,A,컷
+"cut the opening, keep the captions",0,A,컷
+leave the captions alone and cut the opening,0,A,컷
+"cut the opening, leave the captions alone",0,A,컷
+do not change the captions and cut the opening,0,A,컷
+"cut the opening, do not change the captions",0,A,컷
+keep the music and cut the opening,0,A,컷
+"cut the opening, keep the music",0,A,컷
+leave the music alone and cut the opening,0,A,컷
+"cut the opening, leave the music alone",0,A,컷
+do not change the music and cut the opening,0,A,컷
+"cut the opening, do not change the music",0,A,컷
+keep the export settings and cut the opening,0,A,컷
+"cut the opening, keep the export settings",0,A,컷
+leave the export settings alone and cut the opening,0,A,컷
+"cut the opening, leave the export settings alone",0,A,컷
+do not change the export settings and cut the opening,0,A,컷
+"cut the opening, do not change the export settings",0,A,컷
+shorten the video,0,A,컷
+keep the captions and shorten the video,0,A,컷
+"shorten the video, keep the captions",0,A,컷
+leave the captions alone and shorten the video,0,A,컷
+"shorten the video, leave the captions alone",0,A,컷
+do not change the captions and shorten the video,0,A,컷
+"shorten the video, do not change the captions",0,A,컷
+keep the music and shorten the video,0,A,컷
+"shorten the video, keep the music",0,A,컷
+leave the music alone and shorten the video,0,A,컷
+"shorten the video, leave the music alone",0,A,컷
+do not change the music and shorten the video,0,A,컷
+"shorten the video, do not change the music",0,A,컷
+keep the export settings and shorten the video,0,A,컷
+"shorten the video, keep the export settings",0,A,컷
+leave the export settings alone and shorten the video,0,A,컷
+"shorten the video, leave the export settings alone",0,A,컷
+do not change the export settings and shorten the video,0,A,컷
+"shorten the video, do not change the export settings",0,A,컷
+remove captions,1,B,자막
+keep the clip length and remove captions,1,B,자막
+"remove captions, keep the clip length",1,B,자막
+leave the clip length alone and remove captions,1,B,자막
+"remove captions, leave the clip length alone",1,B,자막
+do not change the clip length and remove captions,1,B,자막
+"remove captions, do not change the clip length",1,B,자막
+"remove captions, keep the music",1,B,자막
+leave the music alone and remove captions,1,B,자막
+"remove captions, leave the music alone",1,B,자막
+do not change the music and remove captions,1,B,자막
+"remove captions, do not change the music",1,B,자막
+keep the export settings and remove captions,1,B,자막
+"remove captions, keep the export settings",1,B,자막
+leave the export settings alone and remove captions,1,B,자막
+"remove captions, leave the export settings alone",1,B,자막
+do not change the export settings and remove captions,1,B,자막
+"remove captions, do not change the export settings",1,B,자막
+move the subtitle,1,B,자막
+keep the clip length and move the subtitle,1,B,자막
+"move the subtitle, keep the clip length",1,B,자막
+leave the clip length alone and move the subtitle,1,B,자막
+"move the subtitle, leave the clip length alone",1,B,자막
+do not change the clip length and move the subtitle,1,B,자막
+"move the subtitle, do not change the clip length",1,B,자막
+keep the music and move the subtitle,1,B,자막
+"move the subtitle, keep the music",1,B,자막
+leave the music alone and move the subtitle,1,B,자막
+"move the subtitle, leave the music alone",1,B,자막
+do not change the music and move the subtitle,1,B,자막
+"move the subtitle, do not change the music",1,B,자막
+keep the export settings and move the subtitle,1,B,자막
+"move the subtitle, keep the export settings",1,B,자막
+leave the export settings alone and move the subtitle,1,B,자막
+"move the subtitle, leave the export settings alone",1,B,자막
+do not change the export settings and move the subtitle,1,B,자막
+"move the subtitle, do not change the export settings",1,B,자막
+change the text font,1,B,자막
+keep the clip length and change the text font,1,B,자막
+"change the text font, keep the clip length",1,B,자막
+leave the clip length alone and change the text font,1,B,자막
+"change the text font, leave the clip length alone",1,B,자막
+do not change the clip length and change the text font,1,B,자막
+"change the text font, do not change the clip length",1,B,자막
+keep the music and change the text font,1,B,자막
+"change the text font, keep the music",1,B,자막
+leave the music alone and change the text font,1,B,자막
+"change the text font, leave the music alone",1,B,자막
+do not change the music and change the text font,1,B,자막
+"change the text font, do not change the music",1,B,자막
+keep the export settings and change the text font,1,B,자막
+"change the text font, keep the export settings",1,B,자막
+leave the export settings alone and change the text font,1,B,자막
+"change the text font, leave the export settings alone",1,B,자막
+do not change the export settings and change the text font,1,B,자막
+"change the text font, do not change the export settings",1,B,자막
+mute audio,2,C,오디오
+keep the clip length and mute audio,2,C,오디오
+"mute audio, keep the clip length",2,C,오디오
+leave the clip length alone and mute audio,2,C,오디오
+"mute audio, leave the clip length alone",2,C,오디오
+do not change the clip length and mute audio,2,C,오디오
+"mute audio, do not change the clip length",2,C,오디오
+keep the captions and mute audio,2,C,오디오
+"mute audio, keep the captions",2,C,오디오
+leave the captions alone and mute audio,2,C,오디오
+"mute audio, leave the captions alone",2,C,오디오
+do not change the captions and mute audio,2,C,오디오
+"mute audio, do not change the captions",2,C,오디오
+keep the export settings and mute audio,2,C,오디오
+"mute audio, keep the export settings",2,C,오디오
+leave the export settings alone and mute audio,2,C,오디오
+"mute audio, leave the export settings alone",2,C,오디오
+do not change the export settings and mute audio,2,C,오디오
+"mute audio, do not change the export settings",2,C,오디오
+lower music volume,2,C,오디오
+keep the clip length and lower music volume,2,C,오디오
+"lower music volume, keep the clip length",2,C,오디오
+leave the clip length alone and lower music volume,2,C,오디오
+"lower music volume, leave the clip length alone",2,C,오디오
+do not change the clip length and lower music volume,2,C,오디오
+"lower music volume, do not change the clip length",2,C,오디오
+keep the captions and lower music volume,2,C,오디오
+"lower music volume, keep the captions",2,C,오디오
+leave the captions alone and lower music volume,2,C,오디오
+"lower music volume, leave the captions alone",2,C,오디오
+do not change the captions and lower music volume,2,C,오디오
+"lower music volume, do not change the captions",2,C,오디오
+keep the export settings and lower music volume,2,C,오디오
+"lower music volume, keep the export settings",2,C,오디오
+leave the export settings alone and lower music volume,2,C,오디오
+"lower music volume, leave the export settings alone",2,C,오디오
+do not change the export settings and lower music volume,2,C,오디오
+"lower music volume, do not change the export settings",2,C,오디오
+turn up voice,2,C,오디오
+keep the clip length and turn up voice,2,C,오디오
+"turn up voice, keep the clip length",2,C,오디오
+leave the clip length alone and turn up voice,2,C,오디오
+"turn up voice, leave the clip length alone",2,C,오디오
+do not change the clip length and turn up voice,2,C,오디오
+"turn up voice, do not change the clip length",2,C,오디오
+keep the captions and turn up voice,2,C,오디오
+"turn up voice, keep the captions",2,C,오디오
+leave the captions alone and turn up voice,2,C,오디오
+"turn up voice, leave the captions alone",2,C,오디오
+do not change the captions and turn up voice,2,C,오디오
+"turn up voice, do not change the captions",2,C,오디오
+keep the export settings and turn up voice,2,C,오디오
+"turn up voice, keep the export settings",2,C,오디오
+leave the export settings alone and turn up voice,2,C,오디오
+"turn up voice, leave the export settings alone",2,C,오디오
+do not change the export settings and turn up voice,2,C,오디오
+"turn up voice, do not change the export settings",2,C,오디오
+export video,3,D,내보내기
+keep the clip length and export video,3,D,내보내기
+"export video, keep the clip length",3,D,내보내기
+leave the clip length alone and export video,3,D,내보내기
+"export video, leave the clip length alone",3,D,내보내기
+do not change the clip length and export video,3,D,내보내기
+"export video, do not change the clip length",3,D,내보내기
+keep the captions and export video,3,D,내보내기
+"export video, keep the captions",3,D,내보내기
+leave the captions alone and export video,3,D,내보내기
+"export video, leave the captions alone",3,D,내보내기
+do not change the captions and export video,3,D,내보내기
+"export video, do not change the captions",3,D,내보내기
+keep the music and export video,3,D,내보내기
+"export video, keep the music",3,D,내보내기
+leave the music alone and export video,3,D,내보내기
+"export video, leave the music alone",3,D,내보내기
+do not change the music and export video,3,D,내보내기
+"export video, do not change the music",3,D,내보내기
+save as mp4,3,D,내보내기
+keep the clip length and save as mp4,3,D,내보내기
+"save as mp4, keep the clip length",3,D,내보내기
+leave the clip length alone and save as mp4,3,D,내보내기
+"save as mp4, leave the clip length alone",3,D,내보내기
+do not change the clip length and save as mp4,3,D,내보내기
+"save as mp4, do not change the clip length",3,D,내보내기
+keep the captions and save as mp4,3,D,내보내기
+"save as mp4, keep the captions",3,D,내보내기
+leave the captions alone and save as mp4,3,D,내보내기
+"save as mp4, leave the captions alone",3,D,내보내기
+do not change the captions and save as mp4,3,D,내보내기
+"save as mp4, do not change the captions",3,D,내보내기
+keep the music and save as mp4,3,D,내보내기
+"save as mp4, keep the music",3,D,내보내기
+leave the music alone and save as mp4,3,D,내보내기
+"save as mp4, leave the music alone",3,D,내보내기
+do not change the music and save as mp4,3,D,내보내기
+"save as mp4, do not change the music",3,D,내보내기
+render the file,3,D,내보내기
+keep the clip length and render the file,3,D,내보내기
+"render the file, keep the clip length",3,D,내보내기
+leave the clip length alone and render the file,3,D,내보내기
+"render the file, leave the clip length alone",3,D,내보내기
+do not change the clip length and render the file,3,D,내보내기
+"render the file, do not change the clip length",3,D,내보내기
+keep the captions and render the file,3,D,내보내기
+"render the file, keep the captions",3,D,내보내기
+leave the captions alone and render the file,3,D,내보내기
+"render the file, leave the captions alone",3,D,내보내기
+do not change the captions and render the file,3,D,내보내기
+"render the file, do not change the captions",3,D,내보내기
+keep the music and render the file,3,D,내보내기
+"render the file, keep the music",3,D,내보내기
+leave the music alone and render the file,3,D,내보내기
+"render the file, leave the music alone",3,D,내보내기
+do not change the music and render the file,3,D,내보내기
+"render the file, do not change the music",3,D,내보내기
+앞부분 잘라,0,A,컷
+자막 그대로 두고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 자막 그대로 두고",0,A,컷
+자막 건드리지 말고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 자막 건드리지 말고",0,A,컷
+자막 유지하고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 자막 유지하고",0,A,컷
+배경음 그대로 두고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 배경음 그대로 두고",0,A,컷
+배경음 건드리지 말고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 배경음 건드리지 말고",0,A,컷
+배경음 유지하고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 배경음 유지하고",0,A,컷
+파일 형식 그대로 두고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 파일 형식 그대로 두고",0,A,컷
+파일 형식 건드리지 말고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 파일 형식 건드리지 말고",0,A,컷
+파일 형식 유지하고 앞부분 잘라,0,A,컷
+"앞부분 잘라, 파일 형식 유지하고",0,A,컷
+뒷부분 자르기,0,A,컷
+자막 그대로 두고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 자막 그대로 두고",0,A,컷
+자막 건드리지 말고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 자막 건드리지 말고",0,A,컷
+자막 유지하고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 자막 유지하고",0,A,컷
+배경음 그대로 두고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 배경음 그대로 두고",0,A,컷
+배경음 건드리지 말고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 배경음 건드리지 말고",0,A,컷
+배경음 유지하고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 배경음 유지하고",0,A,컷
+파일 형식 그대로 두고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 파일 형식 그대로 두고",0,A,컷
+파일 형식 건드리지 말고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 파일 형식 건드리지 말고",0,A,컷
+파일 형식 유지하고 뒷부분 자르기,0,A,컷
+"뒷부분 자르기, 파일 형식 유지하고",0,A,컷
+길이를 줄여,0,A,컷
+자막 그대로 두고 길이를 줄여,0,A,컷
+"길이를 줄여, 자막 그대로 두고",0,A,컷
+자막 건드리지 말고 길이를 줄여,0,A,컷
+"길이를 줄여, 자막 건드리지 말고",0,A,컷
+자막 유지하고 길이를 줄여,0,A,컷
+"길이를 줄여, 자막 유지하고",0,A,컷
+배경음 그대로 두고 길이를 줄여,0,A,컷
+"길이를 줄여, 배경음 그대로 두고",0,A,컷
+배경음 건드리지 말고 길이를 줄여,0,A,컷
+"길이를 줄여, 배경음 건드리지 말고",0,A,컷
+배경음 유지하고 길이를 줄여,0,A,컷
+"길이를 줄여, 배경음 유지하고",0,A,컷
+파일 형식 그대로 두고 길이를 줄여,0,A,컷
+"길이를 줄여, 파일 형식 그대로 두고",0,A,컷
+파일 형식 건드리지 말고 길이를 줄여,0,A,컷
+"길이를 줄여, 파일 형식 건드리지 말고",0,A,컷
+파일 형식 유지하고 길이를 줄여,0,A,컷
+"길이를 줄여, 파일 형식 유지하고",0,A,컷
+자막을 삭제해,1,B,자막
+영상 길이 그대로 두고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 영상 길이 그대로 두고",1,B,자막
+영상 길이 건드리지 말고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 영상 길이 건드리지 말고",1,B,자막
+영상 길이 유지하고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 영상 길이 유지하고",1,B,자막
+배경음 그대로 두고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 배경음 그대로 두고",1,B,자막
+배경음 건드리지 말고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 배경음 건드리지 말고",1,B,자막
+배경음 유지하고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 배경음 유지하고",1,B,자막
+파일 형식 그대로 두고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 파일 형식 그대로 두고",1,B,자막
+파일 형식 건드리지 말고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 파일 형식 건드리지 말고",1,B,자막
+파일 형식 유지하고 자막을 삭제해,1,B,자막
+"자막을 삭제해, 파일 형식 유지하고",1,B,자막
+글씨 위치 변경,1,B,자막
+영상 길이 그대로 두고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 영상 길이 그대로 두고",1,B,자막
+영상 길이 건드리지 말고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 영상 길이 건드리지 말고",1,B,자막
+영상 길이 유지하고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 영상 길이 유지하고",1,B,자막
+배경음 그대로 두고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 배경음 그대로 두고",1,B,자막
+배경음 건드리지 말고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 배경음 건드리지 말고",1,B,자막
+배경음 유지하고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 배경음 유지하고",1,B,자막
+파일 형식 그대로 두고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 파일 형식 그대로 두고",1,B,자막
+파일 형식 건드리지 말고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 파일 형식 건드리지 말고",1,B,자막
+파일 형식 유지하고 글씨 위치 변경,1,B,자막
+"글씨 위치 변경, 파일 형식 유지하고",1,B,자막
+문구를 바꿔,1,B,자막
+영상 길이 그대로 두고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 영상 길이 그대로 두고",1,B,자막
+영상 길이 건드리지 말고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 영상 길이 건드리지 말고",1,B,자막
+영상 길이 유지하고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 영상 길이 유지하고",1,B,자막
+배경음 그대로 두고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 배경음 그대로 두고",1,B,자막
+배경음 건드리지 말고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 배경음 건드리지 말고",1,B,자막
+배경음 유지하고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 배경음 유지하고",1,B,자막
+파일 형식 그대로 두고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 파일 형식 그대로 두고",1,B,자막
+파일 형식 건드리지 말고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 파일 형식 건드리지 말고",1,B,자막
+파일 형식 유지하고 문구를 바꿔,1,B,자막
+"문구를 바꿔, 파일 형식 유지하고",1,B,자막
+목소리를 줄여,2,C,오디오
+영상 길이 그대로 두고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 영상 길이 그대로 두고",2,C,오디오
+영상 길이 건드리지 말고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 영상 길이 건드리지 말고",2,C,오디오
+영상 길이 유지하고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 영상 길이 유지하고",2,C,오디오
+자막 그대로 두고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 자막 그대로 두고",2,C,오디오
+자막 건드리지 말고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 자막 건드리지 말고",2,C,오디오
+자막 유지하고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 자막 유지하고",2,C,오디오
+파일 형식 그대로 두고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 파일 형식 그대로 두고",2,C,오디오
+파일 형식 건드리지 말고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 파일 형식 건드리지 말고",2,C,오디오
+파일 형식 유지하고 목소리를 줄여,2,C,오디오
+"목소리를 줄여, 파일 형식 유지하고",2,C,오디오
+음악을 꺼,2,C,오디오
+영상 길이 그대로 두고 음악을 꺼,2,C,오디오
+"음악을 꺼, 영상 길이 그대로 두고",2,C,오디오
+영상 길이 건드리지 말고 음악을 꺼,2,C,오디오
+"음악을 꺼, 영상 길이 건드리지 말고",2,C,오디오
+영상 길이 유지하고 음악을 꺼,2,C,오디오
+"음악을 꺼, 영상 길이 유지하고",2,C,오디오
+자막 그대로 두고 음악을 꺼,2,C,오디오
+"음악을 꺼, 자막 그대로 두고",2,C,오디오
+자막 건드리지 말고 음악을 꺼,2,C,오디오
+"음악을 꺼, 자막 건드리지 말고",2,C,오디오
+자막 유지하고 음악을 꺼,2,C,오디오
+"음악을 꺼, 자막 유지하고",2,C,오디오
+파일 형식 그대로 두고 음악을 꺼,2,C,오디오
+"음악을 꺼, 파일 형식 그대로 두고",2,C,오디오
+파일 형식 건드리지 말고 음악을 꺼,2,C,오디오
+"음악을 꺼, 파일 형식 건드리지 말고",2,C,오디오
+파일 형식 유지하고 음악을 꺼,2,C,오디오
+"음악을 꺼, 파일 형식 유지하고",2,C,오디오
+배경음 볼륨 조절,2,C,오디오
+영상 길이 그대로 두고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 영상 길이 그대로 두고",2,C,오디오
+영상 길이 건드리지 말고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 영상 길이 건드리지 말고",2,C,오디오
+영상 길이 유지하고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 영상 길이 유지하고",2,C,오디오
+자막 그대로 두고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 자막 그대로 두고",2,C,오디오
+자막 건드리지 말고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 자막 건드리지 말고",2,C,오디오
+자막 유지하고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 자막 유지하고",2,C,오디오
+파일 형식 그대로 두고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 파일 형식 그대로 두고",2,C,오디오
+파일 형식 건드리지 말고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 파일 형식 건드리지 말고",2,C,오디오
+파일 형식 유지하고 배경음 볼륨 조절,2,C,오디오
+"배경음 볼륨 조절, 파일 형식 유지하고",2,C,오디오
+파일로 저장,3,D,내보내기
+영상 길이 그대로 두고 파일로 저장,3,D,내보내기
+"파일로 저장, 영상 길이 그대로 두고",3,D,내보내기
+영상 길이 건드리지 말고 파일로 저장,3,D,내보내기
+"파일로 저장, 영상 길이 건드리지 말고",3,D,내보내기
+영상 길이 유지하고 파일로 저장,3,D,내보내기
+"파일로 저장, 영상 길이 유지하고",3,D,내보내기
+자막 그대로 두고 파일로 저장,3,D,내보내기
+"파일로 저장, 자막 그대로 두고",3,D,내보내기
+자막 건드리지 말고 파일로 저장,3,D,내보내기
+"파일로 저장, 자막 건드리지 말고",3,D,내보내기
+자막 유지하고 파일로 저장,3,D,내보내기
+"파일로 저장, 자막 유지하고",3,D,내보내기
+배경음 그대로 두고 파일로 저장,3,D,내보내기
+"파일로 저장, 배경음 그대로 두고",3,D,내보내기
+배경음 건드리지 말고 파일로 저장,3,D,내보내기
+"파일로 저장, 배경음 건드리지 말고",3,D,내보내기
+배경음 유지하고 파일로 저장,3,D,내보내기
+"파일로 저장, 배경음 유지하고",3,D,내보내기
+영상 내보내기,3,D,내보내기
+영상 길이 그대로 두고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 영상 길이 그대로 두고",3,D,내보내기
+영상 길이 건드리지 말고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 영상 길이 건드리지 말고",3,D,내보내기
+영상 길이 유지하고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 영상 길이 유지하고",3,D,내보내기
+자막 그대로 두고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 자막 그대로 두고",3,D,내보내기
+자막 건드리지 말고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 자막 건드리지 말고",3,D,내보내기
+자막 유지하고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 자막 유지하고",3,D,내보내기
+배경음 그대로 두고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 배경음 그대로 두고",3,D,내보내기
+배경음 건드리지 말고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 배경음 건드리지 말고",3,D,내보내기
+배경음 유지하고 영상 내보내기,3,D,내보내기
+"영상 내보내기, 배경음 유지하고",3,D,내보내기
+mp4로 출력,3,D,내보내기
+영상 길이 그대로 두고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 영상 길이 그대로 두고",3,D,내보내기
+영상 길이 건드리지 말고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 영상 길이 건드리지 말고",3,D,내보내기
+영상 길이 유지하고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 영상 길이 유지하고",3,D,내보내기
+자막 그대로 두고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 자막 그대로 두고",3,D,내보내기
+자막 건드리지 말고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 자막 건드리지 말고",3,D,내보내기
+자막 유지하고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 자막 유지하고",3,D,내보내기
+배경음 그대로 두고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 배경음 그대로 두고",3,D,내보내기
+배경음 건드리지 말고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 배경음 건드리지 말고",3,D,내보내기
+배경음 유지하고 mp4로 출력,3,D,내보내기
+"mp4로 출력, 배경음 유지하고",3,D,내보내기
+trim the start,0,A,컷
+trim the start but leave the audio untouched,0,A,컷
+keep the subtitles but trim the start,0,A,컷
+"trim the start, do not change the output format",0,A,컷
+"trim the start, leave the subtitles untouched",0,A,컷
+trim the start but do not change the audio,0,A,컷
+"keep the output format, trim the start",0,A,컷
+leave the audio untouched but trim the start,0,A,컷
+trim the start and keep the audio,0,A,컷
+trim the start but keep the audio,0,A,컷
+"trim the start, keep the output format",0,A,컷
+do not change the audio but trim the start,0,A,컷
+trim the start and do not change the subtitles,0,A,컷
+keep the output format and trim the start,0,A,컷
+"leave the subtitles untouched, trim the start",0,A,컷
+"trim the start, do not change the subtitles",0,A,컷
+trim the start but keep the subtitles,0,A,컷
+trim the start and keep the subtitles,0,A,컷
+trim the start and leave the output format untouched,0,A,컷
+cut out the middle,0,A,컷
+cut out the middle but leave the subtitles untouched,0,A,컷
+do not change the subtitles but cut out the middle,0,A,컷
+leave the audio untouched and cut out the middle,0,A,컷
+"cut out the middle, leave the audio untouched",0,A,컷
+"leave the subtitles untouched, cut out the middle",0,A,컷
+"cut out the middle, leave the subtitles untouched",0,A,컷
+"do not change the subtitles, cut out the middle",0,A,컷
+"cut out the middle, do not change the output format",0,A,컷
+leave the audio untouched but cut out the middle,0,A,컷
+"keep the audio, cut out the middle",0,A,컷
+do not change the audio but cut out the middle,0,A,컷
+"do not change the audio, cut out the middle",0,A,컷
+"leave the output format untouched, cut out the middle",0,A,컷
+do not change the output format but cut out the middle,0,A,컷
+cut out the middle but leave the output format untouched,0,A,컷
+cut out the middle and do not change the subtitles,0,A,컷
+"do not change the output format, cut out the middle",0,A,컷
+keep the output format but cut out the middle,0,A,컷
+shorten this clip,0,A,컷
+keep the output format but shorten this clip,0,A,컷
+"do not change the audio, shorten this clip",0,A,컷
+shorten this clip and leave the subtitles untouched,0,A,컷
+shorten this clip but leave the audio untouched,0,A,컷
+do not change the output format and shorten this clip,0,A,컷
+leave the audio untouched but shorten this clip,0,A,컷
+shorten this clip and do not change the output format,0,A,컷
+shorten this clip and keep the output format,0,A,컷
+"do not change the output format, shorten this clip",0,A,컷
+leave the output format untouched and shorten this clip,0,A,컷
+do not change the subtitles but shorten this clip,0,A,컷
+"shorten this clip, leave the subtitles untouched",0,A,컷
+leave the subtitles untouched but shorten this clip,0,A,컷
+shorten this clip and keep the subtitles,0,A,컷
+shorten this clip and do not change the audio,0,A,컷
+"keep the output format, shorten this clip",0,A,컷
+shorten this clip but do not change the output format,0,A,컷
+shorten this clip but do not change the subtitles,0,A,컷
+keep the audio and shorten this clip,0,A,컷
+delete the opening shot,0,A,컷
+"delete the opening shot, keep the audio",0,A,컷
+"delete the opening shot, do not change the audio",0,A,컷
+delete the opening shot but do not change the audio,0,A,컷
+delete the opening shot but do not change the output format,0,A,컷
+leave the audio untouched and delete the opening shot,0,A,컷
+leave the output format untouched but delete the opening shot,0,A,컷
+keep the subtitles and delete the opening shot,0,A,컷
+delete the opening shot and leave the subtitles untouched,0,A,컷
+"keep the audio, delete the opening shot",0,A,컷
+"delete the opening shot, keep the output format",0,A,컷
+do not change the audio and delete the opening shot,0,A,컷
+delete the opening shot and do not change the subtitles,0,A,컷
+"keep the subtitles, delete the opening shot",0,A,컷
+do not change the subtitles but delete the opening shot,0,A,컷
+"delete the opening shot, keep the subtitles",0,A,컷
+delete the opening shot and keep the audio,0,A,컷
+keep the output format but delete the opening shot,0,A,컷
+delete the opening shot and keep the output format,0,A,컷
+adjust subtitle size,1,B,자막
+"adjust subtitle size, leave the duration untouched",1,B,자막
+adjust subtitle size but leave the output format untouched,1,B,자막
+do not change the duration but adjust subtitle size,1,B,자막
+adjust subtitle size but do not change the output format,1,B,자막
+do not change the audio and adjust subtitle size,1,B,자막
+adjust subtitle size but do not change the duration,1,B,자막
+adjust subtitle size but leave the duration untouched,1,B,자막
+"leave the duration untouched, adjust subtitle size",1,B,자막
+adjust subtitle size and do not change the output format,1,B,자막
+keep the duration and adjust subtitle size,1,B,자막
+"leave the output format untouched, adjust subtitle size",1,B,자막
+keep the audio but adjust subtitle size,1,B,자막
+adjust subtitle size and leave the audio untouched,1,B,자막
+adjust subtitle size but keep the duration,1,B,자막
+adjust subtitle size and keep the output format,1,B,자막
+"do not change the duration, adjust subtitle size",1,B,자막
+leave the output format untouched but adjust subtitle size,1,B,자막
+keep the duration but adjust subtitle size,1,B,자막
+keep the output format and adjust subtitle size,1,B,자막
+remove the captions,1,B,자막
+"leave the duration untouched, remove the captions",1,B,자막
+remove the captions and do not change the output format,1,B,자막
+do not change the duration but remove the captions,1,B,자막
+leave the output format untouched and remove the captions,1,B,자막
+"remove the captions, do not change the output format",1,B,자막
+keep the audio but remove the captions,1,B,자막
+remove the captions and leave the output format untouched,1,B,자막
+remove the captions but do not change the duration,1,B,자막
+"remove the captions, leave the duration untouched",1,B,자막
+remove the captions but leave the duration untouched,1,B,자막
+remove the captions and leave the duration untouched,1,B,자막
+leave the output format untouched but remove the captions,1,B,자막
+keep the audio and remove the captions,1,B,자막
+remove the captions and keep the output format,1,B,자막
+do not change the output format but remove the captions,1,B,자막
+keep the output format and remove the captions,1,B,자막
+"remove the captions, leave the output format untouched",1,B,자막
+remove the captions but leave the output format untouched,1,B,자막
+edit the text,1,B,자막
+edit the text and do not change the output format,1,B,자막
+keep the audio and edit the text,1,B,자막
+edit the text but keep the duration,1,B,자막
+edit the text but keep the audio,1,B,자막
+edit the text but leave the output format untouched,1,B,자막
+edit the text and keep the output format,1,B,자막
+edit the text and leave the audio untouched,1,B,자막
+leave the output format untouched and edit the text,1,B,자막
+keep the audio but edit the text,1,B,자막
+"do not change the duration, edit the text",1,B,자막
+edit the text and do not change the duration,1,B,자막
+"keep the duration, edit the text",1,B,자막
+edit the text but leave the duration untouched,1,B,자막
+do not change the output format and edit the text,1,B,자막
+"edit the text, leave the output format untouched",1,B,자막
+do not change the duration and edit the text,1,B,자막
+edit the text but keep the output format,1,B,자막
+leave the audio untouched and edit the text,1,B,자막
+keep the output format but edit the text,1,B,자막
+edit the text but do not change the audio,1,B,자막
+move the subtitle font,1,B,자막
+move the subtitle font but leave the audio untouched,1,B,자막
+"move the subtitle font, do not change the audio",1,B,자막
+move the subtitle font and keep the duration,1,B,자막
+"leave the audio untouched, move the subtitle font",1,B,자막
+move the subtitle font and keep the audio,1,B,자막
+keep the output format and move the subtitle font,1,B,자막
+keep the output format but move the subtitle font,1,B,자막
+do not change the audio but move the subtitle font,1,B,자막
+move the subtitle font but keep the duration,1,B,자막
+"do not change the duration, move the subtitle font",1,B,자막
+move the subtitle font but do not change the output format,1,B,자막
+do not change the duration and move the subtitle font,1,B,자막
+move the subtitle font and keep the output format,1,B,자막
+"keep the output format, move the subtitle font",1,B,자막
+keep the audio and move the subtitle font,1,B,자막
+"leave the output format untouched, move the subtitle font",1,B,자막
+move the subtitle font and leave the output format untouched,1,B,자막
+"move the subtitle font, keep the audio",1,B,자막
+move the subtitle font but leave the output format untouched,1,B,자막
+mute the soundtrack,2,C,오디오
+do not change the duration but mute the soundtrack,2,C,오디오
+leave the subtitles untouched and mute the soundtrack,2,C,오디오
+mute the soundtrack but leave the subtitles untouched,2,C,오디오
+leave the output format untouched and mute the soundtrack,2,C,오디오
+"mute the soundtrack, leave the output format untouched",2,C,오디오
+"mute the soundtrack, keep the output format",2,C,오디오
+"mute the soundtrack, do not change the output format",2,C,오디오
+do not change the subtitles and mute the soundtrack,2,C,오디오
+mute the soundtrack but keep the output format,2,C,오디오
+keep the subtitles but mute the soundtrack,2,C,오디오
+mute the soundtrack but keep the subtitles,2,C,오디오
+do not change the duration and mute the soundtrack,2,C,오디오
+"do not change the duration, mute the soundtrack",2,C,오디오
+"mute the soundtrack, leave the subtitles untouched",2,C,오디오
+mute the soundtrack and do not change the subtitles,2,C,오디오
+leave the subtitles untouched but mute the soundtrack,2,C,오디오
+do not change the output format and mute the soundtrack,2,C,오디오
+leave the duration untouched but mute the soundtrack,2,C,오디오
+mute the soundtrack and leave the duration untouched,2,C,오디오
+lower the audio,2,C,오디오
+lower the audio and do not change the duration,2,C,오디오
+"lower the audio, do not change the duration",2,C,오디오
+leave the duration untouched but lower the audio,2,C,오디오
+lower the audio but keep the duration,2,C,오디오
+lower the audio but keep the output format,2,C,오디오
+leave the subtitles untouched and lower the audio,2,C,오디오
+leave the subtitles untouched but lower the audio,2,C,오디오
+lower the audio but leave the output format untouched,2,C,오디오
+leave the duration untouched and lower the audio,2,C,오디오
+"do not change the duration, lower the audio",2,C,오디오
+"leave the output format untouched, lower the audio",2,C,오디오
+keep the subtitles but lower the audio,2,C,오디오
+lower the audio but do not change the output format,2,C,오디오
+"leave the subtitles untouched, lower the audio",2,C,오디오
+do not change the subtitles and lower the audio,2,C,오디오
+"keep the output format, lower the audio",2,C,오디오
+keep the output format but lower the audio,2,C,오디오
+lower the audio but keep the subtitles,2,C,오디오
+keep the output format and lower the audio,2,C,오디오
+boost voice volume,2,C,오디오
+boost voice volume and leave the subtitles untouched,2,C,오디오
+"boost voice volume, do not change the output format",2,C,오디오
+keep the duration and boost voice volume,2,C,오디오
+keep the duration but boost voice volume,2,C,오디오
+leave the output format untouched but boost voice volume,2,C,오디오
+"boost voice volume, keep the output format",2,C,오디오
+"leave the duration untouched, boost voice volume",2,C,오디오
+boost voice volume and keep the subtitles,2,C,오디오
+boost voice volume but do not change the subtitles,2,C,오디오
+boost voice volume but keep the duration,2,C,오디오
+"keep the duration, boost voice volume",2,C,오디오
+keep the subtitles and boost voice volume,2,C,오디오
+"boost voice volume, leave the output format untouched",2,C,오디오
+keep the output format but boost voice volume,2,C,오디오
+remove the music,2,C,오디오
+leave the output format untouched but remove the music,2,C,오디오
+remove the music but keep the output format,2,C,오디오
+remove the music but keep the subtitles,2,C,오디오
+remove the music and do not change the duration,2,C,오디오
+remove the music but keep the duration,2,C,오디오
+do not change the output format and remove the music,2,C,오디오
+"remove the music, keep the subtitles",2,C,오디오
+remove the music but do not change the duration,2,C,오디오
+"keep the output format, remove the music",2,C,오디오
+remove the music and leave the duration untouched,2,C,오디오
+keep the subtitles but remove the music,2,C,오디오
+keep the output format but remove the music,2,C,오디오
+"remove the music, do not change the duration",2,C,오디오
+do not change the output format but remove the music,2,C,오디오
+remove the music and leave the output format untouched,2,C,오디오
+leave the duration untouched but remove the music,2,C,오디오
+remove the music and do not change the output format,2,C,오디오
+"remove the music, do not change the subtitles",2,C,오디오
+export this video,3,D,내보내기
+export this video but keep the duration,3,D,내보내기
+do not change the duration and export this video,3,D,내보내기
+"do not change the audio, export this video",3,D,내보내기
+keep the audio and export this video,3,D,내보내기
+export this video but leave the subtitles untouched,3,D,내보내기
+do not change the duration but export this video,3,D,내보내기
+export this video and do not change the duration,3,D,내보내기
+"leave the duration untouched, export this video",3,D,내보내기
+export this video but keep the audio,3,D,내보내기
+leave the duration untouched but export this video,3,D,내보내기
+keep the duration and export this video,3,D,내보내기
+export this video but do not change the duration,3,D,내보내기
+do not change the audio and export this video,3,D,내보내기
+export this video and keep the audio,3,D,내보내기
+leave the duration untouched and export this video,3,D,내보내기
+do not change the subtitles and export this video,3,D,내보내기
+export this video but do not change the audio,3,D,내보내기
+"export this video, do not change the audio",3,D,내보내기
+"export this video, leave the audio untouched",3,D,내보내기
+render a copy,3,D,내보내기
+render a copy but keep the duration,3,D,내보내기
+render a copy and do not change the audio,3,D,내보내기
+keep the audio and render a copy,3,D,내보내기
+"keep the audio, render a copy",3,D,내보내기
+"leave the duration untouched, render a copy",3,D,내보내기
+render a copy but leave the subtitles untouched,3,D,내보내기
+leave the subtitles untouched and render a copy,3,D,내보내기
+"render a copy, keep the duration",3,D,내보내기
+render a copy and leave the audio untouched,3,D,내보내기
+keep the subtitles but render a copy,3,D,내보내기
+"do not change the audio, render a copy",3,D,내보내기
+do not change the duration but render a copy,3,D,내보내기
+"keep the duration, render a copy",3,D,내보내기
+"render a copy, leave the duration untouched",3,D,내보내기
+"render a copy, do not change the audio",3,D,내보내기
+render a copy and keep the audio,3,D,내보내기
+render a copy but do not change the subtitles,3,D,내보내기
+"leave the subtitles untouched, render a copy",3,D,내보내기
+"render a copy, leave the audio untouched",3,D,내보내기
+do not change the duration but save as mov,3,D,내보내기
+do not change the subtitles and save as mov,3,D,내보내기
+save as mov but keep the audio,3,D,내보내기
+keep the subtitles and save as mov,3,D,내보내기
+save as mov but do not change the duration,3,D,내보내기
+"save as mov, keep the subtitles",3,D,내보내기
+save as mov and keep the audio,3,D,내보내기
+"save as mov, keep the duration",3,D,내보내기
+keep the audio and save as mov,3,D,내보내기
+"keep the duration, save as mov",3,D,내보내기
+"do not change the subtitles, save as mov",3,D,내보내기
+"save as mov, keep the audio",3,D,내보내기
+"save as mov, leave the audio untouched",3,D,내보내기
+save as mov but leave the audio untouched,3,D,내보내기
+leave the audio untouched and save as mov,3,D,내보내기
+save the file,3,D,내보내기
+save the file and do not change the duration,3,D,내보내기
+save the file but do not change the duration,3,D,내보내기
+leave the duration untouched and save the file,3,D,내보내기
+do not change the duration but save the file,3,D,내보내기
+save the file and do not change the audio,3,D,내보내기
+save the file but keep the subtitles,3,D,내보내기
+"save the file, do not change the audio",3,D,내보내기
+"save the file, keep the duration",3,D,내보내기
+"leave the subtitles untouched, save the file",3,D,내보내기
+leave the subtitles untouched but save the file,3,D,내보내기
+leave the subtitles untouched and save the file,3,D,내보내기
+"do not change the duration, save the file",3,D,내보내기
+do not change the subtitles and save the file,3,D,내보내기
+save the file and keep the subtitles,3,D,내보내기
+leave the duration untouched but save the file,3,D,내보내기
+do not change the audio but save the file,3,D,내보내기
+save the file but leave the audio untouched,3,D,내보내기
+"save the file, leave the audio untouched",3,D,내보내기
+keep the duration and save the file,3,D,내보내기
+시작 구간 삭제,0,A,컷
+"형식은 그대로 두고, 시작 구간 삭제",0,A,컷
+시작 구간 삭제 형식은 그대로 두고,0,A,컷
+시작 구간 삭제. 음악은 유지하고,0,A,컷
+"시작 구간 삭제, 글씨는 수정하지 말고",0,A,컷
+시작 구간 삭제. 글씨는 그대로 두고,0,A,컷
+시작 구간 삭제 음악은 그대로 두고,0,A,컷
+형식은 유지하고. 시작 구간 삭제,0,A,컷
+음악은 수정하지 말고 시작 구간 삭제,0,A,컷
+음악은 유지하고. 시작 구간 삭제,0,A,컷
+"음악은 그대로 두고, 시작 구간 삭제",0,A,컷
+글씨는 수정하지 말고. 시작 구간 삭제,0,A,컷
+시작 구간 삭제. 형식은 유지하고,0,A,컷
+엔딩 잘라줘,0,A,컷
+글씨는 유지하고 엔딩 잘라줘,0,A,컷
+엔딩 잘라줘. 글씨는 그대로 두고,0,A,컷
+글씨는 수정하지 말고. 엔딩 잘라줘,0,A,컷
+형식은 유지하고. 엔딩 잘라줘,0,A,컷
+"엔딩 잘라줘, 형식은 수정하지 말고",0,A,컷
+"엔딩 잘라줘, 음악은 수정하지 말고",0,A,컷
+글씨는 그대로 두고. 엔딩 잘라줘,0,A,컷
+"엔딩 잘라줘, 글씨는 수정하지 말고",0,A,컷
+엔딩 잘라줘 음악은 유지하고,0,A,컷
+엔딩 잘라줘 형식은 그대로 두고,0,A,컷
+엔딩 잘라줘 음악은 그대로 두고,0,A,컷
+"음악은 그대로 두고, 엔딩 잘라줘",0,A,컷
+클립 길이 줄여,0,A,컷
+클립 길이 줄여 음악은 유지하고,0,A,컷
+형식은 수정하지 말고 클립 길이 줄여,0,A,컷
+"클립 길이 줄여, 형식은 수정하지 말고",0,A,컷
+클립 길이 줄여 글씨는 수정하지 말고,0,A,컷
+"클립 길이 줄여, 글씨는 그대로 두고",0,A,컷
+"형식은 유지하고, 클립 길이 줄여",0,A,컷
+형식은 그대로 두고. 클립 길이 줄여,0,A,컷
+클립 길이 줄여 형식은 유지하고,0,A,컷
+"음악은 수정하지 말고, 클립 길이 줄여",0,A,컷
+글씨는 유지하고 클립 길이 줄여,0,A,컷
+"음악은 유지하고, 클립 길이 줄여",0,A,컷
+클립 길이 줄여. 음악은 그대로 두고,0,A,컷
+앞 장면 자르기,0,A,컷
+형식은 그대로 두고. 앞 장면 자르기,0,A,컷
+앞 장면 자르기 음악은 유지하고,0,A,컷
+글씨는 유지하고. 앞 장면 자르기,0,A,컷
+"글씨는 그대로 두고, 앞 장면 자르기",0,A,컷
+"음악은 수정하지 말고, 앞 장면 자르기",0,A,컷
+형식은 수정하지 말고. 앞 장면 자르기,0,A,컷
+앞 장면 자르기 음악은 그대로 두고,0,A,컷
+음악은 유지하고 앞 장면 자르기,0,A,컷
+앞 장면 자르기 형식은 유지하고,0,A,컷
+앞 장면 자르기 음악은 수정하지 말고,0,A,컷
+앞 장면 자르기 글씨는 그대로 두고,0,A,컷
+자막 글씨 키워,1,B,자막
+자막 글씨 키워 형식은 수정하지 말고,1,B,자막
+"자막 글씨 키워, 음악은 그대로 두고",1,B,자막
+"자막 글씨 키워, 음악은 수정하지 말고",1,B,자막
+"자막 글씨 키워, 형식은 유지하고",1,B,자막
+자막 글씨 키워. 음악은 유지하고,1,B,자막
+"자막 글씨 키워, 길이는 유지하고",1,B,자막
+"길이는 수정하지 말고, 자막 글씨 키워",1,B,자막
+형식은 유지하고 자막 글씨 키워,1,B,자막
+"자막 글씨 키워, 길이는 수정하지 말고",1,B,자막
+음악은 그대로 두고. 자막 글씨 키워,1,B,자막
+자막 색상 바꿔,1,B,자막
+"자막 색상 바꿔, 형식은 그대로 두고",1,B,자막
+"음악은 수정하지 말고, 자막 색상 바꿔",1,B,자막
+음악은 그대로 두고. 자막 색상 바꿔,1,B,자막
+길이는 그대로 두고. 자막 색상 바꿔,1,B,자막
+"형식은 그대로 두고, 자막 색상 바꿔",1,B,자막
+길이는 유지하고. 자막 색상 바꿔,1,B,자막
+"자막 색상 바꿔, 형식은 수정하지 말고",1,B,자막
+길이는 수정하지 말고 자막 색상 바꿔,1,B,자막
+형식은 수정하지 말고 자막 색상 바꿔,1,B,자막
+자막 색상 바꿔 음악은 유지하고,1,B,자막
+"음악은 유지하고, 자막 색상 바꿔",1,B,자막
+"자막 색상 바꿔, 음악은 수정하지 말고",1,B,자막
+자막 색상 바꿔. 길이는 그대로 두고,1,B,자막
+자막 색상 바꿔. 길이는 유지하고,1,B,자막
+문구만 지워,1,B,자막
+"문구만 지워, 형식은 유지하고",1,B,자막
+음악은 수정하지 말고. 문구만 지워,1,B,자막
+문구만 지워. 음악은 그대로 두고,1,B,자막
+문구만 지워 길이는 그대로 두고,1,B,자막
+형식은 수정하지 말고 문구만 지워,1,B,자막
+문구만 지워. 음악은 수정하지 말고,1,B,자막
+길이는 수정하지 말고. 문구만 지워,1,B,자막
+"문구만 지워, 길이는 수정하지 말고",1,B,자막
+길이는 유지하고 문구만 지워,1,B,자막
+문구만 지워 길이는 유지하고,1,B,자막
+길이는 그대로 두고. 문구만 지워,1,B,자막
+"음악은 유지하고, 문구만 지워",1,B,자막
+형식은 유지하고. 문구만 지워,1,B,자막
+"문구만 지워, 형식은 그대로 두고",1,B,자막
+형식은 그대로 두고 문구만 지워,1,B,자막
+텍스트 위치 이동,1,B,자막
+길이는 유지하고 텍스트 위치 이동,1,B,자막
+음악은 그대로 두고. 텍스트 위치 이동,1,B,자막
+형식은 그대로 두고 텍스트 위치 이동,1,B,자막
+텍스트 위치 이동 음악은 유지하고,1,B,자막
+"텍스트 위치 이동, 형식은 그대로 두고",1,B,자막
+텍스트 위치 이동 형식은 수정하지 말고,1,B,자막
+텍스트 위치 이동. 형식은 유지하고,1,B,자막
+"텍스트 위치 이동, 음악은 그대로 두고",1,B,자막
+형식은 수정하지 말고. 텍스트 위치 이동,1,B,자막
+"텍스트 위치 이동, 음악은 수정하지 말고",1,B,자막
+형식은 유지하고. 텍스트 위치 이동,1,B,자막
+"텍스트 위치 이동, 길이는 수정하지 말고",1,B,자막
+텍스트 위치 이동 길이는 그대로 두고,1,B,자막
+길이는 수정하지 말고. 텍스트 위치 이동,1,B,자막
+음악은 유지하고 텍스트 위치 이동,1,B,자막
+배경음 작게 해,2,C,오디오
+"배경음 작게 해, 길이는 그대로 두고",2,C,오디오
+배경음 작게 해 형식은 그대로 두고,2,C,오디오
+"배경음 작게 해, 길이는 유지하고",2,C,오디오
+배경음 작게 해. 글씨는 유지하고,2,C,오디오
+배경음 작게 해. 형식은 유지하고,2,C,오디오
+배경음 작게 해. 글씨는 그대로 두고,2,C,오디오
+"형식은 유지하고, 배경음 작게 해",2,C,오디오
+"글씨는 유지하고, 배경음 작게 해",2,C,오디오
+"길이는 그대로 두고, 배경음 작게 해",2,C,오디오
+배경음 작게 해. 길이는 수정하지 말고,2,C,오디오
+"형식은 수정하지 말고, 배경음 작게 해",2,C,오디오
+"글씨는 수정하지 말고, 배경음 작게 해",2,C,오디오
+음성 볼륨 키워,2,C,오디오
+음성 볼륨 키워 형식은 유지하고,2,C,오디오
+"음성 볼륨 키워, 길이는 그대로 두고",2,C,오디오
+글씨는 그대로 두고. 음성 볼륨 키워,2,C,오디오
+"음성 볼륨 키워, 길이는 수정하지 말고",2,C,오디오
+"음성 볼륨 키워, 글씨는 그대로 두고",2,C,오디오
+길이는 수정하지 말고. 음성 볼륨 키워,2,C,오디오
+형식은 유지하고 음성 볼륨 키워,2,C,오디오
+"글씨는 수정하지 말고, 음성 볼륨 키워",2,C,오디오
+"형식은 수정하지 말고, 음성 볼륨 키워",2,C,오디오
+음성 볼륨 키워 글씨는 유지하고,2,C,오디오
+길이는 유지하고. 음성 볼륨 키워,2,C,오디오
+글씨는 유지하고 음성 볼륨 키워,2,C,오디오
+음악만 제거해,2,C,오디오
+음악만 제거해 글씨는 수정하지 말고,2,C,오디오
+"형식은 수정하지 말고, 음악만 제거해",2,C,오디오
+"형식은 유지하고, 음악만 제거해",2,C,오디오
+음악만 제거해 글씨는 그대로 두고,2,C,오디오
+"음악만 제거해, 길이는 수정하지 말고",2,C,오디오
+"음악만 제거해, 글씨는 유지하고",2,C,오디오
+길이는 유지하고 음악만 제거해,2,C,오디오
+글씨는 그대로 두고. 음악만 제거해,2,C,오디오
+"글씨는 유지하고, 음악만 제거해",2,C,오디오
+길이는 그대로 두고. 음악만 제거해,2,C,오디오
+음악만 제거해. 형식은 그대로 두고,2,C,오디오
+형식은 그대로 두고. 음악만 제거해,2,C,오디오
+음악만 제거해 길이는 유지하고,2,C,오디오
+소리 줄여줘,2,C,오디오
+소리 줄여줘 글씨는 수정하지 말고,2,C,오디오
+소리 줄여줘. 형식은 그대로 두고,2,C,오디오
+"소리 줄여줘, 글씨는 유지하고",2,C,오디오
+소리 줄여줘 글씨는 그대로 두고,2,C,오디오
+"형식은 그대로 두고, 소리 줄여줘",2,C,오디오
+소리 줄여줘 형식은 수정하지 말고,2,C,오디오
+"길이는 그대로 두고, 소리 줄여줘",2,C,오디오
+"형식은 유지하고, 소리 줄여줘",2,C,오디오
+"길이는 수정하지 말고, 소리 줄여줘",2,C,오디오
+소리 줄여줘. 형식은 유지하고,2,C,오디오
+형식은 수정하지 말고 소리 줄여줘,2,C,오디오
+소리 줄여줘 길이는 유지하고,2,C,오디오
+길이는 유지하고. 소리 줄여줘,2,C,오디오
+완성본 저장,3,D,내보내기
+길이는 그대로 두고 완성본 저장,3,D,내보내기
+완성본 저장. 글씨는 수정하지 말고,3,D,내보내기
+"완성본 저장, 글씨는 유지하고",3,D,내보내기
+"완성본 저장, 길이는 유지하고",3,D,내보내기
+음악은 그대로 두고. 완성본 저장,3,D,내보내기
+완성본 저장. 길이는 그대로 두고,3,D,내보내기
+"길이는 유지하고, 완성본 저장",3,D,내보내기
+"길이는 수정하지 말고, 완성본 저장",3,D,내보내기
+"음악은 유지하고, 완성본 저장",3,D,내보내기
+"완성본 저장, 음악은 수정하지 말고",3,D,내보내기
+"음악은 수정하지 말고, 완성본 저장",3,D,내보내기
+글씨는 유지하고 완성본 저장,3,D,내보내기
+글씨는 수정하지 말고. 완성본 저장,3,D,내보내기
+완성본 저장 음악은 그대로 두고,3,D,내보내기
+mp4로 내보내줘,3,D,내보내기
+길이는 수정하지 말고 mp4로 내보내줘,3,D,내보내기
+mp4로 내보내줘 글씨는 그대로 두고,3,D,내보내기
+"음악은 그대로 두고, mp4로 내보내줘",3,D,내보내기
+"글씨는 유지하고, mp4로 내보내줘",3,D,내보내기
+mp4로 내보내줘 음악은 그대로 두고,3,D,내보내기
+"글씨는 그대로 두고, mp4로 내보내줘",3,D,내보내기
+mp4로 내보내줘. 음악은 수정하지 말고,3,D,내보내기
+mp4로 내보내줘 글씨는 유지하고,3,D,내보내기
+음악은 유지하고. mp4로 내보내줘,3,D,내보내기
+"길이는 그대로 두고, mp4로 내보내줘",3,D,내보내기
+"mp4로 내보내줘, 글씨는 수정하지 말고",3,D,내보내기
+mp4로 내보내줘. 길이는 유지하고,3,D,내보내기
+길이는 유지하고 mp4로 내보내줘,3,D,내보내기
+음악은 수정하지 말고 mp4로 내보내줘,3,D,내보내기
+mp4로 내보내줘 음악은 유지하고,3,D,내보내기
+동영상 출력,3,D,내보내기
+길이는 수정하지 말고 동영상 출력,3,D,내보내기
+동영상 출력. 글씨는 그대로 두고,3,D,내보내기
+길이는 그대로 두고. 동영상 출력,3,D,내보내기
+"동영상 출력, 글씨는 수정하지 말고",3,D,내보내기
+"음악은 수정하지 말고, 동영상 출력",3,D,내보내기
+음악은 유지하고 동영상 출력,3,D,내보내기
+동영상 출력. 길이는 수정하지 말고,3,D,내보내기
+글씨는 수정하지 말고. 동영상 출력,3,D,내보내기
+음악은 그대로 두고. 동영상 출력,3,D,내보내기
+동영상 출력. 음악은 수정하지 말고,3,D,내보내기
+동영상 출력. 음악은 그대로 두고,3,D,내보내기
+파일로 변환해,3,D,내보내기
+길이는 유지하고 파일로 변환해,3,D,내보내기
+글씨는 수정하지 말고. 파일로 변환해,3,D,내보내기
+"글씨는 그대로 두고, 파일로 변환해",3,D,내보내기
+음악은 수정하지 말고. 파일로 변환해,3,D,내보내기
+파일로 변환해 음악은 그대로 두고,3,D,내보내기
+음악은 그대로 두고 파일로 변환해,3,D,내보내기
+파일로 변환해. 길이는 그대로 두고,3,D,내보내기
+길이는 그대로 두고. 파일로 변환해,3,D,내보내기
+"파일로 변환해, 글씨는 그대로 두고",3,D,내보내기
+파일로 변환해 길이는 수정하지 말고,3,D,내보내기
+길이는 수정하지 말고. 파일로 변환해,3,D,내보내기
+파일로 변환해 글씨는 수정하지 말고,3,D,내보내기
+음악은 유지하고. 파일로 변환해,3,D,내보내기

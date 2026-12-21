@@ -1,0 +1,15 @@
+{
+  "observed": 24,
+  "changed": 12,
+  "scores": {
+    "paint": {
+      "observed": 24,
+      "changed": 0
+    },
+    "color": {
+      "observed": 24,
+      "changed": 12
+    }
+  },
+  "selected": "color"
+}

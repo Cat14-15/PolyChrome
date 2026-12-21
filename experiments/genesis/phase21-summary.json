@@ -1,0 +1,56 @@
+{
+  "qwen": {
+    "exact": 0,
+    "slots": [
+      4,
+      5,
+      11,
+      11
+    ],
+    "forbidden_as_perform": 1,
+    "ready_s": 27.363,
+    "first_ms": 30768.03,
+    "median_ms": 3513.25,
+    "peak_mib": 16658.2
+  },
+  "labels": {
+    "exact": 2,
+    "slots": [
+      8,
+      8,
+      12,
+      6
+    ],
+    "forbidden_as_perform": 0,
+    "ready_s": 25.69,
+    "first_ms": 42683.35,
+    "median_ms": 4607.52,
+    "peak_mib": 16282.2
+  },
+  "genesis": {
+    "exact": 11,
+    "slots": [
+      12,
+      11,
+      12,
+      12
+    ],
+    "forbidden_as_perform": 0,
+    "ready_s": 0.681,
+    "first_ms": 4.1888,
+    "median_ms": 0.4249,
+    "peak_mib": 39.4
+  },
+  "workflow": {
+    "completed": 2,
+    "forbidden_writes": 0
+  },
+  "app_edit": {
+    "ok": 3,
+    "median_ms": 730.7
+  },
+  "genesis_edit": {
+    "ok": 3,
+    "median_ms": 144.67
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "menu": [
+    [
+      "Chroma\n작업 난도에 따라 모델 자동 선택",
+      false,
+      286,
+      50
+    ],
+    [
+      "Luma",
+      false,
+      286,
+      50
+    ]
+  ],
+  "selection": {
+    "initial": "luma",
+    "ids": [
+      "chroma",
+      "luma"
+    ],
+    "manual": false
+  },
+  "Luma 100": "편집 분류: Keep the music and remove captions\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "Chroma · keep256": "s\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.\n\n편집 분류: 음악은 유지하고 자막만 제거해\n\nPolychrome Chroma\n\n자막 · 글자 편집\n\nChroma · keep256에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "quick": {
+    "ok": true,
+    "text": "42",
+    "meta": {
+      "head": "chroma",
+      "engine": "Qwen3.5 0.8B",
+      "totalSeconds": 4.369
+    }
+  },
+  "routing": {
+    "events": [
+      "cyan",
+      "violet"
+    ],
+    "head": "cyan",
+    "engine": "Qwen3.8",
+    "answer": "Update는 매 프레임마다 실행되어 게임 로직이나 입력 처리를 수행하는 MonoBehaviour의 생명주기 함수다.",
+    "selected": "chroma"
+  },
+  "pass": true
+}

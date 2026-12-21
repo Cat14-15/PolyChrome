@@ -1,0 +1,62 @@
+{
+  "menu": [
+    [
+      "Prism\n알아서 골라 주는 기본 헤드",
+      false,
+      286,
+      47
+    ],
+    [
+      "Chroma\n편집 의도 분류 · 자동 선택",
+      false,
+      286,
+      47
+    ],
+    [
+      "Luma\n편집 의도 분류 · 소형 모델",
+      false,
+      286,
+      47
+    ],
+    [
+      "Cyan\nUnity C#",
+      false,
+      286,
+      47
+    ],
+    [
+      "Crimson\nUnreal C++",
+      false,
+      286,
+      47
+    ],
+    [
+      "Amber\n일반 질문·웹·문서",
+      false,
+      286,
+      47
+    ],
+    [
+      "Jade\n비서: 할 일·메모·요약",
+      false,
+      286,
+      47
+    ],
+    [
+      "Magenta\n이미지 만들기",
+      false,
+      286,
+      47
+    ],
+    [
+      "Quartz\n빠른 분류·요약",
+      false,
+      286,
+      47
+    ]
+  ],
+  "Luma 100": "Keep the music and remove captions\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "Chroma · 소형 분류기": " remove captions\n\nPolychrome Luma\n\n자막 · 글자 편집\n\nLuma 100에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.\n\nmp4로 저장해 줘\n\nPolychrome Chroma\n\n저장 · 내보내기\n\nChroma · 소형 분류기에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "Chroma · keep256": "내보내기\n\nChroma · 소형 분류기에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.\n\nTurn the music down, leave captions alone\n\nPolychrome Chroma\n\n오디오 · 음성 편집\n\nChroma · keep256에서 요청을 분류했습니다. 영상 파일은 변경하지 않았습니다.",
+  "pass": true
+}

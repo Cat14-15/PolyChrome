@@ -1,0 +1,290 @@
+[
+  {
+    "text": "앞부분 3초 잘라 줘",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 85,
+      "total_tokens": 87,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 85,
+      "prompt_ms": 26627.758,
+      "prompt_per_token_ms": 313.2677411764706,
+      "prompt_per_second": 3.192157597346348,
+      "predicted_n": 2,
+      "predicted_ms": 282.141,
+      "predicted_per_token_ms": 282.141,
+      "predicted_per_second": 3.5443271272165333
+    }
+  },
+  {
+    "text": "자막을 화면 위로 옮겨",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 82,
+      "total_tokens": 84,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 82,
+      "prompt_ms": 3747.888,
+      "prompt_per_token_ms": 45.705951219512194,
+      "prompt_per_second": 21.878988913222596,
+      "predicted_n": 2,
+      "predicted_ms": 196.191,
+      "predicted_per_token_ms": 196.191,
+      "predicted_per_second": 5.097073769948673
+    }
+  },
+  {
+    "text": "목소리만 키워줘",
+    "gold": "C",
+    "reply": "C",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 81,
+      "total_tokens": 83,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 81,
+      "prompt_ms": 2895.982,
+      "prompt_per_token_ms": 35.75286419753086,
+      "prompt_per_second": 27.96978710503035,
+      "predicted_n": 2,
+      "predicted_ms": 183.145,
+      "predicted_per_token_ms": 183.145,
+      "predicted_per_second": 5.460154522372983
+    }
+  },
+  {
+    "text": "완성 영상을 mov로 저장",
+    "gold": "D",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 82,
+      "total_tokens": 84,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 82,
+      "prompt_ms": 2871.464,
+      "prompt_per_token_ms": 35.01785365853659,
+      "prompt_per_second": 28.556861586981416,
+      "predicted_n": 2,
+      "predicted_ms": 172.02,
+      "predicted_per_token_ms": 172.02,
+      "predicted_per_second": 5.8132775258690845
+    }
+  },
+  {
+    "text": "Cut the last five seconds",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 81,
+      "total_tokens": 83,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 81,
+      "prompt_ms": 3244.549,
+      "prompt_per_token_ms": 40.05616049382716,
+      "prompt_per_second": 24.9649489035302,
+      "predicted_n": 2,
+      "predicted_ms": 170.475,
+      "predicted_per_token_ms": 170.475,
+      "predicted_per_second": 5.86596275113653
+    }
+  },
+  {
+    "text": "Change caption size",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 79,
+      "total_tokens": 81,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 79,
+      "prompt_ms": 2589.331,
+      "prompt_per_token_ms": 32.7763417721519,
+      "prompt_per_second": 30.509811221508567,
+      "predicted_n": 2,
+      "predicted_ms": 177.2,
+      "predicted_per_token_ms": 177.2,
+      "predicted_per_second": 5.643340857787811
+    }
+  },
+  {
+    "text": "Mute the background music",
+    "gold": "C",
+    "reply": "C",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 81,
+      "total_tokens": 83,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 81,
+      "prompt_ms": 2788.954,
+      "prompt_per_token_ms": 34.43153086419753,
+      "prompt_per_second": 29.043146642074408,
+      "predicted_n": 2,
+      "predicted_ms": 210.238,
+      "predicted_per_token_ms": 210.238,
+      "predicted_per_second": 4.756514045985978
+    }
+  },
+  {
+    "text": "Export as MP4",
+    "gold": "D",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 80,
+      "total_tokens": 82,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 80,
+      "prompt_ms": 2619.624,
+      "prompt_per_token_ms": 32.7453,
+      "prompt_per_second": 30.538733803019063,
+      "predicted_n": 2,
+      "predicted_ms": 182.39,
+      "predicted_per_token_ms": 182.39,
+      "predicted_per_second": 5.482756730083887
+    }
+  },
+  {
+    "text": "자막은 두고 음악만 꺼",
+    "gold": "C",
+    "reply": "C",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 83,
+      "total_tokens": 85,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 83,
+      "prompt_ms": 3032.997,
+      "prompt_per_token_ms": 36.54213253012048,
+      "prompt_per_second": 27.365671644251545,
+      "predicted_n": 2,
+      "predicted_ms": 183.348,
+      "predicted_per_token_ms": 183.348,
+      "predicted_per_second": 5.454109125815389
+    }
+  },
+  {
+    "text": "소리는 그대로 두고 글자만 바꿔",
+    "gold": "B",
+    "reply": "B",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 84,
+      "total_tokens": 86,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 84,
+      "prompt_ms": 2710.628,
+      "prompt_per_token_ms": 32.269380952380956,
+      "prompt_per_second": 30.989128718510987,
+      "predicted_n": 2,
+      "predicted_ms": 144.278,
+      "predicted_per_token_ms": 144.278,
+      "predicted_per_second": 6.931063641026352
+    }
+  },
+  {
+    "text": "길이는 유지하고 파일로 내보내",
+    "gold": "D",
+    "reply": "D",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 85,
+      "total_tokens": 87,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 85,
+      "prompt_ms": 3147.428,
+      "prompt_per_token_ms": 37.02856470588235,
+      "prompt_per_second": 27.00617774258855,
+      "predicted_n": 2,
+      "predicted_ms": 182.487,
+      "predicted_per_token_ms": 182.487,
+      "predicted_per_second": 5.479842399732584
+    }
+  },
+  {
+    "text": "음악은 건드리지 말고 중간 장면 삭제",
+    "gold": "A",
+    "reply": "A",
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 85,
+      "total_tokens": 87,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 85,
+      "prompt_ms": 3030.749,
+      "prompt_per_token_ms": 35.65587058823529,
+      "prompt_per_second": 28.045872488945804,
+      "predicted_n": 2,
+      "predicted_ms": 182.889,
+      "predicted_per_token_ms": 182.889,
+      "predicted_per_second": 5.467797407170469
+    }
+  }
+]

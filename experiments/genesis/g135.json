@@ -1,0 +1,72 @@
+{
+  "desktop": {
+    "actions": [
+      "type",
+      "toggle",
+      "click"
+    ],
+    "observations": [
+      {
+        "step": 0,
+        "match": false,
+        "checked": false,
+        "visible": false
+      },
+      {
+        "step": 1,
+        "match": true,
+        "checked": false,
+        "visible": false
+      },
+      {
+        "step": 2,
+        "match": false,
+        "checked": true,
+        "visible": false
+      },
+      {
+        "step": 3,
+        "match": false,
+        "checked": true,
+        "visible": true
+      }
+    ],
+    "pass": true,
+    "ms": 9746
+  },
+  "browser": {
+    "actions": [
+      "type",
+      "toggle",
+      "click"
+    ],
+    "observations": [
+      {
+        "step": 0,
+        "match": false,
+        "checked": false,
+        "visible": false
+      },
+      {
+        "step": 1,
+        "match": true,
+        "checked": false,
+        "visible": false
+      },
+      {
+        "step": 2,
+        "match": false,
+        "checked": true,
+        "visible": false
+      },
+      {
+        "step": 3,
+        "match": false,
+        "checked": true,
+        "visible": true
+      }
+    ],
+    "pass": true,
+    "ms": 9649
+  }
+}

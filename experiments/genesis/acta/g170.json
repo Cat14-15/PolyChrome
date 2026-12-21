@@ -1,0 +1,14 @@
+{
+  "chrome": {
+    "text": "화면 확인 결과 · 3개 동작의 결과를 확인했습니다.",
+    "seconds": 2.279
+  },
+  "unity": {
+    "text": "Unity 6000.6.10f1\n기본 빌드 설정 활성 씬 1개\n첫 번째 씬 Assets/TinyAngler/Scenes/Cove.unity · 파일 확인\n출처 ProjectSettings/EditorBuildSettings.asset",
+    "seconds": 0.007
+  },
+  "unreal": {
+    "text": "Unreal 버전 미지정 · TP_Blank.uproject\n게임 기본 맵 /Engine/Maps/Templates/OpenWorld · 외부 패키지 미확인\n에디터 시작 맵 · 프로젝트 설정 미지정\n출처 Config/DefaultEngine.ini",
+    "seconds": 0.004
+  }
+}

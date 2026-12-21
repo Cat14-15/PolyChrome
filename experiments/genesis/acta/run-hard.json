@@ -1,0 +1,336 @@
+{
+  "desktop": {
+    "actions": [
+      {
+        "line": "\"Preview\" 체크해 주세요",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "Off"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "toggle",
+        "ms": 0.7130000000001928,
+        "confidence": 0.986837404428667,
+        "confirmed": 0
+      },
+      {
+        "line": " \"Label\"에 \"Cobalt\" 입력해 주세요",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "On"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "type",
+        "ms": 0.17630000000008295,
+        "confidence": 0.8137988053072711,
+        "confirmed": 1
+      },
+      {
+        "line": " \"Render\" 눌러줘",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {
+              "matches": true
+            }
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "On"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Text",
+            "Preview",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Other",
+            [],
+            {}
+          ],
+          [
+            "Text",
+            "Render",
+            [],
+            {}
+          ]
+        ],
+        "action": "click",
+        "ms": 0.13850000000002183,
+        "confidence": 0.9255195638558186,
+        "confirmed": 2
+      }
+    ],
+    "inferenceMs": 1.0278000000002976,
+    "question": "\"Preview\" 체크해 주세요, \"Label\"에 \"Cobalt\" 입력해 주세요, \"Render\" 눌러줘",
+    "loadMs": 6.1042999999999665,
+    "pass": true,
+    "ms": 2053.1683999999996
+  },
+  "browser": {
+    "actions": [
+      {
+        "line": "enter \"Cobalt\" into \"Label\"",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "Off"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ]
+        ],
+        "action": "type",
+        "ms": 0.21240000000034343,
+        "confidence": 0.946191460712649,
+        "confirmed": 0
+      },
+      {
+        "line": " enable \"Preview\"",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {
+              "matches": true
+            }
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "Off"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ]
+        ],
+        "action": "toggle",
+        "ms": 0.07539999999971769,
+        "confidence": 0.9658401583950594,
+        "confirmed": 1
+      },
+      {
+        "line": " click \"Render\"",
+        "obs": [
+          [
+            "Edit",
+            "Label",
+            [
+              "type"
+            ],
+            {}
+          ],
+          [
+            "CheckBox",
+            "Preview",
+            [
+              "toggle"
+            ],
+            {
+              "toggle": "On"
+            }
+          ],
+          [
+            "Button",
+            "Other",
+            [
+              "click"
+            ],
+            {}
+          ],
+          [
+            "Button",
+            "Render",
+            [
+              "click"
+            ],
+            {}
+          ]
+        ],
+        "action": "click",
+        "ms": 0.054500000000189175,
+        "confidence": 0.859888874238663,
+        "confirmed": 2
+      }
+    ],
+    "inferenceMs": 0.3423000000002503,
+    "question": "enter \"Cobalt\" into \"Label\", enable \"Preview\", click \"Render\"",
+    "loadMs": 2.024000000000342,
+    "pass": true,
+    "ms": 2082.603000000001
+  }
+}

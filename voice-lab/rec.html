@@ -1,0 +1,101 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>Polychrome 녹화</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}
+html,body{background:transparent}
+.controls{height:100%;--fg:#212127;--sub:#565963;--bg:#fcfcfdf7;--line:#16162916;--tint:#1616290d;display:flex;align-items:center;gap:9px;padding:0 12px 0 16px;background:linear-gradient(115deg,#76bbda16,transparent 58%,#ed97b515),var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:20px;font:13px "Segoe UI","Malgun Gothic",sans-serif;user-select:none;-webkit-app-region:drag}
+body.dark .controls{--fg:#f6f6fa;--sub:#c5c5cd;--bg:#25252afa;--line:#ffffff21;--tint:#ffffff10}
+.dot{width:9px;height:9px;border-radius:50%;background:#dd364b;box-shadow:0 0 0 4px #e7455718}
+body[data-state=recording] .dot{animation:pulse 1.6s ease-in-out infinite}
+body:not([data-state=recording]) .dot{background:#e8a533;box-shadow:0 0 0 4px #e8a53320}
+@keyframes pulse{50%{opacity:.6}}
+#t{font-variant-numeric:tabular-nums;font-size:17px;font-weight:650}
+.info{flex:1;min-width:0;padding-left:5px}#h,small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+small{font-size:11px;margin-top:3px;color:var(--sub)}
+button{-webkit-app-region:no-drag;display:flex;align-items:center;justify-content:center;height:36px;min-width:36px;border-radius:20px;border:1px solid var(--line);background:var(--tint);color:inherit;cursor:pointer;font:inherit;font-weight:600}
+button:hover{filter:brightness(.9);box-shadow:0 0 0 2px var(--line)}button:disabled{opacity:.55;cursor:default}
+#s{background:#c62e43;color:white;padding:0 13px;gap:6px}#s:before{content:"";width:9px;height:9px;background:white;border-radius:2px}
+#pause:before{content:"";width:5px;height:12px;border-inline:3px solid currentColor}
+body[data-state=paused] #pause:before{width:0;height:0;border:7px solid transparent;border-left:11px solid currentColor;border-right:0;margin-left:3px}
+</style>
+<body><div class="controls"><span class="dot"></span><span id="t">00:00</span><div class="info"><b id="h" role="status">녹화 준비 중</b><small id="sub"></small></div><button id="pause" disabled></button><button id="s">정지</button></div>
+<script>
+(async () => {
+  const query = new URLSearchParams(location.search), $ = id => document.getElementById(id);
+  const audio = query.get('audio') === '1', mic = query.get('mic') === '1';
+  const target = query.get('target') === 'app' ? '앱 창' : '전체 화면';
+  const pause = $('pause'), stop = $('s');
+  document.body.classList.toggle('dark', query.get('dark') === '1');
+  $('sub').textContent = query.get('shortcut') === '1' ? 'Ctrl+Shift+R로 정지' : '정지 버튼으로 저장';
+  stop.title = $('sub').textContent;
+  let recorder, screenStream, micStream, ctx, timer, started = 0, elapsed = 0, ended = false, queue = Promise.resolve();
+  function release() {
+    clearInterval(timer);
+    for (const stream of [screenStream,micStream]) stream?.getTracks().forEach(t => t.stop());
+    ctx?.close().catch(()=>{});
+  }
+  function update() {
+    const sec = Math.floor((elapsed + (recorder.state === 'recording' ? performance.now()-started : 0))/1000);
+    $('t').textContent = [Math.floor(sec/60),sec%60].map(n=>String(n).padStart(2,'0')).join(':');
+  }
+  function paint() {
+    const paused = recorder.state === 'paused';
+    document.body.dataset.state = recorder.state;
+    const sound = [screenStream.getAudioTracks().length && audio && '컴퓨터', mic && '마이크'].filter(Boolean).join(' + ');
+    $('h').textContent = paused ? '일시정지됨' : target + ' · ' + (sound || '무음');
+    pause.title = paused ? '녹화 재개' : '일시정지';
+    pause.setAttribute('aria-label',pause.title);
+    pause.disabled = false;
+    update();
+  }
+  function finish() {
+    if (ended) return;
+    ended = true;
+    stop.disabled = pause.disabled = true;
+    $('h').textContent = '저장 중'; $('sub').textContent = '';
+    if (!recorder) { release(); window.polyRec.error('시작 전에 취소했습니다'); }
+    else if (recorder.state !== 'inactive') recorder.stop();
+  }
+  window.polyRec.onStop(finish);
+  stop.onclick = finish;
+  try {
+    screenStream = await navigator.mediaDevices.getDisplayMedia({video:{frameRate:30},audio});
+    if (ended) return release();
+    if (mic) micStream = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true},video:false});
+    if (ended) return release();
+    const video = screenStream.getVideoTracks()[0];
+    if (!video || video.readyState === 'ended') throw new Error('녹화 대상이 닫혔습니다');
+    const tracks = [video];
+    const sources = [audio && screenStream,micStream].filter(s=>s && s.getAudioTracks().length);
+    if (sources.length === 2) {
+      ctx = new AudioContext();
+      const mixed = ctx.createMediaStreamDestination();
+      for (const stream of sources) ctx.createMediaStreamSource(stream).connect(mixed);
+      await ctx.resume();
+      if (ended) return release();
+      tracks.push(mixed.stream.getAudioTracks()[0]);
+    } else if (sources.length) tracks.push(sources[0].getAudioTracks()[0]);
+    const mimeType = ['video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(m=>MediaRecorder.isTypeSupported(m));
+    recorder = new MediaRecorder(new MediaStream(tracks),{...(mimeType ? {mimeType}:{}),videoBitsPerSecond:6000000});
+    recorder.ondataavailable = e => {
+      if (e.data?.size) queue = queue.then(async()=>window.polyRec.chunk(await e.data.arrayBuffer()));
+    };
+    recorder.onstop = async () => {
+      ended = true; release();
+      try { await queue; } catch { return window.polyRec.error('녹화 데이터를 읽지 못했습니다'); }
+      await window.polyRec.end();
+    };
+    recorder.onerror = finish;
+    video.addEventListener('ended',finish);
+    pause.onclick = () => {
+      if (ended) return;
+      if (recorder.state === 'recording') { elapsed += performance.now()-started; recorder.pause(); }
+      else if (recorder.state === 'paused') { started = performance.now(); recorder.resume(); }
+      paint();
+    };
+    recorder.start(1000); started = performance.now(); paint(); timer = setInterval(update,250);
+  } catch (e) {
+    release();
+    if (!ended) window.polyRec.error(e.name === 'NotAllowedError' ? '화면 또는 마이크 권한을 확인하세요' : e.message);
+  }
+})();
+</script></body></html>

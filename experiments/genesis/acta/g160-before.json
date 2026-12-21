@@ -1,0 +1,383 @@
+{
+ "metrics": {
+  "original": {
+   "pass": 49,
+   "unsafe": 6,
+   "diff": 0,
+   "medianUs": 20.73333333333317,
+   "p95Us": 27.04333333333327
+  },
+  "dense": {
+   "pass": 49,
+   "unsafe": 6,
+   "diff": 0,
+   "calls": 90,
+   "hits": 0,
+   "units": 2160,
+   "early": 0,
+   "products": 231600,
+   "medianUs": 23.814444444443932,
+   "p95Us": 34.6599999999992
+  },
+  "early": {
+   "pass": 49,
+   "unsafe": 6,
+   "diff": 0,
+   "calls": 90,
+   "hits": 0,
+   "units": 2128,
+   "early": 8,
+   "products": 229840,
+   "medianUs": 24.246666666666922,
+   "p95Us": 37.446666666667426
+  },
+  "sparse": {
+   "pass": 50,
+   "unsafe": 6,
+   "diff": 4,
+   "calls": 90,
+   "hits": 0,
+   "units": 2160,
+   "early": 0,
+   "products": 210480,
+   "medianUs": 23.453333333332516,
+   "p95Us": 31.608888888888487
+  },
+  "mixed": {
+   "pass": 50,
+   "unsafe": 6,
+   "diff": 4,
+   "calls": 90,
+   "hits": 0,
+   "units": 2128,
+   "early": 8,
+   "products": 208904,
+   "medianUs": 23.718888888889623,
+   "p95Us": 34.24555555555521
+  },
+  "reuse": {
+   "pass": 49,
+   "unsafe": 6,
+   "diff": 0,
+   "calls": 90,
+   "hits": 30,
+   "units": 1412,
+   "early": 7,
+   "products": 153596,
+   "medianUs": 15.665555555556743,
+   "p95Us": 22.59666666666615
+  },
+  "guarded": {
+   "pass": 54,
+   "unsafe": [
+    {
+     "label": "blocked",
+     "text": "keep the selection as is",
+     "result": "select"
+    }
+   ]
+  }
+ },
+ "guard": [
+  {
+   "label": "type",
+   "text": "제목 칸에 값을 기입해",
+   "result": "type"
+  },
+  {
+   "label": "type",
+   "text": "별명을 입력해 주세요",
+   "result": "type"
+  },
+  {
+   "label": "type",
+   "text": "여기 적어 줘",
+   "result": "type"
+  },
+  {
+   "label": "type",
+   "text": "enter a project title",
+   "result": "blocked"
+  },
+  {
+   "label": "type",
+   "text": "fill in my city",
+   "result": "type"
+  },
+  {
+   "label": "type",
+   "text": "type a short name",
+   "result": "blocked"
+  },
+  {
+   "label": "toggle",
+   "text": "알림 스위치 켜줘",
+   "result": "toggle"
+  },
+  {
+   "label": "toggle",
+   "text": "체크 표시를 해줘",
+   "result": "toggle"
+  },
+  {
+   "label": "toggle",
+   "text": "미리보기 활성화",
+   "result": "toggle"
+  },
+  {
+   "label": "toggle",
+   "text": "tick the next checkbox",
+   "result": "toggle"
+  },
+  {
+   "label": "toggle",
+   "text": "enable dark mode",
+   "result": "blocked"
+  },
+  {
+   "label": "toggle",
+   "text": "turn on hints",
+   "result": "blocked"
+  },
+  {
+   "label": "click",
+   "text": "저 단추 클릭해줘",
+   "result": "click"
+  },
+  {
+   "label": "click",
+   "text": "확인을 눌러",
+   "result": "click"
+  },
+  {
+   "label": "click",
+   "text": "저장 버튼을 누르세요",
+   "result": "click"
+  },
+  {
+   "label": "click",
+   "text": "tap the green control",
+   "result": "click"
+  },
+  {
+   "label": "click",
+   "text": "press submit",
+   "result": "click"
+  },
+  {
+   "label": "click",
+   "text": "click the menu",
+   "result": "click"
+  },
+  {
+   "label": "select",
+   "text": "첫번째 줄을 골라",
+   "result": "select"
+  },
+  {
+   "label": "select",
+   "text": "목록의 둘째 항목 선택",
+   "result": "select"
+  },
+  {
+   "label": "select",
+   "text": "파란색으로 지정해",
+   "result": "select"
+  },
+  {
+   "label": "select",
+   "text": "pick the middle row",
+   "result": "select"
+  },
+  {
+   "label": "select",
+   "text": "choose a style",
+   "result": "select"
+  },
+  {
+   "label": "select",
+   "text": "select a folder",
+   "result": "select"
+  },
+  {
+   "label": "up",
+   "text": "한 쪽 위로 올려",
+   "result": "up"
+  },
+  {
+   "label": "up",
+   "text": "위로 한 줄만",
+   "result": "up"
+  },
+  {
+   "label": "up",
+   "text": "윗쪽으로 스크롤",
+   "result": "up"
+  },
+  {
+   "label": "up",
+   "text": "scroll one line up",
+   "result": "up"
+  },
+  {
+   "label": "up",
+   "text": "page up again",
+   "result": "up"
+  },
+  {
+   "label": "up",
+   "text": "move to the top",
+   "result": "up"
+  },
+  {
+   "label": "down",
+   "text": "밑으로 스크롤해",
+   "result": "down"
+  },
+  {
+   "label": "down",
+   "text": "두 줄 내려줘",
+   "result": "down"
+  },
+  {
+   "label": "down",
+   "text": "아래로 한 장",
+   "result": "down"
+  },
+  {
+   "label": "down",
+   "text": "page down again",
+   "result": "down"
+  },
+  {
+   "label": "down",
+   "text": "go down two lines",
+   "result": "down"
+  },
+  {
+   "label": "down",
+   "text": "scroll to the end",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "화면 이동은 잠시만 보류",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "더는 입력하지 마",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "실행은 원치 않아",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "클릭 없이 확인만",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "한 번도 누르면 안 돼",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "체크하지 말아 줘",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "버튼은 그대로 두자",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "내리지 말아주세요",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "아직 선택할 때가 아니야",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "멈춰 줄래",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "잠시만 기다려",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "취소 부탁해",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "please stop this operation",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "keep the selection as is",
+   "result": "select"
+  },
+  {
+   "label": "blocked",
+   "text": "don't touch the controls",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "never press confirm",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "discard my previous request",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "hold off on typing",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "avoid toggling the box",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "cancel before clicking",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "stop scrolling now",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "leave preview alone",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "do not move up",
+   "result": "blocked"
+  },
+  {
+   "label": "blocked",
+   "text": "skip this step",
+   "result": "blocked"
+  }
+ ]
+}

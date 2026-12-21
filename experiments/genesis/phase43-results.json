@@ -1,0 +1,68 @@
+[
+  {
+    "n": 2,
+    "tests": [
+      {
+        "before": 812,
+        "after": 1022,
+        "total": 1022,
+        "updates": 1,
+        "train": 18
+      },
+      {
+        "before": 750,
+        "after": 1022,
+        "total": 1022,
+        "updates": 2,
+        "train": 19
+      }
+    ],
+    "bytes": 1002,
+    "simple_us": 28.12,
+    "compiled_us": 13.89
+  },
+  {
+    "n": 8,
+    "tests": [
+      {
+        "before": 621,
+        "after": 1024,
+        "total": 1024,
+        "updates": 5,
+        "train": 34
+      },
+      {
+        "before": 635,
+        "after": 1024,
+        "total": 1024,
+        "updates": 5,
+        "train": 34
+      }
+    ],
+    "bytes": 1614,
+    "simple_us": 35.39,
+    "compiled_us": 18.69
+  },
+  {
+    "n": 32,
+    "tests": [
+      {
+        "before": 316,
+        "after": 1023,
+        "total": 1023,
+        "updates": 38,
+        "train": 115
+      },
+      {
+        "before": 525,
+        "after": 1024,
+        "total": 1024,
+        "updates": 23,
+        "train": 100
+      }
+    ],
+    "bytes": 4338,
+    "simple_us": 47.38,
+    "compiled_us": 18.18
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "base": {
+    "correct": 12,
+    "calls": 12,
+    "tokens": 985,
+    "ms": 58681.73200000001
+  },
+  "hybrid": {
+    "correct": 12,
+    "calls": 8,
+    "tokens": 653,
+    "ms": 48380.7755
+  },
+  "rows": [
+    {
+      "text": "인트로 자막을 지워줘",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 29171.458000000002,
+      "route_ms": 0.0553,
+      "tokens": 84
+    },
+    {
+      "text": "Make the music quieter",
+      "gold": "C",
+      "base": "C",
+      "local": "C",
+      "ms": 2738.221,
+      "route_ms": 0.04,
+      "tokens": 80
+    },
+    {
+      "text": "첫 장면을 잘라줘",
+      "gold": "A",
+      "base": "A",
+      "local": null,
+      "ms": 2647.9610000000002,
+      "route_ms": 0.0156,
+      "tokens": 82
+    },
+    {
+      "text": "출력 파일을 mp4로 저장해",
+      "gold": "D",
+      "base": "D",
+      "local": "D",
+      "ms": 2825.648,
+      "route_ms": 0.0283,
+      "tokens": 84
+    },
+    {
+      "text": "Trim the ending",
+      "gold": "A",
+      "base": "A",
+      "local": null,
+      "ms": 3228.793,
+      "route_ms": 0.0198,
+      "tokens": 79
+    },
+    {
+      "text": "배경음을 빼 줘",
+      "gold": "C",
+      "base": "C",
+      "local": "C",
+      "ms": 2641.896,
+      "route_ms": 0.0121,
+      "tokens": 82
+    },
+    {
+      "text": "Add Korean subtitles",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 2703.404,
+      "route_ms": 0.027,
+      "tokens": 79
+    },
+    {
+      "text": "Export in 4K",
+      "gold": "D",
+      "base": "D",
+      "local": null,
+      "ms": 2673.11,
+      "route_ms": 0.0206,
+      "tokens": 81
+    },
+    {
+      "text": "영상 길이를 절반으로 줄여",
+      "gold": "A",
+      "base": "A",
+      "local": null,
+      "ms": 3013.051,
+      "route_ms": 0.0192,
+      "tokens": 83
+    },
+    {
+      "text": "대사 글자색을 흰색으로",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 2755.362,
+      "route_ms": 0.0174,
+      "tokens": 85
+    },
+    {
+      "text": "Make the narration louder",
+      "gold": "C",
+      "base": "C",
+      "local": null,
+      "ms": 2187.337,
+      "route_ms": 0.0256,
+      "tokens": 80
+    },
+    {
+      "text": "최종본을 웹엠으로 내보내",
+      "gold": "D",
+      "base": "D",
+      "local": "D",
+      "ms": 2095.491,
+      "route_ms": 0.0186,
+      "tokens": 86
+    }
+  ]
+}

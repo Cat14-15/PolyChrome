@@ -1,0 +1,94 @@
+.voice-active :is(#mic,#voice-btn,#suggestions) { display:none!important }
+
+#wave-dock:not([hidden]) {display:flex;align-items:center;justify-content:center;position:relative;z-index:6;color:var(--fg);margin-bottom:6px}
+#wave-surface {background:none!important;border:none!important;outline:none!important;padding:0;width:124px;aspect-ratio:1;border-radius:50%;cursor:pointer}
+#wave-surface:focus-visible {box-shadow:inset 0 0 0 2px var(--muted)}
+#wave-art {display:block;width:100%;height:auto;aspect-ratio:1}
+#wave-controls {display:flex;align-items:center;position:absolute;right:0;bottom:8px;gap:5px;padding:5px;border-radius:40px;background:var(--gl-sheen),var(--frost);backdrop-filter:blur(24px);border:1px solid var(--glass-edge);box-shadow:var(--glass-hi),var(--lift)}
+#wave-controls>button { position:relative; display:grid; place-items:center; border:0; width:36px; height:36px; flex:none; border-radius:50%; color:inherit; background:var(--glass); cursor:pointer }
+#wave-controls>button:hover { background:color-mix(in srgb,currentColor 14%,transparent) }
+#wave-controls #wave-end { background:#d83c50; color:white }
+#wave-mute[aria-pressed=true]::after { content:""; position:absolute; width:22px; height:2px; background:currentColor; transform:rotate(45deg) }
+
+#wave-controls .vz-head b { color:var(--fg); font-size:13px; text-transform:none; letter-spacing:0 }
+
+
+
+#vz-heads .vz-hitem:is(.on,:hover),#vz-heads .vz-sw:hover {background:color-mix(in srgb,var(--fg) 8%,transparent);color:var(--fg)}
+#vz-heads .vz-hitem.on i {background:var(--fg)}
+#vz-heads button:disabled {opacity:1;color:var(--muted);cursor:not-allowed}
+#vz-heads details {padding:8px;font-size:11px;line-height:2}
+#vz-heads summary {cursor:pointer;font-size:12px}
+#vz-heads :is(.vz-hsep,b) {letter-spacing:0;text-transform:none}
+#wave-controls #vz-head em {border-color:var(--fg)}
+body:has(#wave-dock.immersive) #app {visibility:hidden}
+#wave-dock.immersive:not([hidden]) {position:fixed;inset:0;z-index:1500;margin:0;-webkit-app-region:no-drag}
+.immersive #wave-surface {width:min(72vmin,610px);transform:translateY(-4vh)}
+.immersive #wave-controls {right:auto;bottom:6vh;gap:9px;padding:8px}
+.immersive #wave-controls>button {width:44px;height:44px}
+.immersive #wave-controls #vz-state {display:none}
+
+
+body:not(.voice-active) #wave-controls,.voice-active #empty {display:none!important}
+
+
+
+
+#wave-dock.immersive #vz-state{display:none}
+
+#wave-surface {background:radial-gradient(closest-side,transparent 58%,rgba(60,91,251,.23) 75%,transparent 100%)!important}
+[data-head=luma] #wave-surface {background:radial-gradient(closest-side,transparent 58%,#ff992c42 75%,transparent 100%)!important}
+
+.immersive #wave-surface {width:min(62vmin,510px)}
+.immersive #wave-controls {background:color-mix(in srgb,var(--panel) 88%,transparent)}
+#pet-btn {display:none!important}
+
+
+
+#wave-controls .vz-headwrap {position:static;min-width:104px}
+#wave-controls #vz-state {letter-spacing:0;font-size:12px;line-height:1.4;color:var(--muted);margin:0 8px;max-width:20ch;overflow-wrap:anywhere}
+#wave-controls #vz-head {padding:3px 8px;gap:6px}
+
+#vz-heads .vz-sw {color:var(--fg)}
+#vz-heads .vz-sw i {background:#82838d}
+#vz-heads .vz-sw.on i {background:#7555c6}
+#vz-heads .vz-sw i::after {background:white}
+@media(max-height:560px){#wave-dock:not(.immersive) #wave-surface{width:46px}}
+
+
+#wave-controls #vz-heads {
+  position:fixed;position-anchor:--voice-toolbar;inset:auto;margin:0;transform:none;
+  width:min(330px,calc(100vw - 24px));min-width:0;box-sizing:border-box;
+  left:clamp(12px,calc(anchor(right) - min(330px, calc(100vw - 24px))),max(12px,calc(100vw - 342px)));
+  bottom:calc(anchor(top) + 12px);max-height:var(--voice-room);
+  padding:0;overflow:hidden;gap:0;border-radius:20px;
+  border:1px solid var(--gl-edge);box-shadow:var(--gl-hi),var(--gl-shadow);
+  background:var(--gl-sheen),color-mix(in srgb,var(--lens-tint) 85%,var(--gl-bg));
+  backdrop-filter:blur(15px) saturate(132%);color:var(--fg);--mid:var(--fg);--dim:var(--muted);
+}
+#vz-heads .vz-options {display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:8px;gap:2px}
+#vz-heads .vz-options>* {flex:none}
+#vz-heads .vz-hsep {font-size:12px;font-weight:600;padding:9px 10px 5px;border-color:var(--border)}
+#vz-heads .vz-hsep:first-child {margin:0;border:0}
+#vz-heads .vz-hitem {border-radius:11px;min-height:34px}
+#vz-heads .vz-hitem b {font-size:13px}
+#vz-heads .vz-sw-row {flex:none;padding:10px;border-top:1px solid var(--gl-edge);background:var(--lens-tint)}
+#vz-heads .vz-sw {border:1px solid var(--border);border-radius:12px;min-height:36px}
+#vz-heads .vz-sw b {font-size:13px;color:var(--fg)}
+
+#wave-dock:not(.immersive){width:fit-content;margin:0 auto 9px;z-index:0}
+#wave-dock:not(.immersive) #wave-surface{width:clamp(64px,10vh,94px)}
+#wave-surface[aria-pressed=true] {filter:grayscale(.8);opacity:.74}
+#composer #wave-controls {position:static;background:none;border:0;box-shadow:none;backdrop-filter:none;padding:0;gap:3px;color:var(--fg)}
+#composer #wave-controls .vz-headwrap {min-width:0}
+#composer #vz-head :is(b,i,em),.immersive #vz-head svg {display:none}
+#composer #wave-controls :is(#vz-head,button[id^=wave-]) {width:32px;height:32px;padding:0;display:grid;place-items:center;color:var(--fg);background:transparent}
+#composer #wave-controls :is(#vz-head,button[id^=wave-]):hover {background:var(--hover)}
+#composer #wave-controls #wave-end {background:var(--fg);color:var(--bg)}
+#composer #wave-controls #vz-state {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.voice-active #composer:has(#input:placeholder-shown) #send:not(.stop) {display:none}
+.voice-active #composer .c-row {flex-wrap:wrap;row-gap:5px}
+@container (max-width:620px){.voice-active #composer .ctx {display:none}}
+
+#composer, .immersive #wave-controls {anchor-name:--voice-toolbar}
+#composer #wave-controls #vz-state.warning {inset:auto 0 calc(100% + 6px);margin:auto;clip-path:none;width:fit-content;height:auto;max-width:100%;padding:6px 12px;background:var(--panel);border-radius:12px;color:var(--fg)}

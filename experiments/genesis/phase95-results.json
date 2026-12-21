@@ -1,0 +1,137 @@
+[
+  {
+    "seed": 0,
+    "baseline": {
+      "correct": 8,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 372.1,
+      "predictions": "ACCCABCDDCDACBCB"
+    },
+    "dense": {
+      "correct": 10,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 485.35,
+      "predictions": "AACCABCDBCDDCBCD"
+    },
+    "sparse": {
+      "correct": 10,
+      "n": 16,
+      "active": 26,
+      "tokens": 74,
+      "batch_us": 618.75,
+      "predictions": "AACCABCDBCDDCBCD"
+    }
+  },
+  {
+    "seed": 1,
+    "baseline": {
+      "correct": 10,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 382.0,
+      "predictions": "ACCDABCDBBBCCBCB"
+    },
+    "dense": {
+      "correct": 9,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 508.65,
+      "predictions": "ACCDABCBBCBACBCD"
+    },
+    "sparse": {
+      "correct": 9,
+      "n": 16,
+      "active": 22,
+      "tokens": 74,
+      "batch_us": 608.5,
+      "predictions": "ACCDABCBBCBACBCD"
+    }
+  },
+  {
+    "seed": 2,
+    "baseline": {
+      "correct": 11,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 371.4,
+      "predictions": "ABCDABCDBCCCCBCB"
+    },
+    "dense": {
+      "correct": 8,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 471.1,
+      "predictions": "ABCCABACACBCDBCB"
+    },
+    "sparse": {
+      "correct": 8,
+      "n": 16,
+      "active": 27,
+      "tokens": 74,
+      "batch_us": 447.65,
+      "predictions": "ABCCABACACBCDBCB"
+    }
+  },
+  {
+    "seed": 3,
+    "baseline": {
+      "correct": 11,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 241.5,
+      "predictions": "ADCDABCDBBCCCBCB"
+    },
+    "dense": {
+      "correct": 8,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 339.3,
+      "predictions": "ACCCABCDBCBACBCB"
+    },
+    "sparse": {
+      "correct": 9,
+      "n": 16,
+      "active": 25,
+      "tokens": 74,
+      "batch_us": 586.8,
+      "predictions": "ACCCABCDBBBACBCB"
+    }
+  },
+  {
+    "seed": 4,
+    "baseline": {
+      "correct": 10,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 286.8,
+      "predictions": "ABCDABCDBCBACBCB"
+    },
+    "dense": {
+      "correct": 10,
+      "n": 16,
+      "active": 74,
+      "tokens": 74,
+      "batch_us": 478.4,
+      "predictions": "CACDABCDDBBDDBCB"
+    },
+    "sparse": {
+      "correct": 10,
+      "n": 16,
+      "active": 26,
+      "tokens": 74,
+      "batch_us": 606.05,
+      "predictions": "CACDABCDDBBDDBCB"
+    }
+  }
+]

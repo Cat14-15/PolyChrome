@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#fff;overflow:hidden}#out{display:inline-block;padding:24px;background:#fff}svg .lineWrapper line{stroke:#9CA3AF !important;stroke-dasharray:3 5 !important;opacity:.7}svg .lineWrapper line{marker-end:none !important}</style></head><body><div id="out"></div>
+<script src="vendor/mermaid.min.js"></script>
+<script>
+window.renderDiagram = async function (code, theme) {
+  try {
+    mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: 'base', themeVariables: { primaryColor: '#E8EEF6', primaryBorderColor: '#2F5D8A', primaryTextColor: '#1F2937', lineColor: '#4B5563', secondaryColor: '#F3E9DC', tertiaryColor: '#EAF1EA', fontSize: '15px' }, fontFamily: '"Malgun Gothic","Pretendard",sans-serif', flowchart: { htmlLabels: true, curve: 'basis' }, mindmap: { padding: 14 }, timeline: { disableMulticolor: true } });
+    await mermaid.parse(code);
+    const r = await mermaid.render('dg' + Date.now(), code);
+    const out = document.getElementById('out'); out.innerHTML = r.svg;
+    const s = out.querySelector('svg'); const b = s.getBoundingClientRect();
+    return { ok: true, svg: r.svg, w: Math.ceil(b.width) + 48, h: Math.ceil(b.height) + 48 };
+  } catch (e) { return { ok: false, error: String((e && (e.str || e.message)) || e).slice(0, 400) }; }
+};
+</script></body></html>

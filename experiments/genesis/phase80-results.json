@@ -1,0 +1,124 @@
+{
+  "base": {
+    "correct": 12,
+    "calls": 12,
+    "tokens": 988,
+    "ms": 61574.15400000001
+  },
+  "hybrid": {
+    "correct": 12,
+    "calls": 9,
+    "tokens": 741,
+    "ms": 28819.0756
+  },
+  "rows": [
+    {
+      "text": "앞부분 3초 잘라 줘",
+      "gold": "A",
+      "base": "A",
+      "local": "A",
+      "ms": 26909.899,
+      "route_ms": 0.0673,
+      "tokens": 85
+    },
+    {
+      "text": "자막을 화면 위로 옮겨",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 3944.0789999999997,
+      "route_ms": 0.0246,
+      "tokens": 82
+    },
+    {
+      "text": "목소리만 키워줘",
+      "gold": "C",
+      "base": "C",
+      "local": null,
+      "ms": 3079.127,
+      "route_ms": 0.0156,
+      "tokens": 81
+    },
+    {
+      "text": "완성 영상을 mov로 저장",
+      "gold": "D",
+      "base": "D",
+      "local": "D",
+      "ms": 3043.484,
+      "route_ms": 0.0222,
+      "tokens": 82
+    },
+    {
+      "text": "Cut the last five seconds",
+      "gold": "A",
+      "base": "A",
+      "local": null,
+      "ms": 3415.024,
+      "route_ms": 0.0335,
+      "tokens": 81
+    },
+    {
+      "text": "Change caption size",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 2766.531,
+      "route_ms": 0.026,
+      "tokens": 79
+    },
+    {
+      "text": "Mute the background music",
+      "gold": "C",
+      "base": "C",
+      "local": null,
+      "ms": 2999.192,
+      "route_ms": 0.0303,
+      "tokens": 81
+    },
+    {
+      "text": "Export as MP4",
+      "gold": "D",
+      "base": "D",
+      "local": "D",
+      "ms": 2802.0139999999997,
+      "route_ms": 0.0218,
+      "tokens": 80
+    },
+    {
+      "text": "자막은 두고 음악만 꺼",
+      "gold": "C",
+      "base": "C",
+      "local": null,
+      "ms": 3216.345,
+      "route_ms": 0.016,
+      "tokens": 83
+    },
+    {
+      "text": "소리는 그대로 두고 글자만 바꿔",
+      "gold": "B",
+      "base": "B",
+      "local": null,
+      "ms": 2854.906,
+      "route_ms": 0.0195,
+      "tokens": 84
+    },
+    {
+      "text": "길이는 유지하고 파일로 내보내",
+      "gold": "D",
+      "base": "D",
+      "local": null,
+      "ms": 3329.915,
+      "route_ms": 0.0209,
+      "tokens": 85
+    },
+    {
+      "text": "음악은 건드리지 말고 중간 장면 삭제",
+      "gold": "A",
+      "base": "A",
+      "local": null,
+      "ms": 3213.638,
+      "route_ms": 0.0209,
+      "tokens": 85
+    }
+  ]
+}

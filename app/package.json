@@ -1,0 +1,21 @@
+{
+  "name": "celnua-polychrome",
+  "productName": "Polychrome",
+  "version": "0.1.0",
+  "description": "CELNUA Polychrome - local specialist-model swapping desktop app",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "^45.3.3"
+  },
+  "dependencies": {
+    "mammoth": "^1.13.1",
+    "pdfjs-dist": "^6.5.438",
+    "sherpa-onnx-node": "^2.0.3",
+    "word-extractor": "^1.0.4",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "separate": {
+    "frames": 288,
+    "all_centers_correct": 288
+  },
+  "cross": {
+    "frames": 288,
+    "all_centers_correct": 276
+  }
+}

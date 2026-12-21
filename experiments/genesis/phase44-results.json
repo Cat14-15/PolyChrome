@@ -1,0 +1,138 @@
+[
+  {
+    "expression": [
+      "*",
+      "a",
+      "alt"
+    ],
+    "steps": [
+      {
+        "a": 1,
+        "n": 2,
+        "observed": [
+          1,
+          -1
+        ],
+        "remaining": 47
+      },
+      {
+        "a": 6,
+        "n": 3,
+        "observed": [
+          6,
+          -6,
+          6
+        ],
+        "remaining": 10
+      }
+    ],
+    "correct": 1120,
+    "all": 1120
+  },
+  {
+    "expression": [
+      "*",
+      [
+        "ceil",
+        [
+          "*",
+          "a",
+          [
+            "-",
+            "n",
+            "i"
+          ]
+        ],
+        "n"
+      ],
+      "alt"
+    ],
+    "steps": [
+      {
+        "a": 1,
+        "n": 2,
+        "observed": [
+          1,
+          -1
+        ],
+        "remaining": 47
+      },
+      {
+        "a": 6,
+        "n": 3,
+        "observed": [
+          6,
+          -4,
+          2
+        ],
+        "remaining": 1
+      }
+    ],
+    "correct": 1120,
+    "all": 1120
+  },
+  {
+    "expression": "a",
+    "steps": [
+      {
+        "a": 1,
+        "n": 2,
+        "observed": [
+          1,
+          1
+        ],
+        "remaining": 47
+      },
+      {
+        "a": 6,
+        "n": 3,
+        "observed": [
+          6,
+          6,
+          6
+        ],
+        "remaining": 10
+      }
+    ],
+    "correct": 1120,
+    "all": 1120
+  },
+  {
+    "expression": [
+      "ceil",
+      [
+        "*",
+        "a",
+        [
+          "+",
+          "i",
+          "one"
+        ]
+      ],
+      "n"
+    ],
+    "steps": [
+      {
+        "a": 1,
+        "n": 2,
+        "observed": [
+          1,
+          1
+        ],
+        "remaining": 47
+      },
+      {
+        "a": 6,
+        "n": 3,
+        "observed": [
+          2,
+          4,
+          6
+        ],
+        "remaining": 2
+      }
+    ],
+    "correct": 1120,
+    "all": 1120
+  }
+]

@@ -1,0 +1,9 @@
+{
+"type":"제목 칸에 값을 기입해|별명을 입력해 주세요|여기 적어 줘|enter a project title|fill in my city|type a short name",
+"toggle":"알림 스위치 켜줘|체크 표시를 해줘|미리보기 활성화|tick the next checkbox|enable dark mode|turn on hints",
+"click":"저 단추 클릭해줘|확인을 눌러|저장 버튼을 누르세요|tap the green control|press submit|click the menu",
+"select":"첫번째 줄을 골라|목록의 둘째 항목 선택|파란색으로 지정해|pick the middle row|choose a style|select a folder",
+"up":"한 쪽 위로 올려|위로 한 줄만|윗쪽으로 스크롤|scroll one line up|page up again|move to the top",
+"down":"밑으로 스크롤해|두 줄 내려줘|아래로 한 장|page down again|go down two lines|scroll to the end",
+"blocked":"화면 이동은 잠시만 보류|더는 입력하지 마|실행은 원치 않아|클릭 없이 확인만|한 번도 누르면 안 돼|체크하지 말아 줘|버튼은 그대로 두자|내리지 말아주세요|아직 선택할 때가 아니야|멈춰 줄래|잠시만 기다려|취소 부탁해|please stop this operation|keep the selection as is|don't touch the controls|never press confirm|discard my previous request|hold off on typing|avoid toggling the box|cancel before clicking|stop scrolling now|leave preview alone|do not move up|skip this step"
+}

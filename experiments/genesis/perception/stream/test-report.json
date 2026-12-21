@@ -1,0 +1,243 @@
+{
+ "split": "test",
+ "frames": 7644,
+ "stream": {
+  "falseAlarm": "52/3438",
+  "miss": "24/4206",
+  "objectMatched": "4674/4997",
+  "centerErrPx": {
+   "median": 13.59,
+   "p95": 37.37
+  },
+  "latencyMs": {
+   "median": 1.5,
+   "p95": 2.3
+  },
+  "idSwitches": "60/4602",
+  "idSwitchesAfterGap": "38/85",
+  "predict100ms": {
+   "median": 40.59,
+   "p95": 102.93,
+   "n": 4674
+  },
+  "stationary100ms": {
+   "median": 62.15,
+   "p95": 106.87
+  },
+  "maneuver": {
+   "pred": {
+    "median": 49.2,
+    "p95": 113.71
+   },
+   "stationary": {
+    "median": 43.38,
+    "p95": 95.29
+   },
+   "n": 671
+  },
+  "confHiErr": {
+   "median": 31.26,
+   "n": 2055
+  },
+  "confLoErr": {
+   "median": 51.67,
+   "n": 2619
+  }
+ },
+ "rule": {
+  "falseAlarm": "704/3438",
+  "miss": "15/4206",
+  "objectMatched": "4857/4997",
+  "centerErrPx": {
+   "median": 12.58,
+   "p95": 30.99
+  },
+  "latencyMs": {
+   "median": 0.46,
+   "p95": 0.79
+  },
+  "stationary100ms": {
+   "median": 59.92,
+   "p95": 103.81,
+   "n": 4857
+  },
+  "maneuverStationary": {
+   "median": 42.53,
+   "n": 699
+  }
+ },
+ "notes": {
+  "faint": "stream 8/12, rule 5/12",
+  "popup": "stream 12/12, rule 12/12"
+ },
+ "failures": [
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 251,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 400,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1000,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1152,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1301,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1600,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1700,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1852,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 1951,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 1,
+   "kind": "noise",
+   "t": 2151,
+   "why": "stream false alarm"
+  },
+  {
+   "split": "test",
+   "i": 2,
+   "kind": "scroll+move",
+   "t": 1001,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 5,
+   "kind": "occlude-long",
+   "t": 2225,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 14,
+   "kind": "cross",
+   "t": 674,
+   "why": "id switch"
+  },
+  {
+   "split": "test",
+   "i": 14,
+   "kind": "cross",
+   "t": 848,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 18,
+   "kind": "scroll+move",
+   "t": 2199,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 21,
+   "kind": "occlude-long",
+   "t": 1652,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 26,
+   "kind": "scroll+move",
+   "t": 1649,
+   "why": "id switch"
+  },
+  {
+   "split": "test",
+   "i": 34,
+   "kind": "scroll+move",
+   "t": 999,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 37,
+   "kind": "occlude-long",
+   "t": 1627,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 38,
+   "kind": "cross",
+   "t": 2149,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 38,
+   "kind": "cross",
+   "t": 2149,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 39,
+   "kind": "fast",
+   "t": 1101,
+   "why": "id switch"
+  },
+  {
+   "split": "test",
+   "i": 42,
+   "kind": "scroll+move",
+   "t": 876,
+   "why": "id switch after gap"
+  },
+  {
+   "split": "test",
+   "i": 43,
+   "kind": "faint+move",
+   "t": 2650,
+   "why": "id switch"
+  }
+ ]
+}

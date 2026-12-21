@@ -1,0 +1,574 @@
+{
+  "training": 40,
+  "bytes": 1282,
+  "normal": [
+    {
+      "expected": 29,
+      "original": null,
+      "model": 29,
+      "geometry": 29,
+      "ms": 81.105,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 89.352,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 34,
+      "original": null,
+      "model": 34,
+      "geometry": 34,
+      "ms": 79.263,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 90.38,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 28,
+      "original": null,
+      "model": 28,
+      "geometry": 28,
+      "ms": 85.974,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 94.61,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 24,
+      "original": 24,
+      "model": 24,
+      "geometry": 24,
+      "ms": 83.746,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 27,
+      "geometry": null,
+      "ms": 89.318,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 30,
+      "original": 30,
+      "model": 30,
+      "geometry": 30,
+      "ms": 89.384,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 88.617,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": 36,
+      "geometry": 36,
+      "ms": 96.519,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 90.67,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 30,
+      "original": null,
+      "model": 30,
+      "geometry": 30,
+      "ms": 88.585,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 89.979,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 27,
+      "original": 27,
+      "model": 27,
+      "geometry": 27,
+      "ms": 92.524,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 93.061,
+      "x_mae": 0.0,
+      "wall_error": 0
+    }
+  ],
+  "colors": [
+    {
+      "expected": 24,
+      "original": null,
+      "model": 24,
+      "geometry": 24,
+      "ms": 103.878,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 90.232,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": 36,
+      "geometry": 36,
+      "ms": 90.694,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 88.602,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": 36,
+      "geometry": 36,
+      "ms": 95.883,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 95.618,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 25,
+      "original": null,
+      "model": 25,
+      "geometry": 25,
+      "ms": 88.953,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 87.63,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 30,
+      "original": null,
+      "model": 30,
+      "geometry": 30,
+      "ms": 81.791,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 87.997,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 33,
+      "original": null,
+      "model": 33,
+      "geometry": 33,
+      "ms": 97.236,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 84.67,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 31,
+      "original": null,
+      "model": 31,
+      "geometry": 31,
+      "ms": 90.235,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 85.184,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 28,
+      "original": null,
+      "model": 28,
+      "geometry": 28,
+      "ms": 92.386,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 88.527,
+      "x_mae": 0.0,
+      "wall_error": 0
+    }
+  ],
+  "mirror": [
+    {
+      "expected": 31,
+      "original": null,
+      "model": 31,
+      "geometry": 31,
+      "ms": 80.313,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 91.349,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 23,
+      "original": null,
+      "model": 23,
+      "geometry": 23,
+      "ms": 84.612,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 96.215,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 35,
+      "original": null,
+      "model": 35,
+      "geometry": 35,
+      "ms": 98.492,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 36,
+      "geometry": null,
+      "ms": 91.781,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 23,
+      "original": null,
+      "model": 23,
+      "geometry": 23,
+      "ms": 85.885,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 89.203,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 32,
+      "original": null,
+      "model": 32,
+      "geometry": 32,
+      "ms": 90.731,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 102.494,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 26,
+      "original": null,
+      "model": 26,
+      "geometry": 26,
+      "ms": 91.599,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 94.667,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 33,
+      "original": null,
+      "model": 33,
+      "geometry": 33,
+      "ms": 82.64,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 81.705,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 29,
+      "original": null,
+      "model": 29,
+      "geometry": 29,
+      "ms": 83.294,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": null,
+      "geometry": null,
+      "ms": 85.849,
+      "x_mae": 0.0,
+      "wall_error": 0
+    }
+  ],
+  "hidden": [
+    {
+      "expected": 23,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 83.717
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 129.98
+    },
+    {
+      "expected": 31,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 123.688
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 104.196
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 94.177
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 87.193
+    },
+    {
+      "expected": 32,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 85.333
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 96.528
+    },
+    {
+      "expected": 32,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 94.555
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 84.381
+    },
+    {
+      "expected": 28,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 92.204
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 82.863
+    },
+    {
+      "expected": 35,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 91.454
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 88.588
+    },
+    {
+      "expected": 33,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 91.236
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 88.282
+    }
+  ],
+  "unity": {
+    "before": {
+      "contact_frame": null,
+      "wall_x": 282,
+      "start_x": 122.0,
+      "end_x": 127.0,
+      "closest_frame": 29,
+      "closest_x": 267.0
+    },
+    "after": {
+      "contact_frame": 30,
+      "wall_x": 282,
+      "start_x": 122.0,
+      "end_x": 127.0,
+      "closest_frame": 30,
+      "closest_x": 272.0
+    }
+  }
+}

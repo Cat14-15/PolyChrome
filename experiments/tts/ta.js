@@ -1,0 +1,6 @@
+const so = require('C:/Users/user/Desktop/Data/Project/PolyChrome/app/node_modules/sherpa-onnx-node');
+const D = 'C:/Users/user/Desktop/Data/Project/PolyChrome/models/tts/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/';
+(async () => { const tts = await so.OfflineTts.createAsync({ model: { supertonic: { durationPredictor: D + 'duration_predictor.int8.onnx', textEncoder: D + 'text_encoder.int8.onnx', vectorEstimator: D + 'vector_estimator.int8.onnx', vocoder: D + 'vocoder.int8.onnx', ttsJson: D + 'tts.json', unicodeIndexer: D + 'unicode_indexer.bin', voiceStyle: D + 'voice.bin' }, debug: false, numThreads: 4, provider: 'cpu' } });
+  try { const a = await tts.generateAsync({ text: '안녕하세요.', generationConfig: new so.GenerationConfig({ sid: 6, numSteps: 6, speed: 1, extra: { lang: 'ko' } }) }); console.log('async ok', a.samples.length); } catch (e) { console.log('async err', e.message); }
+  try { const a = await tts.generateAsync({ text: '안녕하세요.', enableExternalBuffer: true, generationConfig: new so.GenerationConfig({ sid: 6, numSteps: 6, speed: 1, extra: { lang: 'ko' } }), onProgress: () => 1 }); console.log('async2 ok', a.samples.length); } catch (e) { console.log('async2 err', e.message); }
+})();

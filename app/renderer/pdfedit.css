@@ -1,0 +1,51 @@
+:root { --fg: #111113; --muted: #6E6E77; --border: #E4E4E7; --bg: #FFFFFF; --panel: #F4F4F5; --hover: rgba(17,17,19,.06); --accent: #8F6229; }
+@media (prefers-color-scheme: dark) { :root { --fg: #FAFAFA; --muted: #A1A1AA; --border: #27272A; --bg: #18181B; --panel: #111113; --hover: rgba(250,250,250,.08); } }
+html, body { margin: 0; height: 100%; background: var(--panel); color: var(--fg); font: 13px "Segoe UI", "Malgun Gothic", system-ui, sans-serif; overflow: hidden; }
+[hidden] { display: none !important; }
+.pe-bar { position: absolute; top: 0; left: 0; right: 0; height: 40px; display: flex; flex-wrap: nowrap; align-items: center; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; gap: 2px; padding: 5px 8px; background: var(--bg); border-bottom: 1px solid var(--border); box-sizing: border-box; z-index: 10; }
+.grp { display: flex; align-items: center; gap: 2px; }
+.tb { width: 30px; height: 30px; flex: none; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: var(--fg); cursor: pointer; padding: 0; }
+.tb:hover { background: var(--hover); }
+.tb.on { background: color-mix(in srgb, var(--fg) 12%, transparent); }
+.tb svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tb:disabled { opacity: .35; cursor: default; }
+.sep { width: 1px; height: 20px; background: var(--border); margin: 0 6px; flex: none; }
+.sw button { width: 18px; height: 18px; border-radius: 50%; border: 2px solid transparent; outline: 1px solid var(--border); cursor: pointer; padding: 0; margin: 0 2px; flex: none; }
+.sw button.on { border-color: var(--bg); outline: 2px solid var(--fg); }
+.thick { display: flex; align-items: center; margin-left: 6px; }
+.thick input { width: 70px; accent-color: var(--fg); }
+.zoom { min-width: 44px; text-align: center; color: var(--muted); font-variant-numeric: tabular-nums; flex: none; }
+.sp { flex: 1; }
+.state { display:inline-flex; align-items:center; gap:6px; font-size:11px; font-weight:600; margin-right:8px; white-space:nowrap; padding:3px 9px; border-radius:99px; color:#16634d; background:#e4f5ee; }
+.state:empty { display:none; }
+.state::before { content:''; width:6px; height:6px; background:currentColor; border-radius:50%; }
+.state.dirty { color:#895009; background:#fff1d5; }
+@media(prefers-color-scheme:dark) {
+  .state { color:#89dfbd; background:#183930; }
+  .state.dirty { color:#ffd18b; background:#44341e; }
+}
+.save { flex: none; height: 28px; padding: 0 14px; border-radius: 8px; border: 0; background: var(--fg); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer; }
+.save:disabled { opacity: .35; cursor: default; }
+#wrap { position: absolute; top: 40px; left: 0; right: 0; bottom: 0; overflow: auto; }
+#wrap .pdfViewer { padding: 12px 0 24px; }
+.pdfViewer .page { margin: 0 auto 12px; border: 0; box-shadow: 0 1px 4px rgba(0,0,0,.18); }
+.msg { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 8px 14px; border-radius: 10px; font-size: 12.5px; z-index: 20; max-width: 80%; }
+.msg.err { background: #c9433a; color: #fff; }
+/* 12-07 좁은 창: 도구 줄은 한 줄 그대로 옆으로 밀고(필요하면 가로로 넘김), 저장은 늘 오른쪽 끝에 보이게 */
+.pe-bar::-webkit-scrollbar { display: none; }
+.savegrp { position: sticky; right: -8px; background: var(--bg); padding-left: 8px; margin-right: -8px; padding-right: 8px; box-shadow: -10px 0 10px -6px var(--bg); flex: none; }
+@media (max-width: 560px) {
+  .sep { margin: 0 3px; }
+  .zoom { min-width: 36px; font-size: 12px; }
+  .thick input { width: 48px; }
+  .state { font-size:0; gap:0; padding:5px; margin-right:6px; }
+  .state.dirty::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #d08a2e; }
+}
+
+.pe-bar {
+  top:6px; margin-inline:auto;
+  width:max-content; max-width:calc(100% - 16px); border-radius:16px;
+  background:color-mix(in srgb,var(--bg) 88%,transparent); backdrop-filter:blur(20px) saturate(135%);
+  border:1px solid var(--border); box-shadow:0 4px 15px #10122410;
+}
+#wrap { top:52px; }

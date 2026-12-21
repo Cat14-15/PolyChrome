@@ -1,0 +1,17 @@
+{
+  "browser": {
+    "actions": [],
+    "inferenceMs": 3.910399999999754,
+    "question": "enter \"Cobalt\" into \"Label\", enable \"Preview\", click \"Render\"",
+    "loadMs": 10.170799999999872,
+    "stage": "창 내용 확인",
+    "error": "브라우저에서 접근 가능한 웹 문서가 없습니다.",
+    "control": {
+      "documents": 0,
+      "total": 0
+    },
+    "exitCode": null,
+    "diagnostic": "[{\"Name\":\"ControlType.Pane\",\"Count\":12},{\"Name\":\"ControlType.Button\",\"Count\":4},{\"Name\":\"ControlType.Text\",\"Count\":2},{\"Name\":\"ControlType.Edit\",\"Count\":1}]",
+    "ms": 2656.4934000000003
+  }
+}

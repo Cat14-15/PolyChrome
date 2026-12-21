@@ -1,0 +1,40 @@
+{
+  "repeat": [
+    {
+      "seed": 50014,
+      "n": 44,
+      "correct": 36,
+      "wrong": 0,
+      "held": 0,
+      "blocked": 8,
+      "unexpected_prediction": 0
+    },
+    {
+      "seed": 50015,
+      "n": 44,
+      "correct": 36,
+      "wrong": 0,
+      "held": 0,
+      "blocked": 8,
+      "unexpected_prediction": 0
+    },
+    {
+      "seed": 50016,
+      "n": 44,
+      "correct": 36,
+      "wrong": 0,
+      "held": 0,
+      "blocked": 8,
+      "unexpected_prediction": 0
+    }
+  ],
+  "permuted_route_control": {
+    "seed": 50014,
+    "n": 32,
+    "correct": 0,
+    "wrong": 32,
+    "held": 0,
+    "blocked": 0,
+    "unexpected_prediction": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "menus": ["파일", "편집", "보기", "도움말"],
+  "toolbar": ["export", "outline", "panel"],
+  "composer": ["voice-btn", "mic", "send"],
+  "placeholder": "질문하거나 작업을 지시하세요",
+  "shortcuts": {
+    "incognito": "Ctrl+Shift+N",
+    "search": "Ctrl+K",
+    "sidebar": "Ctrl+B",
+    "voice": "Ctrl+Shift+Space",
+    "settings": "Ctrl+,",
+    "keys": "Ctrl+/",
+    "panel": "Ctrl+.",
+    "upload": "Ctrl+U"
+  },
+  "responseStyle": "이모지·그림 기호는 쓰지 마세요. 한자나 중국어를 섞지 말고 한국어로 쓰세요(코드·고유명사는 그대로)."
+}

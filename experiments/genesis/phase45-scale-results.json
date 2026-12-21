@@ -1,0 +1,23 @@
+[
+  {
+    "correct": 71680,
+    "invalid_permits": 0,
+    "ms": 1579.05,
+    "edges": 238,
+    "bytes": 4338
+  },
+  {
+    "correct": 71680,
+    "invalid_permits": 0,
+    "ms": 806.01,
+    "edges": 206,
+    "bytes": 4112
+  },
+  {
+    "correct": 71680,
+    "invalid_permits": 0,
+    "ms": 715.65,
+    "edges": 154,
+    "bytes": 3729
+  }
+]

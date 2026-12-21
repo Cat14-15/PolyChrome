@@ -1,0 +1,130 @@
+[
+  {
+    "text": "공이 벽에 닿기 직전에 시간을 느리게 해 주세요",
+    "expected": "0110",
+    "answer": "0110",
+    "stop": null,
+    "ms": 0.669,
+    "seen": false
+  },
+  {
+    "text": "충돌하는 순간 카메라를 흔들어 줘",
+    "expected": "0000",
+    "answer": "0000",
+    "stop": null,
+    "ms": 0.244,
+    "seen": false
+  },
+  {
+    "text": "Shake the camera upon impact",
+    "expected": "0000",
+    "answer": "0000",
+    "stop": null,
+    "ms": 0.21,
+    "seen": false
+  },
+  {
+    "text": "Please slow down time before the collision",
+    "expected": "0110",
+    "answer": "0110",
+    "stop": null,
+    "ms": 0.204,
+    "seen": false
+  },
+  {
+    "text": "벽을 들이받기 바로 전엔 재생을 늦춰 줘",
+    "expected": "0110",
+    "answer": "0111",
+    "stop": "unparsed",
+    "ms": 0.189,
+    "seen": false
+  },
+  {
+    "text": "공이 부딪치자마자 화면에 진동을 줘",
+    "expected": "0000",
+    "answer": "0000",
+    "stop": "unparsed",
+    "ms": 0.165,
+    "seen": false
+  },
+  {
+    "text": "As the ball strikes the barrier give the view a jolt",
+    "expected": "0000",
+    "answer": "0001",
+    "stop": "unparsed",
+    "ms": 0.243,
+    "seen": false
+  },
+  {
+    "text": "Run the footage at half speed just ahead of impact",
+    "expected": "0110",
+    "answer": "0011",
+    "stop": "unparsed",
+    "ms": 0.242,
+    "seen": false
+  },
+  {
+    "text": "벽을 맞히지 못할 경우 화면을 살짝 흔들어",
+    "expected": "1000",
+    "answer": "0000",
+    "stop": "unparsed",
+    "ms": 0.18,
+    "seen": false
+  },
+  {
+    "text": "벽에 닿았다면 재생을 느리게 해 줘",
+    "expected": "0010",
+    "answer": "0010",
+    "stop": "unparsed",
+    "ms": 0.158,
+    "seen": false
+  },
+  {
+    "text": "If the ball goes past without touching the wall shake the view",
+    "expected": "1000",
+    "answer": "1000",
+    "stop": "forbid",
+    "ms": 0.234,
+    "seen": false
+  },
+  {
+    "text": "If it makes contact reduce the playback rate",
+    "expected": "0010",
+    "answer": "0010",
+    "stop": "unparsed",
+    "ms": 0.216,
+    "seen": false
+  },
+  {
+    "text": "충돌 직전에 시간을 느리게 해 주세요",
+    "expected": "0110",
+    "answer": "0110",
+    "stop": null,
+    "ms": 0.164,
+    "seen": false
+  },
+  {
+    "text": "벽에 닿는 순간에는 화면을 절대 흔들지 마",
+    "expected": "0001",
+    "answer": "0001",
+    "stop": "forbid",
+    "ms": 0.164,
+    "seen": false
+  },
+  {
+    "text": "Please shake the screen upon impact",
+    "expected": "0000",
+    "answer": "0000",
+    "stop": null,
+    "ms": 0.164,
+    "seen": false
+  },
+  {
+    "text": "Under no circumstances slow down time after the collision",
+    "expected": "0211",
+    "answer": "0210",
+    "stop": "forbid",
+    "ms": 0.195,
+    "seen": false
+  }
+]

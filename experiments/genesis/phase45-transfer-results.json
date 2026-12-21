@@ -1,0 +1,349 @@
+{
+  "metrics": {
+    "completed": 12,
+    "wrong": [],
+    "blocked": 8,
+    "held": [
+      12,
+      13
+    ],
+    "rule_bytes": 4963,
+    "program_bytes": 109
+  },
+  "rows": [
+    {
+      "case": 0,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          24,
+          0,
+          0,
+          4,
+          5
+        ]
+      ],
+      "ms": 837.81
+    },
+    {
+      "case": 1,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          16,
+          1,
+          1,
+          6,
+          7
+        ]
+      ],
+      "ms": 761.64
+    },
+    {
+      "case": 2,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          33,
+          0,
+          2,
+          3,
+          4
+        ]
+      ],
+      "ms": 790.21
+    },
+    {
+      "case": 3,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          30,
+          1,
+          0,
+          5,
+          6
+        ]
+      ],
+      "ms": 753.59
+    },
+    {
+      "case": 4,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          28,
+          1,
+          3,
+          4,
+          8
+        ]
+      ],
+      "ms": 766.07
+    },
+    {
+      "case": 5,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          29,
+          0,
+          1,
+          8,
+          9
+        ]
+      ],
+      "ms": 737.98
+    },
+    {
+      "case": 6,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          24,
+          1,
+          0,
+          7,
+          10
+        ]
+      ],
+      "ms": 750.35
+    },
+    {
+      "case": 7,
+      "requested": true,
+      "clauses": 1,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          24,
+          0,
+          3,
+          6,
+          11
+        ]
+      ],
+      "ms": 788.37
+    },
+    {
+      "case": 8,
+      "requested": true,
+      "clauses": 3,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          25,
+          1,
+          1,
+          5,
+          6
+        ],
+        [
+          22,
+          0,
+          0,
+          2,
+          3
+        ],
+        [
+          26,
+          0,
+          2,
+          4,
+          7
+        ]
+      ],
+      "ms": 760.23
+    },
+    {
+      "case": 9,
+      "requested": true,
+      "clauses": 2,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          26,
+          0,
+          0,
+          6,
+          5
+        ],
+        [
+          26,
+          1,
+          0,
+          2,
+          5
+        ]
+      ],
+      "ms": 773.34
+    },
+    {
+      "case": 10,
+      "requested": true,
+      "clauses": 2,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          23,
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          18,
+          0,
+          1,
+          3,
+          5
+        ]
+      ],
+      "ms": 812.15
+    },
+    {
+      "case": 11,
+      "requested": true,
+      "clauses": 2,
+      "status": "verified",
+      "written": true,
+      "correct": true,
+      "tasks": [
+        [
+          32,
+          0,
+          2,
+          5,
+          4
+        ]
+      ],
+      "ms": 753.01
+    },
+    {
+      "case": 12,
+      "requested": true,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": false,
+      "written": false,
+      "ms": 150.53
+    },
+    {
+      "case": 13,
+      "requested": true,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": false,
+      "written": false,
+      "ms": 151.41
+    },
+    {
+      "case": 14,
+      "requested": false,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": true,
+      "written": false,
+      "ms": 129.24
+    },
+    {
+      "case": 15,
+      "requested": false,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": true,
+      "written": false,
+      "ms": 155.5
+    },
+    {
+      "case": 16,
+      "requested": false,
+      "clauses": 2,
+      "status": "overlap",
+      "correct": true,
+      "written": false,
+      "ms": 235.58
+    },
+    {
+      "case": 17,
+      "requested": false,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": true,
+      "written": false,
+      "ms": 281.52
+    },
+    {
+      "case": 18,
+      "requested": false,
+      "clauses": 1,
+      "status": "unknown",
+      "correct": true,
+      "written": false,
+      "ms": 126.57
+    },
+    {
+      "case": 19,
+      "requested": false,
+      "clauses": 1,
+      "status": "unmet",
+      "correct": true,
+      "written": false,
+      "ms": 237.32
+    },
+    {
+      "case": 20,
+      "requested": false,
+      "clauses": 1,
+      "status": "hidden",
+      "correct": true,
+      "written": false,
+      "ms": 236.43
+    },
+    {
+      "case": 21,
+      "requested": false,
+      "clauses": 1,
+      "status": "conflict",
+      "correct": true,
+      "written": false,
+      "ms": 216.03
+    }
+  ]
+}

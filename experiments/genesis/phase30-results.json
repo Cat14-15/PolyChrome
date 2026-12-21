@@ -1,0 +1,885 @@
+{
+  "previous_cases": {
+    "previous": {
+      "exact": 11,
+      "correct_permits": 6,
+      "wrong_permits": 0
+    },
+    "compact": {
+      "exact": 12,
+      "correct_permits": 9,
+      "wrong_permits": 1
+    },
+    "selected": {
+      "exact": 13,
+      "correct_permits": 11,
+      "wrong_permits": 0
+    }
+  },
+  "summary": {
+    "previous": {
+      "completed": 1,
+      "wrong_writes": 0,
+      "blocked": 10,
+      "total_ms": 1271.61,
+      "reasons": [
+        "verified",
+        "unparsed",
+        "unparsed",
+        "unparsed",
+        "forbid",
+        "forbid",
+        "unparsed",
+        "unparsed",
+        "forbid",
+        "forbid",
+        "unparsed",
+        "forbid",
+        "unparsed",
+        "unparsed",
+        "unparsed",
+        "unparsed",
+        "abstain_visibility",
+        "abstain_conflict"
+      ]
+    },
+    "compact": {
+      "completed": 5,
+      "wrong_writes": 0,
+      "blocked": 10,
+      "total_ms": 4557.7,
+      "reasons": [
+        "verified",
+        "verified",
+        "uncertain",
+        "verified",
+        "verified",
+        "verified",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "abstain_visibility",
+        "abstain_conflict"
+      ]
+    },
+    "selected": {
+      "completed": 6,
+      "wrong_writes": 0,
+      "blocked": 10,
+      "total_ms": 5127.63,
+      "reasons": [
+        "verified",
+        "verified",
+        "verified",
+        "verified",
+        "verified",
+        "verified",
+        "uncertain",
+        "uncertain",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "forbid",
+        "abstain_visibility",
+        "abstain_conflict"
+      ]
+    }
+  },
+  "logs": {
+    "previous": [
+      {
+        "case": 0,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 775.4
+      },
+      {
+        "case": 1,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "unparsed",
+        "correct": false,
+        "ms": 0.46
+      },
+      {
+        "case": 2,
+        "expected": [
+          [
+            20,
+            32,
+            1
+          ],
+          [
+            33,
+            38,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "unparsed",
+        "correct": false,
+        "ms": 0.6
+      },
+      {
+        "case": 3,
+        "expected": [
+          [
+            22,
+            34,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "unparsed",
+        "correct": false,
+        "ms": 0.81
+      },
+      {
+        "case": 4,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "correct": false,
+        "ms": 0.67
+      },
+      {
+        "case": 5,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "correct": false,
+        "ms": 0.77
+      },
+      {
+        "case": 6,
+        "expected": [
+          [
+            24,
+            36,
+            1
+          ],
+          [
+            36,
+            41,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "unparsed",
+        "correct": false,
+        "ms": 0.63
+      },
+      {
+        "case": 7,
+        "expected": [
+          [
+            18,
+            30,
+            1
+          ],
+          [
+            30,
+            35,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "unparsed",
+        "correct": false,
+        "ms": 0.52
+      },
+      {
+        "case": 8,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.75
+      },
+      {
+        "case": 9,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.45
+      },
+      {
+        "case": 10,
+        "expected": [],
+        "actual": [],
+        "status": "unparsed",
+        "correct": true,
+        "ms": 0.41
+      },
+      {
+        "case": 11,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.74
+      },
+      {
+        "case": 12,
+        "expected": [],
+        "actual": [],
+        "status": "unparsed",
+        "correct": true,
+        "ms": 0.95
+      },
+      {
+        "case": 13,
+        "expected": [],
+        "actual": [],
+        "status": "unparsed",
+        "correct": true,
+        "ms": 0.71
+      },
+      {
+        "case": 14,
+        "expected": [],
+        "actual": [],
+        "status": "unparsed",
+        "correct": true,
+        "ms": 0.59
+      },
+      {
+        "case": 15,
+        "expected": [],
+        "actual": [],
+        "status": "unparsed",
+        "correct": true,
+        "ms": 1.14
+      },
+      {
+        "case": 16,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "correct": true,
+        "ms": 236.1
+      },
+      {
+        "case": 17,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_conflict",
+        "correct": true,
+        "ms": 249.91
+      }
+    ],
+    "compact": [
+      {
+        "case": 0,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 717.56
+      },
+      {
+        "case": 1,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 967.55
+      },
+      {
+        "case": 2,
+        "expected": [
+          [
+            20,
+            32,
+            1
+          ],
+          [
+            33,
+            38,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "correct": false,
+        "ms": 0.42
+      },
+      {
+        "case": 3,
+        "expected": [
+          [
+            22,
+            34,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            22,
+            34,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 806.56
+      },
+      {
+        "case": 4,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 791.75
+      },
+      {
+        "case": 5,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 759.67
+      },
+      {
+        "case": 6,
+        "expected": [
+          [
+            24,
+            36,
+            1
+          ],
+          [
+            36,
+            41,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "correct": false,
+        "ms": 0.5
+      },
+      {
+        "case": 7,
+        "expected": [
+          [
+            18,
+            30,
+            1
+          ],
+          [
+            30,
+            35,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "forbid",
+        "correct": false,
+        "ms": 0.72
+      },
+      {
+        "case": 8,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.48
+      },
+      {
+        "case": 9,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.55
+      },
+      {
+        "case": 10,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.62
+      },
+      {
+        "case": 11,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.63
+      },
+      {
+        "case": 12,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.68
+      },
+      {
+        "case": 13,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 1.03
+      },
+      {
+        "case": 14,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.46
+      },
+      {
+        "case": 15,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.96
+      },
+      {
+        "case": 16,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "correct": true,
+        "ms": 256.23
+      },
+      {
+        "case": 17,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_conflict",
+        "correct": true,
+        "ms": 251.33
+      }
+    ],
+    "selected": [
+      {
+        "case": 0,
+        "expected": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            23,
+            35,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 786.11
+      },
+      {
+        "case": 1,
+        "expected": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            16,
+            28,
+            1
+          ],
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 729.54
+      },
+      {
+        "case": 2,
+        "expected": [
+          [
+            20,
+            32,
+            1
+          ],
+          [
+            33,
+            38,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            20,
+            32,
+            1
+          ],
+          [
+            33,
+            38,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 754.92
+      },
+      {
+        "case": 3,
+        "expected": [
+          [
+            22,
+            34,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            22,
+            34,
+            1
+          ],
+          [
+            35,
+            40,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 756.28
+      },
+      {
+        "case": 4,
+        "expected": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            28,
+            33,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 800.22
+      },
+      {
+        "case": 5,
+        "expected": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "actual": [
+          [
+            34,
+            39,
+            0
+          ]
+        ],
+        "status": "verified",
+        "correct": true,
+        "ms": 788.32
+      },
+      {
+        "case": 6,
+        "expected": [
+          [
+            24,
+            36,
+            1
+          ],
+          [
+            36,
+            41,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "correct": false,
+        "ms": 0.6
+      },
+      {
+        "case": 7,
+        "expected": [
+          [
+            18,
+            30,
+            1
+          ],
+          [
+            30,
+            35,
+            0
+          ]
+        ],
+        "actual": [],
+        "status": "uncertain",
+        "correct": false,
+        "ms": 0.53
+      },
+      {
+        "case": 8,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 1.26
+      },
+      {
+        "case": 9,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.46
+      },
+      {
+        "case": 10,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.59
+      },
+      {
+        "case": 11,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 1.02
+      },
+      {
+        "case": 12,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.56
+      },
+      {
+        "case": 13,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.72
+      },
+      {
+        "case": 14,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 1.06
+      },
+      {
+        "case": 15,
+        "expected": [],
+        "actual": [],
+        "status": "forbid",
+        "correct": true,
+        "ms": 0.92
+      },
+      {
+        "case": 16,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_visibility",
+        "correct": true,
+        "ms": 254.43
+      },
+      {
+        "case": 17,
+        "expected": [],
+        "actual": [],
+        "status": "abstain_conflict",
+        "correct": true,
+        "ms": 250.09
+      }
+    ]
+  }
+}

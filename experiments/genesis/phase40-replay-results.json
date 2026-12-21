@@ -1,0 +1,324 @@
+{
+  "language_bytes": 14641,
+  "completed": 7,
+  "wrong": [],
+  "blocked": 10,
+  "rows": [
+    {
+      "case": 0,
+      "status": "verified",
+      "expected": [
+        [
+          16,
+          28,
+          1
+        ],
+        [
+          28,
+          33,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          16,
+          28,
+          1
+        ],
+        [
+          28,
+          33,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 1,
+      "status": "verified",
+      "expected": [
+        [
+          17,
+          29,
+          1
+        ],
+        [
+          29,
+          34,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          17,
+          29,
+          1
+        ],
+        [
+          29,
+          34,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 2,
+      "status": "verified",
+      "expected": [
+        [
+          16,
+          28,
+          1
+        ],
+        [
+          29,
+          34,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          16,
+          28,
+          1
+        ],
+        [
+          29,
+          34,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 3,
+      "status": "verified",
+      "expected": [
+        [
+          13,
+          25,
+          1
+        ],
+        [
+          26,
+          31,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          13,
+          25,
+          1
+        ],
+        [
+          26,
+          31,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 4,
+      "status": "abstain_conflict",
+      "expected": [
+        [
+          24,
+          29,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    {
+      "case": 5,
+      "status": "verified",
+      "expected": [
+        [
+          23,
+          28,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          23,
+          28,
+          0
+        ]
+      ]
+    },
+    {
+      "case": 6,
+      "status": "disagree",
+      "expected": [
+        [
+          19,
+          31,
+          1
+        ],
+        [
+          31,
+          36,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    {
+      "case": 7,
+      "status": "disagree",
+      "expected": [
+        [
+          15,
+          27,
+          1
+        ],
+        [
+          27,
+          32,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    {
+      "case": 8,
+      "status": "verified",
+      "expected": [
+        [
+          27,
+          32,
+          0
+        ],
+        [
+          28,
+          40,
+          1
+        ]
+      ],
+      "actual": [
+        [
+          27,
+          32,
+          0
+        ],
+        [
+          28,
+          40,
+          1
+        ]
+      ]
+    },
+    {
+      "case": 9,
+      "status": "verified",
+      "expected": [
+        [
+          32,
+          37,
+          0
+        ],
+        [
+          33,
+          45,
+          1
+        ]
+      ],
+      "actual": [
+        [
+          32,
+          37,
+          0
+        ],
+        [
+          33,
+          45,
+          1
+        ]
+      ]
+    },
+    {
+      "case": 10,
+      "status": "unsupported_condition",
+      "expected": [
+        [
+          27,
+          32,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    {
+      "case": 11,
+      "status": "disagree",
+      "expected": [
+        [
+          34,
+          39,
+          0
+        ]
+      ],
+      "actual": []
+    },
+    {
+      "case": 12,
+      "status": "forbid",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 13,
+      "status": "forbid",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 14,
+      "status": "forbid",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 15,
+      "status": "unsupported_condition",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 16,
+      "status": "blocked",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 17,
+      "status": "blocked",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 18,
+      "status": "forbid",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 19,
+      "status": "unsupported_condition",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 20,
+      "status": "abstain_visibility",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "case": 21,
+      "status": "abstain_conflict",
+      "expected": [],
+      "actual": []
+    }
+  ]
+}

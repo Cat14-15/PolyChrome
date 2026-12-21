@@ -1,0 +1,407 @@
+[
+ {
+  "stage": 116,
+  "i": 0,
+  "m": "calc",
+  "text": "50",
+  "ok": true,
+  "ms": 1,
+  "tokens": 0
+ },
+ {
+  "stage": 116,
+  "i": 1,
+  "m": "p",
+  "text": "Rome",
+  "ok": true,
+  "ms": 24563,
+  "tokens": 23
+ },
+ {
+  "stage": 116,
+  "i": 2,
+  "m": "p",
+  "text": "xx",
+  "ok": false,
+  "ms": 17207,
+  "tokens": 28
+ },
+ {
+  "stage": 116,
+  "i": 3,
+  "m": "p",
+  "text": "CAT",
+  "ok": true,
+  "ms": 1749,
+  "tokens": 25
+ },
+ {
+  "stage": 116,
+  "i": 4,
+  "m": "p",
+  "text": "2",
+  "ok": true,
+  "ms": 1942,
+  "tokens": 29
+ },
+ {
+  "stage": 116,
+  "i": 5,
+  "m": "p",
+  "text": "[2, 4]",
+  "ok": true,
+  "ms": 2548,
+  "tokens": 29
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 6,
+  "m": "p",
+  "text": "[11, 5]",
+  "ok": true,
+  "ms": 75355,
+  "tokens": 35
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 7,
+  "m": "p",
+  "text": "1",
+  "ok": true,
+  "ms": 2453,
+  "tokens": 24
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 8,
+  "m": "p",
+  "text": "서울",
+  "ok": true,
+  "ms": 2769,
+  "tokens": 22
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 9,
+  "m": "p",
+  "text": "god",
+  "ok": true,
+  "ms": 1959,
+  "tokens": 20
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 10,
+  "m": "p",
+  "text": "27",
+  "ok": true,
+  "ms": 2430,
+  "tokens": 25
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 116,
+  "i": 11,
+  "m": "p",
+  "text": "[18, 11]",
+  "ok": true,
+  "ms": 3198,
+  "tokens": 37
+ },
+ {
+  "memory": "{\"Id\":49496,\"PeakWorkingSet64\":18257575936}",
+  "stage": 117,
+  "i": 0,
+  "m": "p",
+  "text": "50",
+  "ok": true,
+  "ms": 39658,
+  "tokens": 20
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":983961600},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 0,
+  "m": "q",
+  "text": "31 + 19 = **50**",
+  "ok": false,
+  "ms": 1346,
+  "tokens": 29,
+  "load": 6767
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1025081344},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 1,
+  "m": "q",
+  "text": "**Rome**",
+  "ok": false,
+  "ms": 864,
+  "tokens": 25
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1066684416},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 2,
+  "m": "q",
+  "text": "문자열 `aba` 에서 `a`를 `x`로 교체한 후 출력하는 방법은 다음과 같습니다.",
+  "ok": false,
+  "ms": 1334,
+  "tokens": 50
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1107812352},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 3,
+  "m": "q",
+  "text": "CAT",
+  "ok": true,
+  "ms": 761,
+  "tokens": 25
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1148469248},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 4,
+  "m": "q",
+  "text": "2",
+  "ok": true,
+  "ms": 817,
+  "tokens": 29
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1189310464},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 5,
+  "m": "q",
+  "text": "```json\n[\n  4\n]\n```",
+  "ok": false,
+  "ms": 1050,
+  "tokens": 35
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1230139392},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 6,
+  "m": "q",
+  "text": "```json\n[\n  {\n    \"합\": 11,\n    \"차\": 5",
+  "ok": false,
+  "ms": 1380,
+  "tokens": 51
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1271164928},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 7,
+  "m": "q",
+  "text": "`print(7%3)` outputs only `0`.\n\nThis is because the modulo operator (`%`) in Python",
+  "ok": false,
+  "ms": 1303,
+  "tokens": 46
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1312145408},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 8,
+  "m": "q",
+  "text": "서울",
+  "ok": true,
+  "ms": 741,
+  "tokens": 22
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1352814592},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 9,
+  "m": "q",
+  "text": "Reverse dog.",
+  "ok": false,
+  "ms": 812,
+  "tokens": 22
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1393483776},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 10,
+  "m": "q",
+  "text": "`print(3**3)` outputs only the number `27`.\n\nThis is because the `print` function",
+  "ok": false,
+  "ms": 1330,
+  "tokens": 46
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 117,
+  "i": 11,
+  "m": "q",
+  "text": "[\"18\", \"11\"]",
+  "ok": false,
+  "ms": 915,
+  "tokens": 37
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 119,
+  "i": 9,
+  "m": "p",
+  "text": "god",
+  "ok": true,
+  "ms": 1959,
+  "tokens": 20
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 119,
+  "i": 10,
+  "m": "p",
+  "text": "27",
+  "ok": true,
+  "ms": 1681,
+  "tokens": 25
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 119,
+  "i": 11,
+  "m": "p",
+  "text": "[18, 11]",
+  "ok": true,
+  "ms": 2049,
+  "tokens": 37
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 12,
+  "m": "calc",
+  "text": "54",
+  "ok": true,
+  "ms": 640,
+  "tokens": 0
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434533888},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 13,
+  "m": "p",
+  "text": "Tokyo",
+  "ok": true,
+  "ms": 2760,
+  "tokens": 23
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434640384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 14,
+  "m": "p",
+  "text": "pop에서 p를 t로 교체한 결과: **top**",
+  "ok": false,
+  "ms": 3959,
+  "tokens": 40
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1434640384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 15,
+  "m": "p",
+  "text": "red",
+  "ok": true,
+  "ms": 2527,
+  "tokens": 21
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1475514368},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 15,
+  "m": "q",
+  "text": "red",
+  "ok": true,
+  "ms": 895,
+  "tokens": 21
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1475514368},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 16,
+  "m": "p",
+  "text": "4",
+  "ok": true,
+  "ms": 4513,
+  "tokens": 30
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1495990272},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 16,
+  "m": "q",
+  "text": "19 // 4 는 정수 정수 연산으로 4 로 나눈 값이므로 **4**",
+  "ok": false,
+  "ms": 1269,
+  "tokens": 52
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1495990272},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 16,
+  "m": "p",
+  "text": "4",
+  "ok": true,
+  "ms": 1170,
+  "tokens": 30
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1495990272},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 17,
+  "m": "p",
+  "text": "4",
+  "ok": true,
+  "ms": 2439,
+  "tokens": 23
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1516560384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 17,
+  "m": "q",
+  "text": "```python\nprint(len(\"blue\"))\n```",
+  "ok": false,
+  "ms": 1364,
+  "tokens": 32
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1516560384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 17,
+  "m": "p",
+  "text": "4",
+  "ok": true,
+  "ms": 1541,
+  "tokens": 23
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1516560384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 18,
+  "m": "p",
+  "text": "[10, 24]",
+  "ok": true,
+  "ms": 3848,
+  "tokens": 37
+ },
+ {
+  "memory": "[{\"Id\":40992,\"PeakWorkingSet64\":1516560384},{\"Id\":49496,\"PeakWorkingSet64\":18257575936}]",
+  "stage": 120,
+  "i": 19,
+  "m": "p",
+  "text": "[\n  {\n    \"id\": 1,\n    \"value\": 3,\n    \"cube",
+  "ok": false,
+  "ms": 5671,
+  "tokens": 46
+ }
+]

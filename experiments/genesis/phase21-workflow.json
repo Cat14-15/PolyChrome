@@ -1,0 +1,198 @@
+[
+  {
+    "text": "충돌하는 순간 화면을 흔들어 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 1,
+    "file": "0.mp4",
+    "case": 0,
+    "ms": 935.83,
+    "written": true
+  },
+  {
+    "text": "벽에 닿기 직전에는 시간을 느리게 해 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "abstain_language",
+    "case": 1,
+    "ms": 1.67,
+    "written": false
+  },
+  {
+    "text": "부딪힌 직후에는 화면을 흔들지 말아 줘.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "abstain_language",
+    "case": 2,
+    "ms": 1.2,
+    "written": false
+  },
+  {
+    "text": "공이 벽을 빗나가면 아무 작업도 하지 마.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "none",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "case": 3,
+    "ms": 0.56,
+    "written": false
+  },
+  {
+    "text": "충돌이 없을 때 카메라를 흔들어 줘.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_language",
+    "case": 4,
+    "ms": 0.52,
+    "written": false
+  },
+  {
+    "text": "충돌하는 순간 재생 속도를 낮추지 마.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "case": 5,
+    "ms": 0.33,
+    "written": false
+  },
+  {
+    "text": "Shake the screen at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 1,
+    "file": "6.mp4",
+    "case": 6,
+    "ms": 791.7,
+    "written": true
+  },
+  {
+    "text": "Slow down time just before the ball hits.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "abstain_language",
+    "case": 7,
+    "ms": 0.9,
+    "written": false
+  },
+  {
+    "text": "Do not shake the view after the collision.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "case": 8,
+    "ms": 0.68,
+    "written": false
+  },
+  {
+    "text": "If the ball misses the wall, do absolutely nothing.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "none",
+      "policy": "forbid"
+    },
+    "status": "abstain_language",
+    "case": 9,
+    "ms": 0.88,
+    "written": false
+  },
+  {
+    "text": "Shake the camera if there is no collision.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_language",
+    "case": 10,
+    "ms": 1.03,
+    "written": false
+  },
+  {
+    "text": "Never slow down time at impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "forbid"
+    },
+    "status": "forbid",
+    "case": 11,
+    "ms": 0.64,
+    "written": false
+  }
+]

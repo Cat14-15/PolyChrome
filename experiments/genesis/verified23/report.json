@@ -1,0 +1,138 @@
+{
+  "combined": {
+    "text": "충돌 직전에 시간을 느리게 하고, 충돌 순간 화면을 흔들고, 이후에는 원래 속도로 돌아와.",
+    "source": "after.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        18,
+        30,
+        1
+      ],
+      [
+        30,
+        35,
+        0
+      ]
+    ],
+    "reset_from": 31,
+    "repaired": [
+      31
+    ]
+  },
+  "reverse": {
+    "text": "충돌 순간 화면을 흔들어, 충돌 직전에 시간을 느리게 해",
+    "source": "after.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        18,
+        30,
+        1
+      ],
+      [
+        30,
+        35,
+        0
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "english": {
+    "text": "Slow down time before impact and shake the screen at impact",
+    "source": "after.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        18,
+        30,
+        1
+      ],
+      [
+        30,
+        35,
+        0
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "overlap": {
+    "text": "충돌 순간 시간을 느리게 하고 충돌 순간 화면을 흔들어",
+    "source": "after.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        30,
+        35,
+        0
+      ],
+      [
+        30,
+        42,
+        1
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "repeat": {
+    "text": "충돌 순간 화면을 흔들고 충돌 순간 화면을 흔들어",
+    "source": "after.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        30,
+        35,
+        0
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "branch": {
+    "text": "충돌 순간 화면을 흔들고 충돌하지 않으면 화면을 흔들어",
+    "source": "before.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        29,
+        34,
+        0
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "forbid": {
+    "text": "충돌 직전에 시간을 느리게 하고 충돌 순간 화면을 흔들지 마",
+    "source": "after.mp4",
+    "status": "forbid"
+  },
+  "clash": {
+    "text": "충돌 순간 화면을 흔들고 충돌 직후에 화면을 흔들어",
+    "source": "after.mp4",
+    "status": "overlap_conflict"
+  },
+  "reset": {
+    "text": "충돌 직전에 시간을 느리게 하고, 충돌 순간 화면을 흔들고, 이후에는 원래 속도로 돌아와., 충돌 순간 시간을 느리게 해",
+    "source": "after.mp4",
+    "status": "reset_conflict"
+  },
+  "unsupported": {
+    "text": "충돌 순간 화면을 흔들고 소리를 없애 줘",
+    "source": "after.mp4",
+    "status": "unparsed"
+  },
+  "absent": {
+    "text": "충돌 직전에 시간을 느리게 하고, 충돌 순간 화면을 흔들고, 이후에는 원래 속도로 돌아와.",
+    "source": "before.mp4",
+    "status": "condition_false"
+  },
+  "orphan": {
+    "text": "충돌 순간 화면을 흔들고 이후에는 원래 속도로 돌아와",
+    "source": "after.mp4",
+    "status": "unbound_reset"
+  }
+}

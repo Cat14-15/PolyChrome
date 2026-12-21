@@ -1,0 +1,21 @@
+﻿text,label
+지금 폴더에 어떤게 만들어져있어?,0
+이 프로젝트에 스크립트가 뭐가 있어?,0
+Player 스크립트는 뭘 하는 거야?,0
+씬에 오브젝트가 몇 개 있어?,0
+코루틴이 뭐야?,0
+Rigidbody와 CharacterController 차이 설명해줘,0
+폴더 구조 알려줘,0
+EnemyAI는 어디서 체력을 깎아?,0
+왜 적이 플레이어를 못 찾는지 설명해줘,0
+What is in this folder?,0
+적이 너무 빨리 공격해서 체력이 바로 0이 돼,1
+적 공격이 매 프레임 들어가요. 고쳐주세요,1
+NullReferenceException이 떠요,1
+Player 태그를 Player로 바꿔줘,1
+체력 회복 아이템을 추가해줘,1
+점프가 안 돼요,1
+이 버그 수정해줘,1
+일시정지 메뉴를 만들어줘,1
+fix the bug in EnemyAI,1
+코인을 먹어도 점수가 안 올라요,1

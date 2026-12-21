@@ -1,0 +1,3 @@
+// motion.test.js 가 Electron 으로 띄우는 짧은 시험 앱: 원본 영상을 받아 장면 엔진으로 렌더링하고 검수 결과를 한 줄로 낸다
+const { app } = require('electron'); const path = require('path'); app.setPath('userData', path.join(process.env.MT_TMP, 'ud')); app.on('window-all-closed', () => {});
+app.whenReady().then(async () => { try { const m = require('../motion'); const r = await m.render({ file: process.env.MT_SRC, segs: JSON.parse(process.env.MT_SEGS), tmpDir: path.join(process.env.MT_TMP, 'w'), aspect: process.env.MT_ASPECT, bpm: 0, hook: '시험', end: { title: '끝', sub: '안녕' }, style: '기본', log: () => {} }); console.log('OUT ' + JSON.stringify({ file: r.file, seconds: r.seconds, segs: r.segs, overflow: r.overflow, q: await m.inspect(r.file) })); } catch (e) { console.log('FAIL ' + e.stack); } app.exit(0); });

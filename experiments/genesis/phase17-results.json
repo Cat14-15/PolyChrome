@@ -1,0 +1,674 @@
+{
+  "base_bytes": 1284,
+  "small_bytes": 172,
+  "runs": [
+    {
+      "seed": 1711,
+      "case": 0,
+      "positives": 957,
+      "n": 2048,
+      "cut": 5.471755027770996,
+      "metrics": {
+        "mean": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 1,
+          "rechecked": 0,
+          "us1": 13.461,
+          "us128": 1.688
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 22.49,
+          "us128": 14.44
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 30.158,
+          "us128": 1.706
+        },
+        "early": {
+          "miss": 3,
+          "false": 8,
+          "disagree": 11,
+          "rechecked": 0,
+          "us1": 29.281,
+          "us128": 0.546
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 52.015,
+          "us128": 3.414
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 113,
+          "us1": 44.419,
+          "us128": 1.247
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 174,
+          "us1": 53.286,
+          "us128": 1.638
+        }
+      }
+    },
+    {
+      "seed": 1711,
+      "case": 1,
+      "positives": 1016,
+      "n": 2048,
+      "cut": 5.471755027770996,
+      "metrics": {
+        "mean": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 15.48,
+          "us128": 1.198
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 20.868,
+          "us128": 13.322
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 24.019,
+          "us128": 1.655
+        },
+        "early": {
+          "miss": 6,
+          "false": 8,
+          "disagree": 14,
+          "rechecked": 0,
+          "us1": 25.028,
+          "us128": 0.401
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 39.72,
+          "us128": 2.302
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 145,
+          "us1": 41.909,
+          "us128": 1.794
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 151,
+          "us1": 65.389,
+          "us128": 2.067
+        }
+      }
+    },
+    {
+      "seed": 1711,
+      "case": 2,
+      "positives": 1002,
+      "n": 2048,
+      "cut": 5.471755027770996,
+      "metrics": {
+        "mean": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 1,
+          "rechecked": 0,
+          "us1": 15.271,
+          "us128": 2.005
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 20.336,
+          "us128": 12.509
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 33.555,
+          "us128": 2.287
+        },
+        "early": {
+          "miss": 3,
+          "false": 8,
+          "disagree": 11,
+          "rechecked": 0,
+          "us1": 32.691,
+          "us128": 0.3
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 52.464,
+          "us128": 2.185
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 2,
+          "disagree": 2,
+          "rechecked": 124,
+          "us1": 40.439,
+          "us128": 1.325
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 197,
+          "us1": 66.647,
+          "us128": 2.156
+        }
+      }
+    },
+    {
+      "seed": 1711,
+      "case": 3,
+      "positives": 1019,
+      "n": 2048,
+      "cut": 5.471755027770996,
+      "metrics": {
+        "mean": {
+          "miss": 25,
+          "false": 0,
+          "disagree": 25,
+          "rechecked": 0,
+          "us1": 11.699,
+          "us128": 1.175
+        },
+        "dense": {
+          "miss": 6,
+          "false": 0,
+          "disagree": 6,
+          "rechecked": 0,
+          "us1": 18.692,
+          "us128": 14.015
+        },
+        "pooled": {
+          "miss": 6,
+          "false": 0,
+          "disagree": 6,
+          "rechecked": 0,
+          "us1": 24.721,
+          "us128": 1.613
+        },
+        "early": {
+          "miss": 325,
+          "false": 0,
+          "disagree": 325,
+          "rechecked": 0,
+          "us1": 29.39,
+          "us128": 0.446
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0,
+          "us1": 50.604,
+          "us128": 3.111
+        },
+        "adaptive": {
+          "miss": 31,
+          "false": 0,
+          "disagree": 31,
+          "rechecked": 758,
+          "us1": 61.406,
+          "us128": 1.588
+        },
+        "cross": {
+          "miss": 8,
+          "false": 0,
+          "disagree": 8,
+          "rechecked": 789,
+          "us1": 88.069,
+          "us128": 1.916
+        }
+      }
+    },
+    {
+      "seed": 1712,
+      "case": 0,
+      "positives": 1034,
+      "n": 2048,
+      "cut": 2.8996658325195312,
+      "metrics": {
+        "mean": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 2,
+          "false": 8,
+          "disagree": 10,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 2,
+          "disagree": 2,
+          "rechecked": 39
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 110
+        }
+      }
+    },
+    {
+      "seed": 1712,
+      "case": 1,
+      "positives": 1050,
+      "n": 2048,
+      "cut": 2.8996658325195312,
+      "metrics": {
+        "mean": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 10,
+          "false": 7,
+          "disagree": 17,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 2,
+          "disagree": 2,
+          "rechecked": 62
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 70
+        }
+      }
+    },
+    {
+      "seed": 1712,
+      "case": 2,
+      "positives": 1002,
+      "n": 2048,
+      "cut": 2.8996658325195312,
+      "metrics": {
+        "mean": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 1,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 4,
+          "false": 5,
+          "disagree": 9,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 2,
+          "disagree": 2,
+          "rechecked": 43
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 109
+        }
+      }
+    },
+    {
+      "seed": 1712,
+      "case": 3,
+      "positives": 1002,
+      "n": 2048,
+      "cut": 2.8996658325195312,
+      "metrics": {
+        "mean": {
+          "miss": 17,
+          "false": 0,
+          "disagree": 17,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 2,
+          "false": 0,
+          "disagree": 2,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 2,
+          "false": 0,
+          "disagree": 2,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 333,
+          "false": 0,
+          "disagree": 333,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 82,
+          "false": 0,
+          "disagree": 82,
+          "rechecked": 544
+        },
+        "cross": {
+          "miss": 14,
+          "false": 0,
+          "disagree": 14,
+          "rechecked": 625
+        }
+      }
+    },
+    {
+      "seed": 1713,
+      "case": 0,
+      "positives": 1015,
+      "n": 2048,
+      "cut": 5.336745738983154,
+      "metrics": {
+        "mean": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 7,
+          "false": 7,
+          "disagree": 14,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 1,
+          "disagree": 1,
+          "rechecked": 123
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 180
+        }
+      }
+    },
+    {
+      "seed": 1713,
+      "case": 1,
+      "positives": 1030,
+      "n": 2048,
+      "cut": 5.336745738983154,
+      "metrics": {
+        "mean": {
+          "miss": 4,
+          "false": 0,
+          "disagree": 5,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 2,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 2,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 7,
+          "false": 4,
+          "disagree": 10,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 1,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 1,
+          "false": 1,
+          "disagree": 1,
+          "rechecked": 157
+        },
+        "cross": {
+          "miss": 0,
+          "false": 1,
+          "disagree": 0,
+          "rechecked": 159
+        }
+      }
+    },
+    {
+      "seed": 1713,
+      "case": 2,
+      "positives": 1027,
+      "n": 2048,
+      "cut": 5.336745738983154,
+      "metrics": {
+        "mean": {
+          "miss": 3,
+          "false": 0,
+          "disagree": 3,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 2,
+          "false": 6,
+          "disagree": 8,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 134
+        },
+        "cross": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 181
+        }
+      }
+    },
+    {
+      "seed": 1713,
+      "case": 3,
+      "positives": 1054,
+      "n": 2048,
+      "cut": 5.336745738983154,
+      "metrics": {
+        "mean": {
+          "miss": 25,
+          "false": 0,
+          "disagree": 25,
+          "rechecked": 0
+        },
+        "dense": {
+          "miss": 5,
+          "false": 0,
+          "disagree": 5,
+          "rechecked": 0
+        },
+        "pooled": {
+          "miss": 5,
+          "false": 0,
+          "disagree": 5,
+          "rechecked": 0
+        },
+        "early": {
+          "miss": 338,
+          "false": 0,
+          "disagree": 338,
+          "rechecked": 0
+        },
+        "full": {
+          "miss": 0,
+          "false": 0,
+          "disagree": 0,
+          "rechecked": 0
+        },
+        "adaptive": {
+          "miss": 13,
+          "false": 0,
+          "disagree": 13,
+          "rechecked": 830
+        },
+        "cross": {
+          "miss": 1,
+          "false": 0,
+          "disagree": 1,
+          "rechecked": 854
+        }
+      }
+    }
+  ]
+}

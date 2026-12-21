@@ -1,0 +1,19 @@
+{
+  "radius": 12.0,
+  "prior_routes": 4,
+  "new_routes": 5,
+  "ratio": -0.5,
+  "status": "committed",
+  "rejected": [
+    "insufficient",
+    "inconsistent",
+    "regression"
+  ],
+  "replay": 24,
+  "prior_unknown": 5,
+  "new_test_max_errors": [
+    0.5,
+    0.5
+  ],
+  "bytes": 411
+}

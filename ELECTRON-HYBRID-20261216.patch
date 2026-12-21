@@ -1,0 +1,481 @@
+diff --git a/app/main.js b/app/main.js
+index 727c391..2017a45 100644
+--- a/app/main.js
++++ b/app/main.js
+@@ -2,6 +2,8 @@ const { app, BrowserWindow, ipcMain, dialog, Menu, nativeTheme, shell } = requir
+ const { spawn, execFile } = require('child_process');
+ const fs = require('fs');
+ const path = require('path');
++const scanCore = require('./core.cjs');
++app.on('before-quit', scanCore.close);
+ const { HEADS, ROOT, COMPANY, COMPANY_FULL, COMPANY_Q } = require('./heads');
+ const { prepareContext } = require('./clm');
+ const { runAmber, POLICY: AMBER_POLICY } = require('./amber');
+@@ -275,19 +277,7 @@ function otherServers() {
+     return out.split(/\r?\n/).map((l) => [...l.matchAll(/"([^"]*)"/g)].map((m) => m[1])).filter((c) => c.length > 4 && Number(c[1]) !== mine).map((c) => ({ pid: Number(c[1]), gb: (parseInt(c[4].replace(/[^0-9]/g, ''), 10) || 0) / 1048576 }));
+   } catch { return []; }
+ }
+-async function ensureModel(head, opts = {}, _tried = false) {
+-  const head0 = head;
+-  const fb = await deviceFallback(head); head = fb.head;
+-  if (fb.mode === 'cpu') opts = { ...opts, ncmoe: 0 };
+-  const key = headKey(head, opts) + '|' + fb.mode;
+-  if (server && server.key === key && server.proc.exitCode === null) return { swapped: false, seconds: 0 };
+-  if (!fs.existsSync(head.file)) throw new Error(`모델 파일이 없습니다: ${head.file}`);
+-  const t0 = Date.now();
+-  // 장치 안내는 본문에 붙이지 않고 상태 칸 툴팁(note)으로만
+-  const fbNote = fb.mode === 'igpu' ? '내장 그래픽으로 실행' : fb.mode === 'cpu' ? 'CPU로 실행' : '';
+-  send('status', { state: 'loading', head: head.uiId || head.id, text: head.tier === '35B' ? '35B 모델 불러오는 중…' : `${head.short} 불러오는 중…`, ...(fbNote ? { note: fbNote } : {}) });
+-  if (fb.mode !== 'gpu') log(`device fallback: ${fb.mode} ${fb.gpuName || ''}`);
+-  await killServer();
++async function startModelServer(head, opts, fb, key) {
+   if (gpuDevice === undefined) gpuDevice = await probeDevice();
+   const args = ['-m', head.file, '--host', '127.0.0.1', '--port', String(PORT), '-c', String(opts.ctx || CTX),
+     '-ngl', head.gpuLayers || 'all', '--fit', 'off', '--no-webui', '--reasoning', 'off'];
+@@ -310,30 +300,67 @@ async function ensureModel(head, opts = {}, _tried = false) {
+   if (head.device) args.push('--device', head.device); else if (gpuDevice) args.push('--device', gpuDevice);
+   fs.mkdirSync(LOG_DIR, { recursive: true });
+   const out = fs.openSync(path.join(LOG_DIR, 'llama-server.log'), 'a');
+-  const proc = spawn(head.server || SERVER, args, { cwd: ROOT, stdio: ['ignore', out, out], windowsHide: true });
+-  server = { file: head.file, key, proc, mode: fb.mode };
++  let proc;
++  try { proc = spawn(head.server || SERVER, args, { cwd: ROOT, stdio: ['ignore', out, out], windowsHide: true }); }
++  finally { fs.closeSync(out); }
++  server = { file: head.file, key, proc, ready: false, mode: fb.mode };
+   log(`spawn ${head.id} ${args.join(' ')}`);
++}
++
++let pendingModel = null;
++async function ensureModel(head, opts = {}) {
++  const key = headKey(head, opts) + '|' + head.server + '|' + head.device;
++  while (pendingModel) {
++    const active = pendingModel;
++    if (active.key === key) return active.promise;
++    try { await active.promise; } catch { /* 다른 모델의 실패는 전파하지 않는다 */ }
++  }
++  const promise = loadModel(head, opts);
++  pendingModel = { key, promise };
++  try { return await promise; } finally { pendingModel = null; }
++}
++
++async function loadModel(head, opts, _tried = false) {
++  const head0 = head;
++  const fb = await deviceFallback(head); head = fb.head;
++  if (fb.mode === 'cpu') opts = { ...opts, ncmoe: 0 };
++  const key = headKey(head, opts) + '|' + fb.mode;
++  const reuse = server && server.key === key && server.proc.exitCode === null;
++  if (reuse && server.ready) return { swapped: false, seconds: 0 };
++  if (!fs.existsSync(head.file)) throw new Error(`모델 파일이 없습니다: ${head.file}`);
++  const t0 = Date.now();
++  // 장치 안내는 본문에 붙이지 않고 상태 칸 툴팁(note)으로만
++  const fbNote = fb.mode === 'igpu' ? '내장 그래픽으로 실행' : fb.mode === 'cpu' ? 'CPU로 실행' : '';
++  send('status', { state: 'loading', head: head.uiId || head.id, text: head.tier === '35B' ? '35B 모델 불러오는 중…' : `${head.short} 불러오는 중…`, ...(fbNote ? { note: fbNote } : {}) });
++  if (fb.mode !== 'gpu') log(`device fallback: ${fb.mode} ${fb.gpuName || ''}`);
++  if (!reuse) {
++    await killServer();
++    await startModelServer(head, opts, fb, key);
++  }
++  const proc = server.proc;
+   const deadline = Date.now() + 180000;
+   for (;;) {
++    if (server?.proc !== proc) throw Object.assign(new Error('중단'), { name: 'AbortError' });
+     if (proc.exitCode !== null) { server = null;
+       // 12-07 기록 끝부분을 보고 흔한 원인을 사람 말로: 그래픽카드가 안 보임(절전·Eco 모드·드라이버) / 메모리 부족
+       let tail = ''; try { const f = path.join(LOG_DIR, 'llama-server.log'); const st = fs.statSync(f); const fd = fs.openSync(f, 'r'); const len = Math.min(st.size, 8000); const b = Buffer.alloc(len); fs.readSync(fd, b, 0, len, st.size - len); fs.closeSync(fd); tail = b.toString('utf8'); } catch { /* 없음 */ }
+       // 12-08 메모리 부족이거나 이유 모를 종료면 4초 뒤 한 번 더 시도한다(다른 서버가 막 닫히는 중일 수 있다). 그래도 안 되면 떠 있는 다른 서버를 알려 준다.
+       const oom = /out of memory|failed to allocate|cudaMalloc failed/i.test(tail), noGpu = /no CUDA-capable device|invalid device: CUDA|failed to initialize CUDA/i.test(tail);
+-      if (!noGpu && !_tried) { log(`llama-server 종료(코드 ${proc.exitCode}), 4초 뒤 한 번 더 시도`); send('status', { state: 'loading', head: head.uiId || head.id, text: '모델을 다시 불러오는 중…' }); await sleep(4000); return ensureModel(head0, opts, true); }
++      if (!noGpu && !_tried) { log(`llama-server 종료(코드 ${proc.exitCode}), 4초 뒤 한 번 더 시도`); send('status', { state: 'loading', head: head.uiId || head.id, text: '모델을 다시 불러오는 중…' }); await sleep(4000); return loadModel(head0, opts, true); }
+       const oth = otherServers(); const othNote = oth.length ? ` 지금 다른 모델 서버(llama-server)가 ${oth.length}개 더 떠 있습니다(${oth.map((o) => 'PID ' + o.pid + ' ' + o.gb.toFixed(1) + 'GB').join(', ')}). 필요 없다면 닫은 뒤 다시 시도해 주세요.` : '';
+       if (/no CUDA-capable device|invalid device: CUDA|failed to initialize CUDA/i.test(tail)) throw new Error('그래픽카드(NVIDIA)를 찾지 못했습니다. 충전기를 연결하고, 노트북의 GPU 모드가 절전(Eco)이 아닌지 확인하거나 컴퓨터를 다시 시작해 주세요.');
+       if (/out of memory|failed to allocate|cudaMalloc failed/i.test(tail)) throw new Error('그래픽카드 메모리가 부족해 모델을 올리지 못했습니다. 다른 큰 프로그램(게임·Unity 등)을 닫고 다시 시도해 주세요.' + othNote);
+       throw new Error(`llama-server가 종료되었습니다 (코드 ${proc.exitCode}). logs/app/llama-server.log 확인.` + othNote); }
+     try {
+       const r = await fetch(`${BASE}/health`);
+-      if (r.ok) break;
++      if (r.ok && server?.proc === proc && proc.exitCode === null) break;
+     } catch { /* not up yet */ }
+     if (Date.now() > deadline) { await killServer(); throw new Error('모델 로딩 시간 초과'); }
+     if (abortRequestedAt >= t0) { const ae = new Error('중단'); ae.name = 'AbortError'; throw ae; } // 불러오는 중에 중지를 누르면 기다리지 않고 멈춘다(서버는 계속 떠서 다음에 바로 쓴다)
+     await sleep(300);
+   }
+   const seconds = (Date.now() - t0) / 1000;
++  server.ready = true;
+   log(`ready ${head.id} ${seconds.toFixed(2)}s`);
+   send('status', { state: 'ready', head: head.uiId || head.id, text: `${head.short} 준비됨 (${seconds.toFixed(1)}초)`, seconds });
+   return { swapped: true, seconds };
+@@ -359,6 +386,7 @@ async function startRouter(silent) {
+   fs.mkdirSync(LOG_DIR, { recursive: true });
+   const out = fs.openSync(path.join(LOG_DIR, 'router.log'), 'a');
+   const proc = spawn(SERVER, args, { cwd: ROOT, stdio: ['ignore', out, out], windowsHide: true });
++  fs.closeSync(out);
+   router = { proc };
+   log(`spawn router ${args.join(' ')}`);
+   const deadline = Date.now() + 120000;
+@@ -397,11 +425,24 @@ function rulesFor(folder) {
+   return null;
+ }
+ // 12-06 @파일·파일 트리용 목록(프로젝트 폴더 안, 빌드 폴더 제외)
+-function listProjectFiles(folder, max = 3000) {
+-  const out = []; const SK = new Set([...SKIP, 'Build', 'Builds', 'Binaries', 'Intermediate', 'Saved', 'DerivedDataCache']);
+-  const go = (d, depth) => { if (depth > 8 || out.length >= max) return; let es = []; try { es = fs.readdirSync(d, { withFileTypes: true }); } catch { return; }
+-    for (const e of es) { if (SK.has(e.name) || e.name.startsWith('.') || e.name.endsWith('.meta')) continue; const f = path.join(d, e.name); if (e.isDirectory()) go(f, depth + 1); else out.push(path.relative(folder, f).split(path.sep).join('/')); if (out.length >= max) return; } };
+-  go(folder, 0); return out;
++async function listProjectFiles(folder, max = 3000) {
++  const out = [];
++  const skip = new Set([...SKIP, 'Build', 'Builds', 'Binaries', 'Intermediate', 'Saved', 'DerivedDataCache']);
++  async function visit(dir, prefix, depth) {
++    if (depth > 8 || out.length >= max) return;
++    let entries;
++    try { entries = await fs.promises.readdir(dir, { withFileTypes: true }); }
++    catch { return; }
++    for (const entry of entries) {
++      const name = entry.name;
++      if (skip.has(name) || name.startsWith('.') || name.endsWith('.meta')) continue;
++      if (entry.isDirectory()) await visit(path.join(dir, name), prefix + name + '/', depth + 1);
++      else out.push(prefix + name);
++      if (out.length >= max) return;
++    }
++  }
++  await visit(folder, '', 0);
++  return out;
+ }
+ function insideFolder(folder, rel) { const f = path.resolve(folder, String(rel)); return f.startsWith(path.resolve(folder) + path.sep) ? f : null; }
+ 
+@@ -809,12 +850,12 @@ async function judgeImageEdit(lastUser, hasFolder) {
+ }
+ // 12-14 "화면 좀 봐줘" 같은 말을 문장 틀이 아니라 뜻으로: 화면 낱말이 있는 짧은 말만 모델이 \"지금 이 컴퓨터 화면을 보고 답해 달라\"인지 가른다.
+ // 12-15 화면 녹화·캡처를 해 달라는 말인지 모델이 뜻으로 가른다(낱말이 나와도 "녹화하는 법 알려줘" 같은 질문은 OTHER).
+-async function screenModel(instruction, data, opt = {}) {
++async function screenModel(instruction, data, opt = {}, model = HEADS.violet) {
+   const signal = aborter.signal;
+-  await ensureModel(HEADS.violet, optsFor(HEADS.violet));
++  await ensureModel(model, optsFor(model));
+   const messages = [{role:'system',content:instruction},{role:'user',content:JSON.stringify(data)}];
+   const r = await fetch(BASE + '/v1/chat/completions', {method:'POST',signal,headers:{'Content-Type':'application/json'},
+-    body:JSON.stringify({messages,max_tokens:opt.max_tokens||300,temperature:opt.temperature??0,response_format:{type:'json_object'},chat_template_kwargs:{enable_thinking:false,reasoning_effort:'off'}})});
++    body:JSON.stringify({messages,max_tokens:opt.max_tokens||300,temperature:opt.temperature??0,response_format:opt.format || {type:'json_object'},chat_template_kwargs:{enable_thinking:false,reasoning_effort:'off'}})});
+   if(!r.ok) throw Error('화면 작업 계획을 불러오지 못했어요.');
+   const raw = (await r.json()).choices?.[0]?.message?.content;
+   try { return JSON.parse(raw) || {}; } catch { return {}; }
+@@ -1725,7 +1766,17 @@ async function handleChat({ lastVideo, compoundStep, pdfPaths = [], headId, mess
+     if (!(global.__screenrec && !images?.length && screenAgent.candidate(question))) screenAgent.clearPending(); // 보류된 시연 영상은 바로 다음 말에서만 이어 받는다
+     if (global.__screenrec && !images?.length && screenAgent.candidate(question)) {
+       status('화면 작업 요청을 확인하는 중');
+-      const result = await screenAgent.run({question,model:screenModel,approve,signal,rec:global.__screenrec,outDir,log,status,appWin:()=>win});
++      const classify = head === HEADS.quartz ? async (instruction, data) => {
++        try {
++          const format = { type:'json_schema', json_schema:{name:'screen_intent', schema:{
++            type:'object', properties:{action:{type:'string',enum:['OTHER','CHECK']}}, required:['action'], additionalProperties:false
++          }}};
++          const plan = await screenModel('화면 캡처, 녹화, 시연 영상 제작, PC 조작을 직접 요청하면 CHECK, 그 외 일반 질문은 OTHER. JSON으로 답하세요.', data, {format,max_tokens:32}, HEADS.quartz);
++          if (plan.action === 'OTHER') return plan;
++        } catch (err) { signal.throwIfAborted(); }
++        return screenModel(instruction, data);
++      } : screenModel;
++      const result = await screenAgent.run({question,model:screenModel,classify,approve,signal,rec:global.__screenrec,outDir,log,status,appWin:()=>win});
+       signal.throwIfAborted();
+       if (result) {
+         if (result.video && result.video.file && musicReady() && await judgeMusicMix(question)) { log('video + music in one request'); send('delta',{text:result.text+'\n\n'}); return await composeWithMusic({ lastUser: question, videoFile: result.video.file, messages, started, baseText: result.text, src0: result.video }); }
+@@ -2579,7 +2630,10 @@ AI: ${a}
+       await shell.openPath(f); return { ok: true, file: path.basename(f), created: !have };
+     } catch (e) { return { error: e.message }; }
+   });
+-  ipcMain.handle('files:list', (_e, folder) => { try { return folder && fs.statSync(String(folder)).isDirectory() ? listProjectFiles(String(folder)) : []; } catch { return []; } });
++  ipcMain.handle('files:list', async (_e, folder) => {
++    try { return folder ? await scanCore.list(String(folder), listProjectFiles, log) : []; }
++    catch { return []; }
++  });
+   ipcMain.handle('file:read', (_e, folder, rel) => {
+     try { const f = insideFolder(String(folder), rel); if (!f) return { error: '프로젝트 밖의 파일입니다.' }; const st = fs.statSync(f); if (st.size > 400 * 1024) return { error: '파일이 너무 큽니다.' };
+       const t = fs.readFileSync(f, 'utf8'); if (t.includes('\u0000')) return { error: '텍스트 파일이 아닙니다.' }; return { text: t }; } catch (e) { return { error: e.message }; }
+diff --git a/app/mcp/client.js b/app/mcp/client.js
+index 3c95da0..ef0f8b2 100644
+--- a/app/mcp/client.js
++++ b/app/mcp/client.js
+@@ -62,7 +62,18 @@ function createClient({ name, command, args = [], env = {}, cwd, log = () => {},
+     return { text: text || (r.structuredContent ? JSON.stringify(r.structuredContent) : ''), isError: !!r.isError };
+   }
+   function stop() {
+-    if (proc && proc.exitCode === null) { const pid = proc.pid; execFile('taskkill', ['/pid', String(pid), '/T', '/F'], { windowsHide: true }, () => {}); log(`mcp ${name} stop pid=${pid}`); }
++    if (proc?.stdin?.writable) {
++      proc.stdin.once('error', () => {});
++      proc.stdin.end();
++    }
++    if (proc?.pid && proc.exitCode === null) {
++      const child = proc;
++      const timer = setTimeout(() => {
++        if (child.exitCode === null && !child.signalCode)
++          execFile('taskkill', ['/pid', String(child.pid), '/T', '/F'], { windowsHide:true, timeout:3000 }, () => {});
++      }, 500);
++      child.once('exit', () => clearTimeout(timer));
++    }
+     proc = null; ready = null;
+   }
+   return { info, start, call, stop, running: () => !!(proc && proc.exitCode === null) };
+diff --git a/app/rec-preload.js b/app/rec-preload.js
+index 2fb1de6..165796f 100644
+--- a/app/rec-preload.js
++++ b/app/rec-preload.js
+@@ -1,7 +1,7 @@
+ 'use strict';
+ const { contextBridge, ipcRenderer } = require('electron');
+ contextBridge.exposeInMainWorld('polyRec', {
+-  chunk: (ab) => ipcRenderer.send('rec:chunk', ab),
++  chunk: (ab) => ipcRenderer.invoke('rec:chunk', ab),
+   end: () => ipcRenderer.invoke('rec:end'),
+   error: (m) => ipcRenderer.invoke('rec:error', m),
+   onStop: (cb) => ipcRenderer.on('rec:stop', () => cb()),
+diff --git a/app/renderer/app.js b/app/renderer/app.js
+index 921e436..552f7d4 100644
+--- a/app/renderer/app.js
++++ b/app/renderer/app.js
+@@ -1097,8 +1097,17 @@
+     else if (m.role === 'assistant' && m.meta && m.meta.model3d && (m.meta.model3d.png || m.meta.model3d.glb)) {
+       body.innerHTML = renderMarkdown(String(m.content || '').replace(/\n*파일:\s*.+$/m, ''));
+       const box = document.createElement('div'); box.className = 'vid-box'; body.appendChild(box);
+-      (async () => { try { const g = m.meta.model3d.glb && window.GlbView ? await window.poly.modelRead(m.meta.model3d.glb) : null; if (g && g.bytes) { const gvw = window.GlbView.create(box, g.bytes.buffer ? g.bytes.buffer.slice(g.bytes.byteOffset, g.bytes.byteOffset + g.bytes.byteLength) : g.bytes); if (box._set) box._set(gvw); return; } } catch (e) { box.textContent = ''; }
+-        const r = await window.poly.modelRead(m.meta.model3d.gif || m.meta.model3d.png); if (!r || !r.bytes) { box.remove(); return; } const im = document.createElement('img'); im.src = URL.createObjectURL(new Blob([r.bytes], { type: m.meta.model3d.gif ? 'image/gif' : 'image/png' })); im.alt = '3D 모델 미리보기'; box.appendChild(im); })();
++      (async () => { try { const g = m.meta.model3d.glb && window.GlbView ? await window.poly.modelRead(m.meta.model3d.glb) : null; if (!box.isConnected) return; if (g && g.bytes) { const gvw = window.GlbView.create(box, g.bytes.buffer ? g.bytes.buffer.slice(g.bytes.byteOffset, g.bytes.byteOffset + g.bytes.byteLength) : g.bytes); if (box._set) box._set(gvw); return; } } catch (e) { box.textContent = ''; }
++        if (!box.isConnected) return;
++        const model = m.meta.model3d;
++        const ok = await bindPreview(model.gif || model.png, box, () => {
++          const im = document.createElement('img');
++          im.alt = '3D 모델 미리보기';
++          box.appendChild(im);
++          return im;
++        }, model.gif ? 'image/gif' : 'image/png');
++        if (!ok) box.remove();
++      })();
+       let gv = null; box._set = (v) => { gv = v; };
+       body.appendChild(moreRow(() => [...(gv ? [{ label: gv.spinning() ? '자동 회전 끄기' : '자동 회전 켜기', run: () => gv.toggleSpin() }, { label: '처음 시점으로', run: () => gv.resetView() }, { sep: true }] : []), { label: '지금 보이는 모습을 PNG 로 저장', run: async () => { if (!gv) return; const buf = await gv.snapshot(); if (!buf) { toast('이미지를 만들지 못했어요'); return; } const o = await window.poly.viewSave(new Uint8Array(buf)); if (o && o.error) toast(o.error); else { toast('PNG 로 저장했어요'); window.poly.showSaved(o.file); } } }, { label: 'Blender 로 열어서 직접 고치기', run: async () => { const o = await window.poly.modelOpenBlender(m.meta.model3d.glb); if (o && o.error) toast(o.error); } }, { label: '저장된 위치 보기', icon: 'folder', run: () => window.poly.showSaved(m.meta.model3d.glb) }]));
+     }
+@@ -1140,9 +1149,9 @@
+     else if (m.role === 'assistant' && m.meta && m.meta.video && m.meta.video.file) {
+       body.innerHTML = renderMarkdown(String(m.content || '').replace(/\n+파일:\s*.+$/m, '')); // 12-15 줄 맨 앞의 "파일:"만 숨긴다(회의 요약 끝의 "녹음 파일: 경로"는 보여 준다)
+       const vf = m.meta.video.file; const box = document.createElement('div'); box.className = 'vid-box'; body.appendChild(box);
+-      (async () => { let u = VIDURL.get(vf); if (!u) { const r = await window.poly.videoRead(vf); if (!r || !r.bytes) { box.remove(); return; } u = URL.createObjectURL(new Blob([r.bytes], { type: r.type })); VIDURL.set(vf, { u, type: r.type }); u = VIDURL.get(vf); }
+-        const el = document.createElement(/^image/.test(u.type) ? 'img' : /^audio/.test(u.type) ? 'audio' : 'video'); el.src = u.u; if (el.tagName !== 'IMG') { el.controls = true; el.preload = 'metadata'; } box.appendChild(el); })();
+-      if (m.meta.music && Array.isArray(m.meta.music.alts)) m.meta.music.alts.forEach((af, ai) => { const ab = document.createElement('div'); ab.className = 'vid-box'; const lb = document.createElement('div'); lb.className = 'muted'; lb.textContent = '후보 ' + (ai + 2); lb.style.cssText = 'font-size:12px;margin:8px 0 2px'; body.appendChild(lb); body.appendChild(ab); (async () => { let u2 = VIDURL.get(af); if (!u2) { const r2 = await window.poly.videoRead(af); if (!r2 || !r2.bytes) { ab.remove(); lb.remove(); return; } VIDURL.set(af, { u: URL.createObjectURL(new Blob([r2.bytes], { type: r2.type })), type: r2.type }); u2 = VIDURL.get(af); } const e2 = document.createElement('audio'); e2.src = u2.u; e2.controls = true; e2.preload = 'metadata'; ab.appendChild(e2); })(); });
++      chatPreview(vf, box);
++
++      if (m.meta.music && Array.isArray(m.meta.music.alts)) m.meta.music.alts.forEach((af, ai) => { const ab = document.createElement('div'); ab.className = 'vid-box'; const lb = document.createElement('div'); lb.className = 'muted'; lb.textContent = '후보 ' + (ai + 2); lb.style.cssText = 'font-size:12px;margin:8px 0 2px'; body.appendChild(lb); body.appendChild(ab); chatPreview(af, ab, lb); });
+       const reelEd = m.meta.video.reel && m.meta.video.raw ? reelEditor(m) : null; if (reelEd) body.appendChild(reelEd);
+       body.appendChild(moreRow(() => [...(reelEd ? [{ label: '구간 편집', run: () => reelEd._toggle() }] : []), { label: '저장된 위치 보기', icon: 'folder', run: () => window.poly.showSaved(m.meta.video.file) }]));
+     }
+@@ -3233,7 +3242,59 @@
+     return true;
+   }
+   // 이전에 만든 그림(meta 없음)도 글에서 읽어 같은 모양으로 보여 준다
+-  const VIDURL = new Map();
++  // Share a Blob only while a chat or Space preview is using it.
++  const mediaEntries = new Map();
++  const mediaObserver = new MutationObserver(records => {
++    if (!records.some(r => Array.prototype.some.call(r.removedNodes, n => n.nodeType === 1))) return;
++    for (const [key, entry] of mediaEntries) {
++      for (const el of entry.users) if (!el.isConnected) entry.users.delete(el);
++      if (entry.users.size || entry.waiting) continue;
++      if (entry.url) URL.revokeObjectURL(entry.url);
++      mediaEntries.delete(key);
++    }
++    if (!mediaEntries.size) mediaObserver.disconnect();
++  });
++
++  async function bindPreview(file, host, makeElement, modelType = '') {
++    const key = modelType + ':' + file;
++    let entry = mediaEntries.get(key);
++    if (!entry) {
++      entry = {users: new Set(), waiting: 0};
++      mediaEntries.set(key, entry);
++      entry.ready = (async () => {
++        const r = await (modelType ? window.poly.modelRead(file) : window.poly.videoRead(file));
++        if (!r?.bytes) return false;
++        entry.type = modelType || r.type;
++        entry.url = URL.createObjectURL(new Blob([r.bytes], {type: entry.type}));
++        return true;
++      })().catch(() => false);
++    }
++    entry.waiting++;
++    try {
++      if (!await entry.ready || !host.isConnected) return false;
++      const el = makeElement(entry.type);
++      el.src = entry.url;
++      entry.users.add(el);
++      if (entry.users.size === 1) mediaObserver.observe(document.body, {childList:true, subtree:true});
++      return true;
++    } finally {
++      entry.waiting--;
++      if (!entry.waiting && !entry.users.size) {
++        if (entry.url) URL.revokeObjectURL(entry.url);
++        mediaEntries.delete(key);
++        if (!mediaEntries.size) mediaObserver.disconnect();
++      }
++    }
++  }
++
++  function chatPreview(file, box, label) {
++    bindPreview(file, box, type => {
++      const el = document.createElement(label ? 'audio' : /^image/.test(type) ? 'img' : /^audio/.test(type) ? 'audio' : 'video');
++      if (el.tagName !== 'IMG') { el.controls = true; el.preload = 'metadata'; }
++      box.appendChild(el);
++      return el;
++    }).then(ok => { if (!ok) { box.remove(); label?.remove(); } });
++  }
+   // 결과물(영상·시안·3D) 아래의 "..." 메뉴: 그림과 같은 모양. 큰 버튼을 늘어놓지 않는다.
+ 
+   // 문서 미리보기: 파일을 만든 명세(JSON)를 같은 배치 규칙으로 화면에 그린다. 실제 파일과 거의 같지만 글꼴이나 줄바꿈은 프로그램마다 조금 다를 수 있다.
+@@ -3617,13 +3678,19 @@
+       fig.appendChild(img);
+     } else if (it.kind === 'cad' || it.kind === 'model') {
+       const img = document.createElement('img'); img.alt = it.name; img.title = '이 대화로 이동해서 돌려 보기'; fig.appendChild(img);
+-      (async () => { try { const r = await window.poly.modelRead(it.file.replace(/\.glb$/i, '.png')); if (r && r.bytes) img.src = URL.createObjectURL(new Blob([r.bytes], { type: 'image/png' })); } catch (_) {} })();
++      bindPreview(it.file.replace(/\.glb$/i, '.png'), img, () => img, 'image/png');
+       img.addEventListener('click', go);
+     } else {
+       const box = document.createElement('div'); box.className = 'sp-media'; fig.appendChild(box);
+       const au = document.createElement(it.kind === 'music' ? 'audio' : 'video'); au.controls = true; au.preload = 'none'; box.appendChild(au);
+       // 12-14 src 가 없는 audio/video 는 재생 단추가 막혀 있어 'play' 로는 불러올 수 없었다. 화면에 보이면 파일을 읽어 연결한다.
+-      const loadMedia = async () => { if (au.src) return; const r = await window.poly.videoRead(it.file).catch(() => null); if (r && r.bytes) au.src = URL.createObjectURL(new Blob([r.bytes], { type: r.type })); else { box.dataset.err = '1'; au.title = '파일을 열 수 없어요(지워졌거나 아직 만드는 중일 수 있어요)'; } };
++      const loadMedia = async () => {
++        if (au.src) return;
++        if (!await bindPreview(it.file, au, () => au)) {
++          box.dataset.err = '1';
++          au.title = '파일을 열 수 없어요(지워졌거나 아직 만드는 중일 수 있어요)';
++        }
++      };
+       if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); loadMedia(); } }, { rootMargin: '200px' }); io.observe(box); } else loadMedia();
+     }
+     const askSp = (t, d, yes, fn) => { if (fig.querySelector('.sp-confirm')) return; const cf = document.createElement('div'); cf.className = 'sp-confirm'; cf.innerHTML = '<div>' + t + '<br><small>' + d + '</small></div><div class="sp-cf-acts"><button type="button" class="sp-cf-no">취소</button><button type="button" class="sp-cf-yes">' + yes + '</button></div>'; fig.appendChild(cf); cf.querySelector('.sp-cf-no').addEventListener('click', () => cf.remove()); cf.querySelector('.sp-cf-yes').addEventListener('click', fn); cf.querySelector('.sp-cf-no').focus(); };
+@@ -4321,10 +4388,23 @@
+   }
+ 
+   // ---- (6) @파일 지정과 / 명령어 ----
+-  const fileCache = new Map(); // folder -> { at, list }
+-  async function filesOf(f) {
+-    const c = fileCache.get(f); if (c && Date.now() - c.at < 30000) return c.list;
+-    const list = await window.poly.listFiles(f); fileCache.set(f, { at: Date.now(), list }); return list;
++  const fileCache = new Map();
++  function filesOf(f) {
++    const hit = fileCache.get(f);
++    if (hit && hit.until > Date.now()) return hit.request;
++    const entry = { until: Infinity };
++    const release = () => {
++      if (fileCache.get(f) === entry) fileCache.delete(f);
++    };
++    entry.request = window.poly.listFiles(f).then(list => {
++      if (fileCache.get(f) === entry) {
++        entry.until = Date.now() + 30000;
++        setTimeout(release, 30000);
++      }
++      return list;
++    }, error => { release(); throw error; });
++    fileCache.set(f, entry);
++    return entry.request;
+   }
+   async function projectFiles() { const f = state.current && state.current.folder; return f ? filesOf(f) : []; }
+   // 12-07 프로젝트에 함께 붙인 폴더들 [{ path, name }]
+@@ -5159,7 +5239,30 @@
+   pop.addEventListener('mousedown', (e) => { const b = e.target.closest('.sg-item'); if (b) { e.preventDefault(); pickPop(Number(b.dataset.i)); } });
+   // 12-07 @ 메뉴(Codex 의 + / @ 메뉴 참고): 묶음 '추가'(이미 있는 기능만) · '플러그인'(켜진 플러그인과 MCP 서버) · 글자를 치면 파일도 함께 거른다.
+   const insertAt = (pos, text) => { const v = els.input.value; els.input.value = v.slice(0, pos) + text + v.slice(pos); const p = pos + text.length; els.input.setSelectionRange(p, p); autosize(); els.input.focus(); els.input.dispatchEvent(new Event('input')); };
+-  const scoreFiles = (list, q) => list.map((f) => { const l = f.toLowerCase(); const b = l.split('/').pop(); const sc = !q ? 1 : b.startsWith(q) ? 3 : b.includes(q) ? 2 : l.includes(q) ? 1 : 0; return [sc, f]; }).filter((x) => x[0] > 0).sort((a, b) => b[0] - a[0] || a[1].length - b[1].length);
++  function scoreFiles(list, q, limit) {
++    // Keep only visible matches, preserving the original order for ties.
++    const best = [];
++    for (const file of list) {
++      let score = 1;
++      if (q) {
++        const lower = file.toLowerCase();
++        if (!lower.includes(q)) continue;
++        const base = lower.lastIndexOf('/') + 1;
++        score = lower.startsWith(q, base) ? 3 : lower.includes(q, base) ? 2 : 1;
++      }
++      let lo = 0, hi = best.length;
++      while (lo < hi) {
++        const mid = (lo + hi) >> 1;
++        const [rank, name] = best[mid];
++        if (rank > score || (rank === score && name.length <= file.length)) lo = mid + 1;
++        else hi = mid;
++      }
++      if (lo >= limit) continue;
++      best.splice(lo, 0, [score, file]);
++      if (best.length > limit) best.pop();
++    }
++    return best;
++  }
+   let atCache = { at: 0, L: null };
+   async function atLists() {
+     if (atCache.L && Date.now() - atCache.at < 3000) return atCache.L;
+@@ -5214,13 +5317,13 @@
+     const fm = /(^|\s)@([^\s@]*)$/.exec(before);
+     if (fm) {
+       const q = fm[2].toLowerCase(); const start = caret - fm[2].length - 1;
+-      const list = await projectFiles();
++      const list = atFileMode || q ? await projectFiles() : [];
+       if (els.input.selectionStart !== caret || els.input.value !== v) return; // 기다리는 사이 글이 바뀜
+-      const scored = scoreFiles(list, q);
+-      if (atFileMode) return showPop(scored.slice(0, 30).map(([, f]) => ({ label: f.split('/').pop(), desc: f, value: f })), { kind: 'file', start, end: caret });
++      const scored = atFileMode || q ? scoreFiles(list, q, atFileMode ? 30 : 8) : [];
++      if (atFileMode) return showPop(scored.map(([, f]) => ({ label: f.split('/').pop(), desc: f, value: f })), { kind: 'file', start, end: caret });
+       const items = await atItems(q);
+       if (els.input.selectionStart !== caret || els.input.value !== v) return;
+-      if (q) scored.slice(0, 8).forEach(([, f]) => items.push({ group: '파일', label: f.split('/').pop(), desc: f, value: f, icon: 'file' }));
++      if (q) scored.forEach(([, f]) => items.push({ group: '파일', label: f.split('/').pop(), desc: f, value: f, icon: 'file' }));
+       return showPop(items, { kind: 'at', start, end: caret });
+     }
+     closePop();
+diff --git a/app/screenAgent.js b/app/screenAgent.js
+index 27c97f3..cc27226 100644
+--- a/app/screenAgent.js
++++ b/app/screenAgent.js
+@@ -61,7 +61,7 @@ async function resume(q,model){
+ const candidate=q=>pendingFresh(q)||(String(q).trim().length>0&&String(q).length<=800); // 12-15 낱말 규칙 없이 모델이 뜻으로 가른다(아니면 OTHER 로 일반 대화)
+ async function run(ctx) {
+   const {question,model,approve,signal,rec}=ctx;
+-  let plan=await resume(question,model) || await model('사용자가 지금 직접 실행을 명확히 요청한 경우만 분류. 방법 질문(예: "소개 영상 어떻게 만들어?"는 OTHER, "소개 영상 만들어줘"는 TOUR), 인용, 설계, 코드 수정, 부정, 일반 대화, 다른 제품 소개 영상은 OTHER. action 필드가 있는 JSON 객체 하나만 출력. 화면 녹화 시작 REC_START, 중지 REC_STOP, 화면 캡처 SHOT, 열린 Windows 앱 직접 조작 DESKTOP. 폴리크롬 자체(우리 앱, 너 자신)의 소개/시연/홍보 영상 제작은 녹화보다 우선 TOUR. 사용자가 말한 길이·분위기·원하는 내용을 모두 읽고 그에 맞게 정한다("1분"이면 seconds 60, 빠르지만 읽히게 원하면 장면을 줄이고 장면당 시간을 넉넉히). TOUR 는 {"action":"TOUR","seconds":30}처럼 사용자가 말한 총 길이(초)만 담는다. 장면과 내용은 나중에 따로 정하므로 여기서 정하지 않는다.',{question});
++  let plan=await resume(question,model) || await (ctx.classify || model)('사용자가 지금 직접 실행을 명확히 요청한 경우만 분류. 방법 질문(예: "소개 영상 어떻게 만들어?"는 OTHER, "소개 영상 만들어줘"는 TOUR), 인용, 설계, 코드 수정, 부정, 일반 대화, 다른 제품 소개 영상은 OTHER. action 필드가 있는 JSON 객체 하나만 출력. 화면 녹화 시작 REC_START, 중지 REC_STOP, 화면 캡처 SHOT, 열린 Windows 앱 직접 조작 DESKTOP. 폴리크롬 자체(우리 앱, 너 자신)의 소개/시연/홍보 영상 제작은 녹화보다 우선 TOUR. 사용자가 말한 길이·분위기·원하는 내용을 모두 읽고 그에 맞게 정한다("1분"이면 seconds 60, 빠르지만 읽히게 원하면 장면을 줄이고 장면당 시간을 넉넉히). TOUR 는 {"action":"TOUR","seconds":30}처럼 사용자가 말한 총 길이(초)만 담는다. 장면과 내용은 나중에 따로 정하므로 여기서 정하지 않는다.',{question});
+   signal.throwIfAborted();
+   const a=plan.action;
+   if(a==='DESKTOP') return desktop(ctx);
+diff --git a/app/screenrec.js b/app/screenrec.js
+index fad52a6..baea17e 100644
+--- a/app/screenrec.js
++++ b/app/screenrec.js
+@@ -144,7 +144,12 @@ function create({ BrowserWindow, ipcMain, session, desktopCapturer, screen, glob
+ 
+   ipcMain.handle('rec:start', (_e, o) => start(o || {}).catch((e) => { REC = null; return { ok: false, error: String(e.message || e).slice(0, 200) }; }));
+   ipcMain.handle('rec:stop', () => stop());
+-  ipcMain.on('rec:chunk', (e, ab) => { if (REC && REC.win && e.sender === REC.win.webContents && ab) { if (!REC.t0) REC.t0 = Date.now(); REC.ws.write(Buffer.from(ab)); } });
++  ipcMain.handle('rec:chunk', (e, ab) => {
++    if (!REC?.win || e.sender !== REC.win.webContents || !ab || REC.writeError) return;
++    if (!REC.t0) REC.t0 = Date.now();
++    // 녹화 창의 큐가 쓰기 완료 후에만 다음 조각을 전송하도록 한다.
++    return new Promise(resolve => REC.ws.write(Buffer.from(ab), () => resolve()));
++  });
+   ipcMain.handle('rec:end', (e) => { if (REC && REC.win && e.sender === REC.win.webContents) return finish(false).then(() => true); return false; });
+   ipcMain.handle('rec:error', async (e, msg) => {
+     if (!REC || e.sender !== REC.win.webContents) return false;
+diff --git a/app/stt.js b/app/stt.js
+index f722845..28c08f5 100644
+--- a/app/stt.js
++++ b/app/stt.js
+@@ -111,14 +111,16 @@ function create({ root, log = () => {} }) {
+     const wav = path.join(os.tmpdir(), 'poly-vid-' + process.pid + '-' + Date.now() + '.wav');
+     const t0 = Date.now();
+     try {
+-      const ex = await run(ff, ['-y', '-i', file, '-vn', '-ac', '1', '-ar', '16000', '-t', String(maxSec), wav], { signal });
++      // 저장할 WAV와 같은 형식·구간에서 음량도 함께 측정한다.
++      const filters = `aformat=sample_fmts=s16:sample_rates=16000:channel_layouts=mono,atrim=duration=${maxSec},volumedetect`;
++      const ex = await run(ff, ['-y', '-i', file, '-vn', '-af', filters, '-t', String(maxSec), wav], { signal });
++      if (signal?.aborted) return { error: '중단했어요' };
+       if (!fs.existsSync(wav) || fs.statSync(wav).size < 3200) {
+         if (/does not contain any stream|matches no streams|Output file is empty/i.test(ex.stderr) || !ex.err) { log('video audio: none'); return { noAudio: true }; }
+         return { error: '영상 소리를 뽑지 못했어요: ' + String(ex.stderr || ex.err.message).split('\n').slice(-3).join(' ').slice(0, 140) };
+       }
+       const secs = (fs.statSync(wav).size - 44) / 32000;
+-      const vd = await run(ff, ['-i', wav, '-af', 'volumedetect', '-f', 'null', '-'], { signal });
+-      const mx = /max_volume:\s*(-?[\d.]+) dB/.exec(vd.stderr); const mean = /mean_volume:\s*(-?[\d.]+) dB/.exec(vd.stderr);
++      const mx = /max_volume:\s*(-?[\d.]+) dB/.exec(ex.stderr); const mean = /mean_volume:\s*(-?[\d.]+) dB/.exec(ex.stderr);
+       if (mx && Number(mx[1]) < -45) { log('video audio: silent max=' + mx[1]); return { silent: true, secs }; }
+       const args = ['-m', MODEL, '-l', 'auto', '-t', String(threads), '-np', '-bs', '1', '-bo', '1', '-sns', '--prompt', PROMPT, '-f', wav];
+       if (secs <= 28) args.push('-ac', String(Math.min(1500, Math.ceil(secs * 50) + 64))); // 짧은 소리는 오디오 창을 줄여 훨씬 빠르게

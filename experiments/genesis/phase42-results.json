@@ -1,0 +1,47 @@
+[
+  {
+    "n": 2,
+    "seen": 102,
+    "entries": 39,
+    "bytes": 985,
+    "correct": 639,
+    "wrong": 0,
+    "held": 0
+  },
+  {
+    "n": 4,
+    "seen": 126,
+    "entries": 47,
+    "bytes": 1173,
+    "correct": 1791,
+    "wrong": 0,
+    "held": 0
+  },
+  {
+    "n": 8,
+    "seen": 174,
+    "entries": 63,
+    "bytes": 1573,
+    "correct": 5631,
+    "wrong": 0,
+    "held": 0
+  },
+  {
+    "n": 16,
+    "seen": 270,
+    "entries": 96,
+    "bytes": 2434,
+    "correct": 19455,
+    "wrong": 0,
+    "held": 0
+  },
+  {
+    "n": 32,
+    "seen": 462,
+    "entries": 160,
+    "bytes": 4158,
+    "correct": 71677,
+    "wrong": 0,
+    "held": 0
+  }
+]

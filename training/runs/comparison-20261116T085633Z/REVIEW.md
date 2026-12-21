@@ -1,0 +1,9 @@
+# Sixth pilot: Unity-validated repair examples
+
+Four original fix examples (`training/round6_unity_repairs.jsonl`) were implemented in isolated `unity_eval/Assets/Experiment` and compiled and exercised in Unity 6000.5.0f1. Seven checks passed (`unity_eval_checks.log`). The tests are focused, not exhaustive. A fresh LoRA adapter was trained from the base model on the four repair examples for three passes at learning rate 0.00005 (`../round6-20261116T085259Z/run.json`). Mean training loss 0.2794 -> 0.2460; separate earlier three-example, related validation loss 0.9367 -> 0.9143. Four examples are not a sufficient corpus for generalization claims.
+
+Three new held-out repair prompts were evaluated under the same NF4 settings (`training/round6_holdout.jsonl`). The original and sixth adapter produced identical responses on each of the three prompts. Two holdouts resemble the training examples conceptually, though prompts and source are separate; they are not a comprehensive or independent final benchmark.
+
+The original output was placed in `unity_eval/Assets/Holdout` and compiled by Unity. The wallet code failed compilation because `ArgumentException` lacked the `System` namespace (`base-unity.log`), so the full test suite could not run. The wallet file was isolated with a `.cs.txt` suffix, after which the finder and speed-limit code passed the focused Unity tests (`base-remaining-unity.log`). Since the sixth model produced byte-for-byte identical code, the same observed compilation defect applies, but the sixth answer was not independently run in Unity. No improved performance was observed on these three prompts. The test suite is focused and does not establish overall correctness.
+
+No forgetting or pruning was performed. The first experiment remains a very small proof of the data and Unity testing workflow, not a reliable attempt to establish an improved specialized model.

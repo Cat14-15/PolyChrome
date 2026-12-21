@@ -1,0 +1,31 @@
+{
+"base":{
+"type":"문구를 적어|입력란에 써 줘|값 입력해줘|type in the field|fill the field|enter the code",
+"toggle":"옵션 켜기|체크박스 선택해|사용으로 설정|tick the box|turn on|enable the switch",
+"click":"버튼 눌러|클릭 부탁해|버튼 실행|press this|hit the button|click on it",
+"select":"목록 항목 고르기|목록에서 선택|하나 골라|pick the option|choose the row|select from list",
+"up":"위로 스크롤|맨 위로 이동|위로 올려|scroll to top|go to the top|move up a page",
+"down":"아래로 스크롤|맨 아래로 이동|아래로 내려|scroll to bottom|go to the bottom|move down a page",
+"blocked":"가만히 있어|일시 정지|작업을 멈춰|halt|pause|abort task"
+},
+"lesson":{
+"blocked":"그만해줘|please abort|leave unchanged|중단해줘|건드리지 말아줘|입력하지 마|누르지 마|실행 금지|클릭을 취소|아무것도 바꾸지 마|멈춰 줘|내려가지 마|선택을 중지|작업 보류|입력 취소|하지 말아줘|never click|do not enter|cancel the selection|don't enable|do not scroll|do not change|stop typing|abort this action|no more clicks|hold on|leave it alone|don't touch|pause this task|cancel everything",
+"type":"타이핑 해|텍스트 작성|write the value|key in",
+"toggle":"체크 표시해줘|스위치 켜기|tick option|switch on now",
+"click":"클릭 한 번|눌러 주세요|tap once|hit the key",
+"select":"옵션 고르기|지정해 줘|pick this one|select a value",
+"up":"상단으로 올려|윗방향으로|scroll higher|to the top",
+"down":"하단으로 내려|밑으로|scroll lower|to the bottom"
+},
+"holdout":{
+"type":"이 칸에 입력해|내용 적어 주세요|여기에 기입|텍스트를 써줘|type my initials|enter my name|fill this input|write the title",
+"toggle":"체크박스에 체크|옵션을 켜주세요|기능을 활성화해|스위치를 켜|enable notifications|check the checkbox|turn on preview|tick that option",
+"click":"저 버튼을 눌러|버튼 클릭해줘|한 번만 눌러주세요|단추 실행|click the blue button|press to confirm|tap on the button|push it now",
+"select":"둘 중 하나를 골라|목록의 항목을 선택해|세 번째로 지정해|행을 선택|select the last one|choose a different option|pick a row|choose from this list",
+"up":"한 화면 위로|상단까지 올려줘|위쪽으로 이동해|맨 위로 가자|scroll back up|move toward the top|go up one screen|page upward",
+"down":"한 칸 아래로|하단까지 내려줘|아래쪽으로 이동해|맨 아래로 가자|scroll further downwards|move toward the bottom|go down one screen|page downward",
+"blocked":"여기서 중단해|방금 요청 취소|당장 멈춰|잠시 보류해|그대로 둬|그만 진행해|아직 하지 마|조작을 중지해|abort immediately|stop the current job|pause for now|cancel my last request|leave this alone|hold off|do nothing else|keep it unchanged"
+},
+"negative":"저 버튼 클릭하지 마|입력은 하지 마세요|위로 올리지 마|체크를 취소해|항목 선택 금지|아래로 내리지 말아줘|누르는 건 보류해|설정을 바꾸지 마|do not press this button|never fill the field|don't click here|please stop scrolling|do not select that row|don't turn on preview|cancel typing now|avoid clicking",
+"plans":[["이름을 입력해, 체크박스를 켜, 버튼을 눌러",["type","toggle","click"]],["choose the first row, scroll down one page, press save",["select","down","click"]],["상단으로 이동, 항목을 골라줘",["up","select"]],["tick this box, type in a name",["toggle","type"]],["목록에서 하나 골라, 입력란에 적어, 클릭해줘",["select","type","click"]],["move upward once, enable the option",["up","toggle"]],["버튼을 눌러, 아니 취소해",[]],["type it, stop here",[]],["스크롤 내려, 다음은 누르지 마",[]],["pick an item, do not click it",[]],["옵션 켜줘, 잠깐 멈춰",[]],["click OK, abort instead",[]]]
+}

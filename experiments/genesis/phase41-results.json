@@ -1,0 +1,57 @@
+[
+  {
+    "n": 2,
+    "commands": 640,
+    "direct": 49841,
+    "rules": 577,
+    "compressed_direct": 3291,
+    "compressed_rules": 318,
+    "compressed_rules_plus_1pct": 346,
+    "compressed_rules_plus_10pct": 521,
+    "compressed_rules_plus_50pct": 1094
+  },
+  {
+    "n": 4,
+    "commands": 1792,
+    "direct": 139553,
+    "rules": 695,
+    "compressed_direct": 8756,
+    "compressed_rules": 338,
+    "compressed_rules_plus_1pct": 412,
+    "compressed_rules_plus_10pct": 865,
+    "compressed_rules_plus_50pct": 2602
+  },
+  {
+    "n": 8,
+    "commands": 5632,
+    "direct": 441665,
+    "rules": 937,
+    "compressed_direct": 26180,
+    "compressed_rules": 379,
+    "compressed_rules_plus_1pct": 593,
+    "compressed_rules_plus_10pct": 1980,
+    "compressed_rules_plus_50pct": 7651
+  },
+  {
+    "n": 16,
+    "commands": 19456,
+    "direct": 1554689,
+    "rules": 1439,
+    "compressed_direct": 100974,
+    "compressed_rules": 461,
+    "compressed_rules_plus_1pct": 1154,
+    "compressed_rules_plus_10pct": 6113,
+    "compressed_rules_plus_50pct": 26032
+  },
+  {
+    "n": 32,
+    "commands": 71680,
+    "direct": 5795713,
+    "rules": 2447,
+    "compressed_direct": 416113,
+    "compressed_rules": 618,
+    "compressed_rules_plus_1pct": 3109,
+    "compressed_rules_plus_10pct": 21289,
+    "compressed_rules_plus_50pct": 92973
+  }
+]

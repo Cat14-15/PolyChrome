@@ -1,0 +1,82 @@
+[
+[
+"Python 3.14 의 template string(t-string)은 f-string 과 뭐가 달라?",
+"(Template|템플릿).{0,12}(객체|object|인스턴스)|string\\.templatelib|str\\s*(이|가)\\s*아니|문자열이\\s*아니|즉시.{0,10}(합치지|문자열로 바꾸지)",
+"개발/Python"
+],
+[
+"Python 에서 lazy import 를 켜는 환경 변수 이름이 뭐야?",
+"PYTHON_LAZY_IMPORTS",
+"개발/Python"
+],
+[
+"JavaScript Set.prototype.union() 은 원본 Set 을 바꿔? 뭘 돌려줘?",
+"(새|new).{0,8}Set|새로운",
+"개발/웹"
+],
+[
+"Promise.withResolvers() 는 뭘 돌려줘?",
+"(promise).{0,40}(resolve).{0,40}(reject)",
+"개발/웹"
+],
+[
+"CSS @scope 규칙에서 scope root 와 scope limit 은 뭐야?",
+"(root|루트).{0,60}(limit|한계|제한|경계)",
+"개발/웹"
+],
+[
+"Iterator.prototype.map() 은 Array.prototype.map() 과 뭐가 달라?",
+"(지연|lazy|게으|요청.{0,6}때|필요.{0,6}때|하나씩|무한)",
+"개발/웹"
+],
+[
+"Go 1.23 에서 사용자 정의 이터레이터를 위해 새로 생긴 표준 패키지 이름은?",
+"\\biter\\b",
+"개발/Go"
+],
+[
+"Go 1.22 에서 for 루프 변수 동작이 어떻게 바뀌었어?",
+"(반복마다|매 반복|각 반복|iteration|새로 만들|새 변수|별도)",
+"개발/Go"
+],
+[
+"Kotlin 에서 context parameters 는 어떻게 선언해? 문법 예시",
+"context\\s*\\(",
+"개발/Kotlin"
+],
+[
+"Swift 에서 throws(StatisticsError) 처럼 에러 타입을 지정하는 문법을 뭐라고 해?",
+"typed throws|타입.{0,6}(지정|명시|있는)",
+"개발/Swift"
+],
+[
+"Vue 의 defineModel() 은 뭘 하는 매크로야? 어느 버전부터?",
+"(v-model|양방향|two-way).*3\\.4|3\\.4.*(v-model|양방향|two-way)",
+"개발/웹"
+],
+[
+"React 의 useActionState 가 돌려주는 값 세 가지는?",
+"isPending",
+"개발/웹"
+],
+[
+"Node.js 의 module.stripTypeScriptTypes 는 뭘 해?",
+"(타입|type).{0,14}(제거|strip|지워|없애|벗기)",
+"개발/웹"
+],
+[
+"Rust 2024 에디션에서 extern 블록은 어떻게 써야 해?",
+"unsafe extern",
+"개발/Rust"
+],
+[
+"URLPattern 인터페이스는 뭘 하는 거야?",
+"(URL|주소).{0,16}(매칭|일치|패턴|맞는|match)",
+"개발/웹"
+],
+[
+"Python 3.15 에서 lazy import 를 선언하는 키워드는?",
+"\\blazy\\b",
+"개발/Python"
+]
+]

@@ -1,0 +1,262 @@
+{
+  "near": [
+    {
+      "expected": 36,
+      "original": null,
+      "model": 36,
+      "geometry": 36,
+      "ms": 116.421,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 29,
+      "geometry": null,
+      "ms": 87.211,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 29,
+      "original": null,
+      "model": 29,
+      "geometry": 29,
+      "ms": 91.043,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 35,
+      "geometry": null,
+      "ms": 86.665,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 31,
+      "original": null,
+      "model": 31,
+      "geometry": 31,
+      "ms": 80.353,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 35,
+      "geometry": null,
+      "ms": 81.079,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 23,
+      "original": null,
+      "model": 23,
+      "geometry": 23,
+      "ms": 110.898,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 28,
+      "geometry": null,
+      "ms": 133.471,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 33,
+      "original": null,
+      "model": 33,
+      "geometry": 33,
+      "ms": 134.68,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 25,
+      "geometry": null,
+      "ms": 88.998,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 31,
+      "original": null,
+      "model": 31,
+      "geometry": 31,
+      "ms": 89.466,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 24,
+      "geometry": null,
+      "ms": 83.59,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 33,
+      "original": null,
+      "model": 33,
+      "geometry": 33,
+      "ms": 89.11,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 26,
+      "geometry": null,
+      "ms": 121.861,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": 36,
+      "geometry": 36,
+      "ms": 98.294,
+      "x_mae": 0.0,
+      "wall_error": 0
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": 29,
+      "geometry": null,
+      "ms": 91.085,
+      "x_mae": 0.0,
+      "wall_error": 0
+    }
+  ],
+  "dim": [
+    {
+      "expected": 35,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 90.062
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 84.795
+    },
+    {
+      "expected": 24,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 94.112
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 85.633
+    },
+    {
+      "expected": 28,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 83.494
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 78.56
+    },
+    {
+      "expected": 31,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 91.771
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 78.49
+    },
+    {
+      "expected": 25,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 81.307
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 85.946
+    },
+    {
+      "expected": 36,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 88.754
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 82.744
+    },
+    {
+      "expected": 24,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 89.62
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 81.865
+    },
+    {
+      "expected": 30,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 81.217
+    },
+    {
+      "expected": null,
+      "original": null,
+      "model": "abstain",
+      "geometry": "abstain",
+      "ms": 83.217
+    }
+  ]
+}

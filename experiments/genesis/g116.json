@@ -1,0 +1,26 @@
+[
+ {
+  "stage": 116,
+  "i": 0,
+  "headId": "chroma",
+  "content": "31+19",
+  "y": "50",
+  "engine": "Chroma 즉시 계산",
+  "ms": 30,
+  "peak": 0,
+  "ok": true,
+  "text": "50"
+ },
+ {
+  "stage": 120,
+  "i": 12,
+  "headId": "chroma",
+  "content": "92-38",
+  "y": "54",
+  "engine": "Chroma 즉시 계산",
+  "ms": 63,
+  "peak": 0,
+  "ok": true,
+  "text": "54"
+ }
+]

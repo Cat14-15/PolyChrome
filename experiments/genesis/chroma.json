@@ -1,0 +1,20 @@
+{
+  "organization":"CELNUA",
+  "ecosystem":"PolyChrome",
+  "orchestrator":"Chroma",
+  "symbols":{"Luma":"luma-symbol.png"},
+  "foundation":[
+    ["Luma","루마","빛","지능의 시작","#F1CC62"],
+    ["Sola","솔라","태양","에너지","#F08C42"],
+    ["Ruva","루바","적색","진화","#DC4358"],
+    ["Aura","아우라","황금빛","확장","#C9A34C"],
+    ["Vera","베라","녹색","성장","#38A873"],
+    ["Cyra","사이라","청록빛","연결","#26B8C9"],
+    ["Azura","아주라","푸른빛","깊이","#4374DF"],
+    ["Viora","비오라","보랏빛","혁신","#925BD5"],
+    ["Rosa","로사","분홍빛","조화","#DF82AC"],
+    ["Alba","알바","백색광","통합","#D7DEE8"],
+    ["Nera","네라","흑색","미지의 가능성","#34343F"]
+  ],
+  "specialists":["Cyan","Crimson","Amber","Quartz","Jade"]
+}

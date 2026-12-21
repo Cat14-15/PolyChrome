@@ -1,0 +1,158 @@
+{
+  "guards": {
+    "changed_in_place": [
+      30,
+      30,
+      "condition_false",
+      30
+    ],
+    "counts": {
+      "language_calls": 3,
+      "language_hits": 15,
+      "visual_calls": 5,
+      "visual_hits": 3
+    }
+  },
+  "runs": [
+    {
+      "mode": "baseline",
+      "ms": {
+        "combined": 1117.73,
+        "reverse": 777.02,
+        "english": 764.93,
+        "overlap": 741.31,
+        "repeat": 752.97,
+        "branch": 743.07,
+        "forbid": 165.67,
+        "clash": 261.57,
+        "reset": 249.98,
+        "unsupported": 169.44,
+        "absent": 250.62,
+        "orphan": 159.17
+      },
+      "total_ms": 6153.48,
+      "counts": {},
+      "retained_frame_bytes": 0
+    },
+    {
+      "mode": "lazy",
+      "ms": {
+        "combined": 1079.8,
+        "reverse": 753.08,
+        "english": 787.16,
+        "overlap": 784.66,
+        "repeat": 773.17,
+        "branch": 778.35,
+        "forbid": 0.63,
+        "clash": 222.07,
+        "reset": 244.96,
+        "unsupported": 0.63,
+        "absent": 263.34,
+        "orphan": 0.51
+      },
+      "total_ms": 5688.36,
+      "counts": {
+        "language_calls": 24,
+        "visual_calls": 9,
+        "verified_exports": 6
+      },
+      "retained_frame_bytes": 0
+    },
+    {
+      "mode": "shared",
+      "ms": {
+        "combined": 1079.74,
+        "reverse": 546.06,
+        "english": 492.33,
+        "overlap": 520.74,
+        "repeat": 504.64,
+        "branch": 1194.24,
+        "forbid": 0.58,
+        "clash": 340.7,
+        "reset": 0.45,
+        "unsupported": 0.47,
+        "absent": 208.87,
+        "orphan": 0.08
+      },
+      "total_ms": 4888.9,
+      "counts": {
+        "language_calls": 9,
+        "visual_calls": 4,
+        "verified_exports": 6,
+        "language_hits": 15,
+        "visual_hits": 5
+      },
+      "retained_frame_bytes": 10368000
+    },
+    {
+      "mode": "shared",
+      "ms": {
+        "combined": 986.67,
+        "reverse": 475.7,
+        "english": 528.39,
+        "overlap": 492.57,
+        "repeat": 520.39,
+        "branch": 772.07,
+        "forbid": 0.43,
+        "clash": 238.48,
+        "reset": 0.62,
+        "unsupported": 0.47,
+        "absent": 239.48,
+        "orphan": 0.07
+      },
+      "total_ms": 4255.34,
+      "counts": {
+        "language_calls": 9,
+        "visual_calls": 4,
+        "verified_exports": 6,
+        "language_hits": 15,
+        "visual_hits": 5
+      },
+      "retained_frame_bytes": 10368000
+    },
+    {
+      "mode": "lazy",
+      "ms": {
+        "combined": 1081.96,
+        "reverse": 757.85,
+        "english": 785.98,
+        "overlap": 730.65,
+        "repeat": 740.45,
+        "branch": 794.63,
+        "forbid": 0.73,
+        "clash": 231.19,
+        "reset": 239.77,
+        "unsupported": 0.64,
+        "absent": 253.0,
+        "orphan": 0.52
+      },
+      "total_ms": 5617.37,
+      "counts": {
+        "language_calls": 24,
+        "visual_calls": 9,
+        "verified_exports": 6
+      },
+      "retained_frame_bytes": 0
+    },
+    {
+      "mode": "baseline",
+      "ms": {
+        "combined": 1021.65,
+        "reverse": 779.78,
+        "english": 756.57,
+        "overlap": 774.82,
+        "repeat": 771.43,
+        "branch": 819.56,
+        "forbid": 148.83,
+        "clash": 233.24,
+        "reset": 243.7,
+        "unsupported": 151.06,
+        "absent": 248.35,
+        "orphan": 154.76
+      },
+      "total_ms": 6103.75,
+      "counts": {},
+      "retained_frame_bytes": 0
+    }
+  ]
+}

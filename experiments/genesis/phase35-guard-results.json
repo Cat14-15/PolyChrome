@@ -1,0 +1,54 @@
+{
+  "newly_rejected": [
+    10,
+    15,
+    19
+  ],
+  "blocked": 7,
+  "supported_phrases": 5,
+  "replayed_control": {
+    "text": "공이 벽에 닿기 전에는 시간을 느리게 해;충돌 순간에 카메라를 흔들어 주세요",
+    "source": "source.mp4",
+    "status": "verified",
+    "ops": [
+      [
+        16,
+        28,
+        1
+      ],
+      [
+        28,
+        33,
+        0
+      ]
+    ],
+    "reset_from": null,
+    "repaired": []
+  },
+  "replay": [
+    "verified",
+    "verified",
+    "verified",
+    "verified",
+    "abstain_conflict",
+    "verified",
+    "uncertain",
+    "uncertain",
+    "verified",
+    "verified",
+    "unsupported_condition",
+    "verified",
+    "forbid",
+    "forbid",
+    "forbid",
+    "unsupported_condition",
+    "uncertain",
+    "forbid",
+    "forbid",
+    "unsupported_condition",
+    "abstain_visibility",
+    "abstain_conflict"
+  ],
+  "completed": 8,
+  "wrong_writes": 0
+}

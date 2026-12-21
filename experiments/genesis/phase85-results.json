@@ -1,0 +1,18 @@
+{
+  "keep256": {
+    "correct": 20,
+    "errors": [],
+    "median_ms": 3046.0254999999997,
+    "mean_ms": 3079.2958500000004,
+    "input_tokens": 1679,
+    "output_tokens": 40
+  },
+  "keep272": {
+    "correct": 20,
+    "errors": [],
+    "median_ms": 2949.9815,
+    "mean_ms": 2987.87885,
+    "input_tokens": 1679,
+    "output_tokens": 40
+  }
+}

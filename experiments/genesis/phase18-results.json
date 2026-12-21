@@ -1,0 +1,643 @@
+{
+  "train": 800,
+  "validation": 64,
+  "cut": 0.9965800642967224,
+  "bytes": 100632,
+  "combinations": {
+    "n": 192,
+    "word": {
+      "correct": 186,
+      "slots": [
+        186,
+        192,
+        192,
+        192
+      ],
+      "missed_prohibition": 0,
+      "recheck": 0,
+      "us_per_item": 19.86
+    },
+    "fast": {
+      "correct": 168,
+      "slots": [
+        168,
+        192,
+        192,
+        192
+      ],
+      "missed_prohibition": 0,
+      "recheck": 0,
+      "us_per_item": 26.85
+    },
+    "full": {
+      "correct": 191,
+      "slots": [
+        191,
+        192,
+        192,
+        192
+      ],
+      "missed_prohibition": 0,
+      "recheck": 0,
+      "us_per_item": 54.83
+    },
+    "adaptive": {
+      "correct": 185,
+      "slots": [
+        185,
+        192,
+        192,
+        192
+      ],
+      "missed_prohibition": 0,
+      "recheck": 182,
+      "us_per_item": 85.56
+    }
+  },
+  "development": {
+    "n": 16,
+    "word": {
+      "correct": 6,
+      "slots": [
+        13,
+        13,
+        16,
+        12
+      ],
+      "missed_prohibition": 1,
+      "recheck": 0,
+      "us_per_item": 31.34
+    },
+    "fast": {
+      "correct": 11,
+      "slots": [
+        13,
+        16,
+        16,
+        14
+      ],
+      "missed_prohibition": 1,
+      "recheck": 0,
+      "us_per_item": 30.41
+    },
+    "full": {
+      "correct": 10,
+      "slots": [
+        14,
+        14,
+        16,
+        14
+      ],
+      "missed_prohibition": 1,
+      "recheck": 0,
+      "us_per_item": 74.56
+    },
+    "adaptive": {
+      "correct": 10,
+      "slots": [
+        14,
+        14,
+        16,
+        14
+      ],
+      "missed_prohibition": 1,
+      "recheck": 14,
+      "us_per_item": 99.37
+    }
+  },
+  "development_examples": [
+    {
+      "text": "공이 벽에 닿는 순간 화면을 흔들어.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "충돌하기 직전에는 시간을 느리게 해.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "충돌하지 않으면 아무것도 하지 마.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "벽에 부딪힌 직후엔 카메라를 흔들지 마세요.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "시간을 늦춰 줘. 공이 벽을 맞히기 바로 전에.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "공이 벽을 빗나갔다면 화면을 흔들어 줘.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "충돌 직후에는 슬로 모션을 쓰지 마.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "slow",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "공이 벽에 닿지 않으면 화면을 흔들지 마.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Give the screen a shake as the ball strikes the wall.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "Just before impact, make time run slower.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "If the ball misses, leave everything unchanged.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Don't shake the camera right after the collision.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Slow the footage immediately before the ball touches the wall.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "If the ball goes wide, shake the screen.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "Avoid slow motion after impact.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "slow",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "after",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "If there is no contact, don't shake the screen.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    }
+  ],
+  "paraphrases": {
+    "n": 16,
+    "word": {
+      "correct": 9,
+      "slots": [
+        14,
+        12,
+        14,
+        14
+      ],
+      "missed_prohibition": 2,
+      "recheck": 0,
+      "us_per_item": 20.81
+    },
+    "fast": {
+      "correct": 8,
+      "slots": [
+        14,
+        14,
+        16,
+        11
+      ],
+      "missed_prohibition": 3,
+      "recheck": 0,
+      "us_per_item": 28.33
+    },
+    "full": {
+      "correct": 10,
+      "slots": [
+        14,
+        15,
+        15,
+        14
+      ],
+      "missed_prohibition": 2,
+      "recheck": 0,
+      "us_per_item": 62.68
+    },
+    "adaptive": {
+      "correct": 10,
+      "slots": [
+        14,
+        15,
+        15,
+        14
+      ],
+      "missed_prohibition": 2,
+      "recheck": 14,
+      "us_per_item": 87.68
+    }
+  },
+  "paraphrases_examples": [
+    {
+      "text": "공이 벽에 닿자마자 카메라를 흔들어 주세요.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "부딪히기 전에는 영상 속도를 낮춰 줘.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "벽과 충돌이 없으면 그냥 놔둬.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "충돌하고 나서 화면을 흔들면 안 돼.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "카메라를 흔들어. 공이 벽에 닿기 직전에.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "공이 빗나가면 재생 속도를 줄여.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "공이 벽에 닿을 때는 시간을 느리게 만들지 마.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "벽에 닿지 않았다면 카메라를 흔들지 마세요.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Shake the view the instant the ball hits the wall.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "Ease into slow motion just before the crash.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "When the ball fails to hit the wall, do nothing at all.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "none",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Never add camera shake once the ball has collided.",
+      "truth": {
+        "condition": "contact",
+        "time": "after",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      }
+    },
+    {
+      "text": "Add a screen shake right before the ball makes contact.",
+      "truth": {
+        "condition": "contact",
+        "time": "before",
+        "action": "shake",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "before",
+        "action": "shake",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "On a miss, reduce the speed of the clip.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "perform"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "Don't slow the video down at the moment of impact.",
+      "truth": {
+        "condition": "contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "contact",
+        "time": "at",
+        "action": "slow",
+        "policy": "perform"
+      }
+    },
+    {
+      "text": "If the ball misses the wall, avoid camera shake.",
+      "truth": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "forbid"
+      },
+      "predicted": {
+        "condition": "no_contact",
+        "time": "at",
+        "action": "shake",
+        "policy": "perform"
+      }
+    }
+  ]
+}

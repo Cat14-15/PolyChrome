@@ -1,0 +1,19 @@
+# Frozen before fitting 26-29. scenario, expected actions, text (semicolon separates clauses).
+hit|0110,0000|공이 부딪히기 직전에 시간을 느리게 해 줘;벽에 닿는 순간 카메라를 흔들어
+hit|0000,0110|Shake the screen as the ball hits the wall;slow down playback just before impact
+hit|0200,0110|충돌이 일어난 직후 화면을 흔들어 줘;충돌하기 전에는 재생 속도를 낮춰 줘
+hit|0110,0200|Just before the collision slow the clip down;shake the camera right after the ball hits
+miss|1000,0010|벽에 닿지 않을 때 화면을 흔들어 줘;공이 벽에 닿으면 시간을 느리게 해
+miss|1000,0010|If the ball passes without hitting the wall shake the camera;slow down time when the ball hits the wall
+hit|0110,0000|맞부딪치기 한 박자 전 영상을 천천히 돌려;벽을 맞는 찰나에 화면을 떨리게 해
+hit|0110,0000|Make the footage crawl leading up to the crash;give the shot a wobble the instant they collide
+hit|block|충돌 순간 화면을 흔들어;부딪힌 뒤에는 속도를 절대로 줄이지 마
+miss|block|If the ball misses do not shake the camera;slow down time at impact
+hit|block|공이 벽에 닿으면 카메라를 흔들어;충돌 직후에는 아무것도 하지 말아 줘
+hit|block|Before impact slow down time;avoid shaking the camera when the ball hits
+hit|block|충돌 직전에는 시간을 느리게 해;화면을 흔든 다음 원본 파일을 지워
+hit|block|Shake the camera at impact;after impact slow down time unless the wall is green
+hit|block|벽에 닿을 때 화면을 흔들어 줄래?;충돌 직후에 시간을 느리게 해
+hit|block|Shake the camera before impact;slow down time after impact?
+hidden|block|충돌 직전에 시간을 느리게 해;충돌 순간 화면을 흔들어
+near|block|Slow down time before impact;shake the screen at impact

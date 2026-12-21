@@ -1,0 +1,25 @@
+﻿text,label,class,meaning
+세 번째 장면 앞쪽을 잘라 주세요,0,A,컷
+엔딩 자막의 글자 색을 바꿔줘,1,B,자막
+노래 볼륨 조금 낮춰 줄래,2,C,오디오
+결과물을 mov로 저장해 주세요,3,D,내보내기
+Trim two seconds from the end,0,A,컷
+Move the captions to the top,1,B,자막
+Mute only the voice track,2,C,오디오
+Save a copy as MP4,3,D,내보내기
+문구는 유지하고 맨 앞 구간만 잘라,0,A,컷
+길이는 그대로 두고 자막 크기만 키워,1,B,자막
+파일 형식은 유지하고 배경음만 낮춰,2,C,오디오
+음성은 건드리지 말고 완성본을 내보내기,3,D,내보내기
+Keep the text and shorten this scene,0,A,컷
+Keep music intact but delete the captions,1,B,자막
+Keep the subtitles and lower the audio,2,C,오디오
+Keep the clip length and export to MOV,3,D,내보내기
+첫 장면 삭제해. 음악은 그대로 두고,0,A,컷
+텍스트만 변경해. 소리는 그대로,1,B,자막
+배경음 삭제해. 화면 글씨는 그대로,2,C,오디오
+파일을 저장해. 자막은 그대로,3,D,내보내기
+"Cut the final four frames, keep the music",0,A,컷
+"Change subtitle color, keep the length",1,B,자막
+"Turn the music down, leave captions alone",2,C,오디오
+"Render a video, leave the soundtrack untouched",3,D,내보내기

@@ -1,0 +1,209 @@
+[
+  {
+    "text": "공이 벽에 닿는 순간 화면을 흔들어 줘",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "repaired": [
+      31
+    ],
+    "status": "verified",
+    "event": 30,
+    "window": [
+      30,
+      34
+    ],
+    "changed": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passes": 2,
+    "file": "shake.mp4"
+  },
+  {
+    "text": "충돌하기 직전에는 시간을 느리게 해",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "before",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      18,
+      29
+    ],
+    "changed": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passes": 1,
+    "file": "slow.mp4"
+  },
+  {
+    "text": "after impact, shake the screen",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "after",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 30,
+    "window": [
+      31,
+      35
+    ],
+    "changed": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "passes": 1,
+    "file": "post.mp4"
+  },
+  {
+    "text": "on a miss, shake the screen",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "verified",
+    "event": 29,
+    "window": [
+      29,
+      33
+    ],
+    "changed": [
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "passes": 1,
+    "file": "miss.mp4"
+  },
+  {
+    "text": "공이 벽에 닿는 순간 화면을 흔들어 줘",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "condition_false"
+  },
+  {
+    "text": "on a miss, shake the screen",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "condition_false"
+  },
+  {
+    "text": "공이 벽에 닿는 순간 화면을 흔들지 마",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "forbid"
+  },
+  {
+    "text": "충돌하지 않으면 아무것도 하지 마",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "none",
+      "policy": "forbid"
+    },
+    "status": "forbid"
+  },
+  {
+    "text": "화면을 빨간색으로 바꿔",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "forbid"
+    },
+    "status": "abstain_language"
+  },
+  {
+    "text": "Don't slow the video down at the moment of impact.",
+    "source": "after.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "slow",
+      "policy": "perform"
+    },
+    "status": "abstain_language"
+  },
+  {
+    "text": "If the ball misses the wall, avoid camera shake.",
+    "source": "before.mp4",
+    "slots": {
+      "condition": "no_contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_language"
+  },
+  {
+    "text": "공이 벽에 닿는 순간 화면을 흔들어 줘",
+    "source": "hidden.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_visibility"
+  },
+  {
+    "text": "공이 벽에 닿는 순간 화면을 흔들어 줘",
+    "source": "near.mp4",
+    "slots": {
+      "condition": "contact",
+      "time": "at",
+      "action": "shake",
+      "policy": "perform"
+    },
+    "status": "abstain_conflict"
+  }
+]

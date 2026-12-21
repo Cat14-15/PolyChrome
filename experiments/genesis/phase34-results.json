@@ -1,0 +1,18 @@
+{
+  "raw": 40227,
+  "shared": 18757,
+  "generated": 12981,
+  "distinct": 202,
+  "startup": {
+    "us_per_item": 49.47,
+    "memo": 0
+  },
+  "lazy": {
+    "us_per_item": 61.73,
+    "memo": 83
+  },
+  "each": {
+    "us_per_item": 87.26,
+    "memo": 0
+  }
+}

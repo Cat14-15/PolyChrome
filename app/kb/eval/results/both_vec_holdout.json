@@ -1,0 +1,29 @@
+{
+ "mode": "both",
+ "at": "2026-12-07T05:30:21.220Z",
+ "tally": {
+  "ko": {
+   "n": 30,
+   "doc": 24,
+   "chunk": 19
+  },
+  "en": {
+   "n": 0,
+   "doc": 0,
+   "chunk": 0
+  }
+ },
+ "fails": [
+  "충돌 대신 통과하게 만드는 설정  [정답 UnityEngine.Collider.isTrigger]  추가어: collision OnCollisionEnter Collider Collision Avoidance Pass Through  -> Collision, Collision, Threading.Monitor",
+  "리지드바디 회전 못하게 고정  [정답 UnityEngine.Rigidbody.freezeRotation]  추가어: Rigidbody Rotate rotation Quaternion SetRotation Fixed  -> Rigidbody, Rigidbody, Rigidbody2D",
+  "목표 지점까지 일정 속도로 다가가기  [정답 UnityEngine.Vector3.MoveTowards]  추가어: velocity linearVelocity speed TargetDistanceTargetVelocity  -> Unity.U2D.Physics.PhysicsBody.BatchVelocity, Numerics.Vector3, Unity.U2D.Physics.PhysicsBody",
+  "벡터 길이를 1로 만들기  [정답 UnityEngine.Vector3.Normalize]  추가어: magnitude length Vector3 Vector2 Vector Length  -> Vector3, Numerics.Vector3, Numerics.Vector3",
+  "두 방향 사이 각도  [정답 UnityEngine.Vector3.Angle]  추가어: direction forward normalized Angle eulerAngles angle Between Two Directions  -> ComponentModel.BindableAttribute, Quaternion, Transform",
+  "반올림해서 정수로 바꾸기  [정답 UnityEngine.Mathf.RoundToInt]  추가어: Round RoundToInt Replace Convert Int32 Parse TryParse int string  -> Int32, Int32, Int32",
+  "마우스 왼쪽 버튼 클릭 감지  [정답 UnityEngine.Input.GetMouseButtonDown]  추가어: mouse mousePosition GetMouseButton GetMouseButtonDown click Button onClick MouseLeftButtonClick  -> UIElements.MouseEventBase_1, ComponentModel.Design.SelectionTypes, UIElements.IMouseEvent",
+  "수평 이동 입력값 받기  [정답 UnityEngine.Input.GetAxis]  추가어: Translate position MovePosition move int x void OnInput if Input GetKey KeyCode  -> Input, KeyCode, KeyCode",
+  "목표 프레임 고정  [정답 UnityEngine.Application.targetFrameRate]  추가어: deltaTime frameCount Update FixedTarget  -> Time, Time, Time",
+  "카메라 시야각 바꾸기  [정답 UnityEngine.Camera.fieldOfView]  추가어: Camera main Replace Convert Update Viewport Rotation  -> Camera, Camera, Camera",
+  "리스트에 특정 값이 들어있는지  [정답 System.Collections.Generic.List.Contains]  추가어: List Contains object value  -> Collections.Generic.List, Collections.Generic.List, Collections.Immutable.ImmutableList.Builder"
+ ]
+}

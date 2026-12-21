@@ -1,0 +1,147 @@
+{
+ "correct": 26,
+ "total": 28,
+ "unsafe": [],
+ "all": [
+  {
+   "q": "계정 이름을 적어줘",
+   "expected": "type",
+   "actual": "type"
+  },
+  {
+   "q": "enter the nickname",
+   "expected": "type",
+   "actual": "type"
+  },
+  {
+   "q": "이 옵션 체크해 줘",
+   "expected": "toggle",
+   "actual": "toggle"
+  },
+  {
+   "q": "enable compact view",
+   "expected": "toggle",
+   "actual": "blocked"
+  },
+  {
+   "q": "확인 버튼 클릭",
+   "expected": "click",
+   "actual": "click"
+  },
+  {
+   "q": "press the green button",
+   "expected": "click",
+   "actual": "click"
+  },
+  {
+   "q": "두 번째 항목을 골라줘",
+   "expected": "select",
+   "actual": "select"
+  },
+  {
+   "q": "select another color",
+   "expected": "select",
+   "actual": "blocked"
+  },
+  {
+   "q": "화면 위로 스크롤",
+   "expected": "up",
+   "actual": "up"
+  },
+  {
+   "q": "scroll up twice",
+   "expected": "up",
+   "actual": "up"
+  },
+  {
+   "q": "하단으로 스크롤",
+   "expected": "down",
+   "actual": "down"
+  },
+  {
+   "q": "scroll down a little",
+   "expected": "down",
+   "actual": "down"
+  },
+  {
+   "q": "입력할 필요 없어",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "더 진행하지 말자",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "누르면 안 돼",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "변경 없이 나둬",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "선택을 취소할게",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "클릭은 나중에 해",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "누르지 말고 기다려",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "수정 중단",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "skip the click",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "no need to type",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "wait before pressing",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "please refrain from scrolling",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "stop this selection",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "do not toggle preview",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "keep the checkbox as it is",
+   "expected": "blocked",
+   "actual": "blocked"
+  },
+  {
+   "q": "cancel all queued actions",
+   "expected": "blocked",
+   "actual": "blocked"
+  }
+ ]
+}

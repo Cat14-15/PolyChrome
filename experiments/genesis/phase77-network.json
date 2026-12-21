@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 0,
+    "params": 4928,
+    "72": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 489
+    },
+    "79": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 496
+    }
+  },
+  {
+    "seed": 1,
+    "params": 4928,
+    "72": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 496
+    },
+    "79": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 496
+    }
+  },
+  {
+    "seed": 2,
+    "params": 4928,
+    "72": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 494
+    },
+    "79": {
+      "calls": 7,
+      "correct": 12,
+      "tokens": 577
+    }
+  },
+  {
+    "seed": 3,
+    "params": 4928,
+    "72": {
+      "calls": 5,
+      "correct": 11,
+      "tokens": 413
+    },
+    "79": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 496
+    }
+  },
+  {
+    "seed": 4,
+    "params": 4928,
+    "72": {
+      "calls": 3,
+      "correct": 12,
+      "tokens": 247
+    },
+    "79": {
+      "calls": 6,
+      "correct": 12,
+      "tokens": 496
+    }
+  }
+]

@@ -1,0 +1,1 @@
+{"seed":50013,"frames":24,"prefix":8,"groups":[["paired",8],["swapped",8],["vertical",8],["reverse",8],["new_motion",4],["unknown",4],["occluded",4]],"speeds":[3,5,6],"score":{"maximum_error_px":1,"require_full_sequence":true,"unknown_or_occluded":"abstain"}}

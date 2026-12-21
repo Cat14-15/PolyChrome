@@ -1,0 +1,14 @@
+[
+["Unity 6 에서 Rigidbody 의 속도를 읽고 쓰는 속성 이름은? (예전 velocity 대신)", "linearVelocity", "개발"],
+["Unity 6 에서 Rigidbody 의 drag 속성은 새 이름이 뭐야?", "linearDamping", "개발"],
+["Unity 6 에서 Rigidbody 의 angularDrag 새 이름은?", "angularDamping", "개발"],
+["Unity 에서 Object.FindObjectsOfType 대신 쓰라고 하는 메서드는?", "FindObjectsByType", "개발"],
+["FindObjectsByType 에서 정렬 안 하겠다고 지정하는 FindObjectsSortMode 값은?", "None", "개발"],
+["Unity 에서 FindObjectOfType 을 대체하는 메서드 이름 하나만 알려줘", "FindFirstObjectByType|FindAnyObjectByType", "개발"],
+["Unity 의 Awaitable 은 뭐야?", "(async|await|비동기)", "개발"],
+["Awaitable 로 다음 프레임까지 기다리는 정적 메서드 이름은?", "NextFrameAsync", "개발"],
+["Awaitable 로 백그라운드 스레드로 옮기는 메서드 이름은?", "BackgroundThreadAsync", "개발"],
+["Unity 6 의 Rigidbody2D 에서 속도 속성 이름은?", "linearVelocity", "개발"],
+["Rigidbody2D.AddForceX 는 뭘 해?", "(X|가로)", "개발"],
+["Physics.Raycast 에서 맞은 정보를 받는 매개변수 타입은?", "RaycastHit", "개발"]
+]
